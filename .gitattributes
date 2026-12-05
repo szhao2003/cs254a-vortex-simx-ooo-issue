@@ -1,0 +1,5 @@
+*.sh text eol=lf
+*.sv text eol=lf
+# Preserve tool-generated report whitespace without treating it as source errors.
+results/rtl_timing/*.log -whitespace
+results/rtl_timing/*.rpt -whitespace
