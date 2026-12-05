@@ -1,5 +1,6 @@
 {
-  "rtl_sha256": "6525d21149c4fd3f78333f371bc84f07faf21253d2a63fa308303a2bc59e09b9",
+  "rtl_sha256": "b2867fec4bc7f36550906ab837fd7fb873603e6c77c45d5d2d5105dc1e09f073",
+  "rtl_lf_sha256": "b2867fec4bc7f36550906ab837fd7fb873603e6c77c45d5d2d5105dc1e09f073",
   "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
   "clock_ns": 2.0,
   "input_output_delay_ns": 0.1,

@@ -44,6 +44,8 @@ In the original worst O4 path, `entries[0][21]` feeds logic ending at `entries[2
 
 The cost runner writes `cost.csv`, `provenance.json`, mapped netlists, synthesis logs, setup reports, detailed top-five paths, and a register-to-register path report in the output directory. The CSV's frequency column is derived from constrained slack; it is not a measured GPU clock. The in-order optimized worst overall path starts at an input port, so compare the explicitly constrained paths rather than treating all periods as intrinsic register-to-register delays.
 
+The published provenance was checked against the exact original tagged Git source and current Git source, with LF line endings. Both were measured again and reproduced the table. The runner records the actual byte hash and an LF-normalized hash so Windows line-ending conversion does not obscure which source was used. SystemVerilog files are checked out with LF through `.gitattributes`.
+
 ## Reproduce
 
 Follow the root README for tools, then run from the repository root:

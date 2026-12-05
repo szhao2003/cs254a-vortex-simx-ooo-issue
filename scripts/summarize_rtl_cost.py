@@ -27,6 +27,7 @@ with (output / 'cost.csv').open('w', newline='') as stream:
     writer.writerows(rows)
 manifest = {
     'rtl_sha256': hashlib.sha256(rtl.read_bytes()).hexdigest(),
+    'rtl_lf_sha256': hashlib.sha256(rtl.read_bytes().replace(b'\r\n', b'\n')).hexdigest(),
     'liberty_sha256': hashlib.sha256(library.read_bytes()).hexdigest(),
     'clock_ns': 2.0, 'input_output_delay_ns': 0.1, 'output_load_pf': 0.005,
     'wire_parasitics': False,
