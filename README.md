@@ -1,6 +1,16 @@
 # cs254a-vortex-simx-ooo-issue
 A four-entry per-warp out-of-order issue window for Vortex SimX, with correctness tests and baseline performance comparisons.
 
+## Current implementation and experiments
+
+**For the current project, open [final-evaluation](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/tree/final-evaluation).** That branch contains the SimX patch, correctness tests, performance scripts and data, standalone RTL, and setup instructions. It uses pinned Vortex revision `da55a516a48b49013724f697d3c12a48932b449f` and toolchain v3.0.2.
+
+- [Current reproduction instructions](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/blob/final-evaluation/README.md)
+- [Validation results and scope limits](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/blob/final-evaluation/docs/VALIDATION.md)
+- [Implementation and evaluation changes: PR #2](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/pull/2)
+
+`main` preserves the original baseline milestone below. `checkpoint` preserves the checkpoint stage. The final report is still being prepared; these branches are not three interchangeable run configurations.
+
 ## Baseline setup milestone
 
 This milestone records the original Vortex SimX build and demo smoke test. The upstream source is Vortex v3.0 at commit `b447578d9f3bb116d658c614cf3407153f0536da`, including its pinned submodules. The run used WSL Ubuntu 22.04, the RV32 toolchain release v3.0.1, and the default SimX configuration.
