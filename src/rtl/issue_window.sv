@@ -59,10 +59,21 @@ module issue_window #(
             occupancy <= 0;
         end else begin
             occupancy <= occupancy + {2'b0, push} - {2'b0, pop};
-            for (int i = 0; i < 4; i++) begin
-                if (push && i == int'(occupancy) - int'(pop))
+        end
+    end
+
+    for (genvar i = 0; i < 4; i++) begin : queue_entry
+        // The oldest eligible entry wins. A prefix OR therefore says whether
+        // the removed entry is at or before this slot, without encoding and
+        // decoding selected_index on the queue-update path.
+        wire shift_entry = pop && (|eligible[i:0]);
+        wire insert_entry = push && ((pop && occupancy == 3'(i + 1))
+                                 || (!pop && occupancy == 3'(i)));
+        always_ff @(posedge clk) begin
+            if (!reset) begin
+                if (insert_entry)
                     entries[i] <= {push_kind, push_mask, push_regs};
-                else if (pop && i >= int'(selected_index) && i < 3)
+                else if (shift_entry && i < 3)
                     entries[i] <= entries[(i + 1) % 4];
             end
         end

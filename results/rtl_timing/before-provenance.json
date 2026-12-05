@@ -1,0 +1,9 @@
+{
+  "rtl_sha256": "2111d1190a6ae65b7b234f7954e296bc627c73a73286791cc2c7376fc4bef486",
+  "liberty_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "clock_ns": 2.0,
+  "input_output_delay_ns": 0.1,
+  "output_load_pf": 0.005,
+  "wire_parasitics": false,
+  "frequency_note": "Constraint-derived standalone estimates, not integrated GPU frequencies."
+}

@@ -28,11 +28,13 @@ The performance CSVs record earlier experiment runs; the full application suite 
 
 ## Remaining limits
 
-The restricted SimX design and standalone RTL prototype are separate implementations. There is no integrated Vortex RTL implementation or end-to-end SimX/RTL cycle comparison within 5%. The RTL testbench checks directed cases; it is not an exhaustive or randomized equivalence proof against SimX.
+After the entry-point audit above, the standalone RTL gained an independent list-based reference checker and a queue-control timing optimization. Both original and optimized RTL passed 203,630 checked cycles. All nine injected faults were detected through functional mismatches. Current in-order/O4 areas are 1,046.710/1,643.348 square micrometers, with +1.0102/+0.4249 ns setup slack at 2 ns. See [RTL validation and timing](RTL_VALIDATION.md) for before/after evidence and reproduction commands. The earlier measurements in the audit table are retained as history.
+
+The restricted SimX design and standalone RTL prototype are separate implementations. There is no integrated Vortex RTL implementation or end-to-end SimX/RTL cycle comparison within 5%. The randomized comparison validates the module contract against a Python reference; it is not exhaustive or an equivalence proof against SimX.
 
 The RTL stores register identifiers, a four-bit lane mask, and an instruction class. Readiness comes from external inputs. Full instruction storage, scoreboard implementation, functional-unit handshakes, and cross-warp arbitration are outside the measured boundary. There is no measured whole-GPU area or equal-area GPU configuration comparison.
 
-Timing uses Nangate45 typical cells, a 2 ns clock, 0.1 ns input/output delays, and 5 fF output loads, without extracted wire parasitics. O4 fails the 2 ns constraint. The reported minimum periods are estimates for this isolated module, not integrated GPU operating frequencies. Cycle savings cannot be converted to elapsed-time savings without accounting for clock frequency.
+Timing uses Nangate45 typical cells, a 2 ns clock, 0.1 ns input/output delays, and 5 fF output loads, without extracted wire parasitics. Both optimized variants pass the 2 ns constraint. The reported minimum periods are estimates for this isolated module, not integrated GPU operating frequencies. Cycle savings cannot be converted to elapsed-time savings without accounting for clock frequency.
 
 Power, energy, place and route, and SDF timing simulation have not been measured. Results from other teams or libraries are not part of this project's data.
 

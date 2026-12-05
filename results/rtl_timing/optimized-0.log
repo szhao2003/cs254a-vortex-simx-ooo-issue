@@ -1,0 +1,39 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: entry_ready[0] (input port clocked by clk)
+Endpoint: _1190_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.1000    0.1000 ^ input external delay
+   0.0000    0.1000 ^ entry_ready[0] (in)
+   0.0227    0.1227 v _0825_/ZN (NAND2_X1)
+   0.0207    0.1434 ^ _0828_/ZN (NAND2_X1)
+   0.0735    0.2169 ^ _0860_/ZN (AND2_X1)
+   0.1861    0.4030 v _1024_/ZN (NAND2_X1)
+   0.4850    0.8879 ^ _1025_/ZN (AOI21_X1)
+   0.0593    0.9472 v _1027_/Z (MUX2_X1)
+   0.0000    0.9472 v _1190_/D (DFF_X1)
+             0.9472   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _1190_/CK (DFF_X1)
+  -0.0425    1.9575   library setup time
+             1.9575   data required time
+-------------------------------------------------------------
+             1.9575   data required time
+            -0.9472   data arrival time
+-------------------------------------------------------------
+             1.0102   slack (MET)
+
+

@@ -123,4 +123,19 @@ bash scripts/run_rtl_window.sh ./rtl-output /absolute/path/to/NangateOpenCellLib
 
 The script runs the Verilator testbench, maps both variants with Yosys, and reports OpenSTA setup slack at a 2 ns clock period. The reference used Verilator 5.028, Yosys 0.57+157, and OpenSTA 2.0.17. See [results/rtl_window_cost.csv](results/rtl_window_cost.csv). The estimates apply to the standalone window before layout.
 
-Both variants store four entries, so this comparison isolates selection and dependency logic at the same queue capacity. The mapped area grows from 1,045.114 to 1,623.132 square micrometers. At 2 ns, in-order slack is +0.7005 ns and O4 slack is -0.4935 ns: O4 does not meet this clock constraint. The design leaves the scoreboard, full instruction payload, cross-warp arbitration, and execution units outside the module. These numbers do not establish whole-GPU area, clock frequency, power, or energy savings. SimX cycle reductions assume an unchanged clock; they are not measured wall-clock speedups.
+Both variants store four entries, so this comparison isolates selection and dependency logic at the same queue capacity. After simplifying the queue-update control, mapped area is 1,046.710 square micrometers in order and 1,643.348 for O4. Setup slack at 2 ns is +1.0102 ns and +0.4249 ns, respectively. Both pass this constraint in the standalone model. The earlier RTL and its negative O4 slack remain documented in the [before/after analysis](docs/RTL_VALIDATION.md).
+
+The design leaves the scoreboard, full instruction payload, cross-warp arbitration, and execution units outside the module. These numbers do not establish whole-GPU area, clock frequency, power, or energy savings. SimX cycle reductions assume an unchanged clock; they are not measured wall-clock speedups.
+
+## 6. Check RTL against an independent reference
+
+The Python reference uses a list of entries and register sets. A Verilator C++ harness compares the RTL outputs and queue occupancy with the reference on every cycle. The default run checks both in-order and O4, with five fixed seeds and 20,000 randomized cycles per seed plus directed cases. It covers all three source positions, register banks, every four-bit lane mask, ordering classes, backpressure, full-window refill, compaction, and reset while occupied.
+
+```bash
+bash scripts/run_rtl_reference.sh ./rtl-reference-output
+python3 tests/rtl/check_mutations.py ./rtl-mutation-output
+```
+
+The first command must exit successfully and produce ten `PASS: reference comparison` lines. The second intentionally breaks nine RTL rules in temporary variants; it must detect a functional mismatch for all nine. Compile errors do not count as successful detections. Both commands use `VERILATOR` when set. Test vectors, coverage JSON, build logs, and mismatch logs are saved in the output directories.
+
+The original and optimized RTL each passed 203,630 checked cycles; all nine faults were detected in the optimized RTL. See [reference checks](results/rtl_reference_checks.csv), [fault-detection results](results/rtl_mutation_checks.csv), and the [design and timing notes](docs/RTL_VALIDATION.md). This is module-level reference validation, not an integrated SimX/RTL comparison.
