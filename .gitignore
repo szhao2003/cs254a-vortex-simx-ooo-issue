@@ -6,5 +6,9 @@
 /memory-logs/
 /opencl-logs/
 /rtl-output/
+/rtl-reference-output/
+/rtl-mutation-output/
+/rtl-before-reference/
+/rtl-before-cost/
 __pycache__/
 *.pyc
