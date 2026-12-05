@@ -2,6 +2,18 @@
 
 This project adds restricted out-of-order issue to Vortex SimX. Each warp can issue an independent integer ALU instruction while an older instruction waits. The project also includes an optional RTL-style GTO arbiter and a standalone RTL window for estimating hardware costs.
 
+## Repository versions
+
+Use **[final-evaluation](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/tree/final-evaluation)** for the implementation, correctness checks, experiments, and RTL estimate. The repository contains a patch against Vortex, rather than a full copy of the upstream source. Step 2 downloads the matching source.
+
+| Branch | Purpose |
+|---|---|
+| `main` | Original validated baseline; retained for comparison |
+| `checkpoint` | Checkpoint implementation and migration to the newer upstream revision |
+| `final-evaluation` | Current evaluation and reproduction package |
+
+Vortex is pinned to `da55a516a48b49013724f697d3c12a48932b449f`, with toolchain v3.0.2. Reproduction does not follow upstream updates. See [validation notes](docs/VALIDATION.md) for the checked entry points and remaining limits. The final report is not included yet.
+
 ## 1. Set up Ubuntu
 
 Use Ubuntu 22.04, including Ubuntu under WSL 2. Run the commands below in Bash. Keep the Vortex checkouts in the Linux home directory.
@@ -110,3 +122,5 @@ bash scripts/run_rtl_window.sh ./rtl-output /absolute/path/to/NangateOpenCellLib
 ```
 
 The script runs the Verilator testbench, maps both variants with Yosys, and reports OpenSTA setup slack at a 2 ns clock period. The reference used Verilator 5.028, Yosys 0.57+157, and OpenSTA 2.0.17. See [results/rtl_window_cost.csv](results/rtl_window_cost.csv). The estimates apply to the standalone window before layout.
+
+Both variants store four entries, so this comparison isolates selection and dependency logic at the same queue capacity. The mapped area grows from 1,045.114 to 1,623.132 square micrometers. At 2 ns, in-order slack is +0.7005 ns and O4 slack is -0.4935 ns: O4 does not meet this clock constraint. The design leaves the scoreboard, full instruction payload, cross-warp arbitration, and execution units outside the module. These numbers do not establish whole-GPU area, clock frequency, power, or energy savings. SimX cycle reductions assume an unchanged clock; they are not measured wall-clock speedups.

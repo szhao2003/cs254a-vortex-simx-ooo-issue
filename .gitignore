@@ -1,0 +1,10 @@
+# Outputs from the README reproduction commands.
+/validation-output/
+/matrix-logs/
+/matrix.csv
+/sgemm-logs/
+/memory-logs/
+/opencl-logs/
+/rtl-output/
+__pycache__/
+*.pyc

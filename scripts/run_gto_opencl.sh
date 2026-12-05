@@ -18,7 +18,9 @@ for cores in 1 4; do
             log="$output/$app-$cores-$window.log"
             SIMX_OOO_WINDOW=$window ./ci/blackbox.sh --driver=simx \
                 --app="$PWD/tests/opencl/$app" --args="-n$size" > "$log" 2>&1
-            grep -HE '^PERF: instrs=|PASS' "$log"
+            grep -q '^PASSED!' "$log"
+            grep -q '^PERF: instrs=' "$log"
+            grep -HE '^PERF: instrs=|^PASSED!' "$log"
         done
     done
 done

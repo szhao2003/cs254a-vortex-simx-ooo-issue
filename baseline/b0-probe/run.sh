@@ -20,7 +20,7 @@ if [[ $mode == b0 && -n $(git -C "$repo" status --porcelain) ]]; then
     exit 1
 fi
 if [[ $mode != b0 ]] && ! grep -q 'SIMX_OOO_WINDOW' "$repo/sim/simx/core.cpp"; then
-    echo "Apply patches/simx_ooo_window.patch before running $mode" >&2
+    echo "Apply patches/simx_ooo_window_da55a516_gto.patch before running $mode" >&2
     exit 1
 fi
 
