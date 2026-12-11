@@ -1,4 +1,6 @@
-# Vortex SimX four-entry issue window
+# Vortex SimX issue and frontend optimizations
+
+**Submitted artifact:** use `final-evaluation` and the [portable reproduction guide](docs/REPRODUCE.md) for the final v4 source build, SimX checks and fresh RTL cost runs. The guide uses reader-selected paths and separate output directories; it never depends on the author's build folders or cached synthesis rows. The initial implementation and all original measurements are retained below and in the historical studies.
 
 This project adds restricted out-of-order issue to Vortex SimX. Each warp can issue an independent integer ALU instruction while an older instruction waits. The project also includes an optional RTL-style GTO arbiter and a standalone RTL window for estimating hardware costs.
 
@@ -20,9 +22,11 @@ Use **[final-evaluation](https://github.com/szhao2003/cs254a-vortex-simx-ooo-iss
 | `checkpoint` | Checkpoint implementation and migration to the newer upstream revision |
 | `final-evaluation` | Current evaluation and reproduction package |
 
-Vortex is pinned to `da55a516a48b49013724f697d3c12a48932b449f`, with toolchain v3.0.2. Reproduction does not follow upstream updates. See [validation notes](docs/VALIDATION.md) for the checked entry points and remaining limits. The final report is not included yet.
+Vortex is pinned to `da55a516a48b49013724f697d3c12a48932b449f`, with toolchain v3.0.2. Reproduction does not follow upstream updates. See [validation notes](docs/VALIDATION.md) for the checked entry points and remaining limits. The final report is submitted separately.
 
 ## 1. Set up Ubuntu
+
+The numbered steps below reproduce the **historical initial baseline/window evaluation**. For the submitted final frontend/FCSR/expanded-issue implementation, follow [docs/REPRODUCE.md](docs/REPRODUCE.md), which applies the complete v4 patch instead of the older patch used below.
 
 Use Ubuntu 22.04, including Ubuntu under WSL 2. Run the commands below in Bash. Keep the Vortex checkouts in the Linux home directory.
 

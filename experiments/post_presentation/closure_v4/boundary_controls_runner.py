@@ -1,8 +1,9 @@
 """Targeted final-source ablations, not a workload/configuration search."""
 import csv,hashlib,json,os,re,sys
 from pathlib import Path
+from repro_config import vortex_root, output_dir, log_path
 HERE=Path(__file__).resolve().parent;sys.path.insert(0,str(HERE.parent));import run_simx as runner
-ROOT=Path('/home/zhao2003/cs254a_project3/vortex_closure_20261210');BUILD=ROOT/'build';OUT=HERE/'results/boundary_controls';OUT.mkdir(parents=True,exist_ok=True)
+ROOT=vortex_root();BUILD=ROOT/'build';OUT=output_dir('boundary_controls')
 rows=[]
 def execute(appname,args,warps,slots,latency,profiles,scenario):
  env=os.environ.copy();env.update(CONFIGS=f'-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS={warps} -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE={slots} -DVX_CFG_L1_LINK_LATENCY={latency}',MAKEFLAGS='-j4',SIMX_GTO='1',SIMX_OOO_STATS='1',SIMX_OOO_SCAN_DEPTH=str(slots+1),SIMX_OOO_HEAD_FIRST='0',SIMX_OOO_CROSS_STORE='0',SIMX_OOO_LOAD_PRIORITY='0',SIMX_OOO_REJECT_FIRST_BYPASS='0',SIMX_FCSR_SERIAL_READERS='1')
@@ -15,7 +16,7 @@ def execute(appname,args,warps,slots,latency,profiles,scenario):
    log=directory/f'{name}-{repeat}.log';cmd=['./ci/blackbox.sh','--driver=simx',f'--app={app}',f'--args={args}'] if idx==0 and repeat==1 else ['make','-C',str(app),'run-simx',f'OPTS={args}']
    text=runner.run(cmd,BUILD,log,env);r=runner.parse(text);p={k:int(v) for k,v in re.findall(r'(\w+)=(\d+)',re.findall(r'^PROTO_STATS .*',text,re.M)[0])}
    assert legacy or p['max_slice_transfers']<=1
-   row=dict(scenario=scenario,workload=appname,args=args,warps=warps,slots=slots,depth=slots+1,link_latency=latency,policy=name,line=line,early=early,conservative=conservative,flags=flags,issue=issue,legacy_ports=legacy,repeat=repeat,cycles=r['cycles'],instrs=r['instrs'],bypasses=r['bypassed'],load_bypasses=p['load_bypasses'],fp_bypasses=p['fp_bypasses'],max_transfers=p['max_transfers'],max_slice_transfers=p['max_slice_transfers'],dual_cycles=p['dual_cycles'],fill_forward=p['fill_forward'],kernel_sha256=hashlib.sha256((app/'kernel.vxbin').read_bytes()).hexdigest(),log=str(log.relative_to(HERE)))
+   row=dict(scenario=scenario,workload=appname,args=args,warps=warps,slots=slots,depth=slots+1,link_latency=latency,policy=name,line=line,early=early,conservative=conservative,flags=flags,issue=issue,legacy_ports=legacy,repeat=repeat,cycles=r['cycles'],instrs=r['instrs'],bypasses=r['bypassed'],load_bypasses=p['load_bypasses'],fp_bypasses=p['fp_bypasses'],max_transfers=p['max_transfers'],max_slice_transfers=p['max_slice_transfers'],dual_cycles=p['dual_cycles'],fill_forward=p['fill_forward'],kernel_sha256=hashlib.sha256((app/'kernel.vxbin').read_bytes()).hexdigest(),log=log_path(log))
    rows.append(row);repeated.append({k:v for k,v in row.items() if k not in ('repeat','log')})
    with (OUT/'cycles.csv').open('w',newline='') as out:w=csv.DictWriter(out,list(row));w.writeheader();w.writerows(rows)
    print(row,flush=True)

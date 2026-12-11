@@ -1,10 +1,11 @@
 """Remap unchanged, previously verified controller using v4 mapping settings."""
 import csv,hashlib,json
 from pathlib import Path
+from repro_config import output_dir
 from rtl_cost import cost
-HERE=Path(__file__).resolve().parent;OLD=HERE.parent/'performance_v3';OUT=HERE/'results/fcsr_rtl';OUT.mkdir(parents=True,exist_ok=True)
+HERE=Path(__file__).resolve().parent;OLD=HERE.parent/'performance_v3';OUT=output_dir('fcsr_rtl')
 source=OLD/'fcsr_tracker.sv';prior=json.loads((OLD/'results/fcsr_rtl/provenance.json').read_text());assert hashlib.sha256(source.read_bytes()).hexdigest()==prior['rtl_sha256']
-(HERE/'fcsr_tracker.sv').write_bytes(source.read_bytes());rows=[]
+rows=[]
 for warps in (1,4):
  for shared in (0,1):
   directory=OUT/f'w{warps}-shared{shared}';directory.mkdir(exist_ok=True);rtl=directory/'fcsr_tracker.sv';rtl.write_bytes(source.read_bytes())

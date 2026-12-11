@@ -1,13 +1,12 @@
 """Matched cached metadata-window costs for in-order, integer and expanded issue."""
 import csv,json,re,tempfile
 from pathlib import Path
+from repro_config import output_dir
 from rtl_cost import run,cost,VERILATOR
-HERE=Path(__file__).resolve().parent;OUT=HERE/'results/window_rtl';OUT.mkdir(parents=True,exist_ok=True)
-rows=list(csv.DictReader((OUT/'costs.csv').open())) if (OUT/'costs.csv').exists() else []
-checks=list(csv.DictReader((OUT/'checks.csv').open())) if (OUT/'checks.csv').exists() else []
+HERE=Path(__file__).resolve().parent;OUT=output_dir('window_rtl')
+rows=[];checks=[]
 for capacity in (5,9):
  for name,ooo,expanded in (('inorder',0,0),('integer',1,0),('expanded',1,1)):
-  if any(int(r['capacity'])==capacity and r['design']==name for r in rows):continue
   directory=OUT/f'c{capacity}-{name}';directory.mkdir(exist_ok=True);rtl=directory/'issue_window.sv';rtl.write_bytes((HERE/'issue_window_expanded.sv').read_bytes())
   with tempfile.TemporaryDirectory(prefix='expanded-window-') as tmp:
    cpp=Path(tmp)/'reference.cpp';cpp.write_bytes((HERE/'window_reference.cpp').read_bytes());obj=Path(tmp)/'obj'

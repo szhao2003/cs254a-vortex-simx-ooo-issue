@@ -1,9 +1,10 @@
 """Integration tests of sticky flags, CSR observation/clear, FRM and masks."""
 import argparse,csv,hashlib,importlib.util,json,os,re,sys
 from pathlib import Path
+from repro_config import vortex_root, output_dir, log_path
 HERE=Path(__file__).resolve().parent;STUDY=HERE.parent;REPO=STUDY.parents[1];sys.path.insert(0,str(STUDY));import run_simx as runner
 parser=argparse.ArgumentParser();parser.add_argument('--final',action='store_true');options=parser.parse_args()
-ROOT=Path('/home/zhao2003/cs254a_project3/vortex_closure_20261210');BUILD=ROOT/'build';OUT=HERE/('results/'+os.environ.get('V4_VALIDATION_KIND','fcsr_validated') if options.final else 'results/fcsr_diagnostics');OUT.mkdir(parents=True,exist_ok=True)
+ROOT=vortex_root();BUILD=ROOT/'build';OUT=output_dir(os.environ.get('V4_VALIDATION_KIND','fcsr_validated') if options.final else 'fcsr_diagnostics')
 spec=importlib.util.spec_from_file_location('matrix',REPO/'tests/b0_probe/run_matrix.py');matrix=importlib.util.module_from_spec(spec);spec.loader.exec_module(matrix)
 rows=[]
 for threads,warps in ((4,1),(4,4),(32,4)):
@@ -23,7 +24,7 @@ for threads,warps in ((4,1),(4,4),(32,4)):
    perf=re.findall(r'^PERF: instrs=(\d+), cycles=(\d+),',text,re.M);assert perf
    r=dict(instrs=int(perf[-1][0]),cycles=int(perf[-1][1]));f=re.findall(r'^FCSR_STATS .*',text,re.M);assert len(f)==1
    counters={k:int(v) for k,v in re.findall(r'(\w+)=(\d+)',f[0])}
-   row=dict(threads=threads,warps=warps,gto=gto,policy=policy,status=status,outputs=int(re.search(r'number of points: (\d+)',text)[1]),cycles=r['cycles'],instrs=r['instrs'],kernel_sha256=hashlib.sha256((app/'kernel.vxbin').read_bytes()).hexdigest(),**counters,log=str(log.relative_to(HERE)))
+   row=dict(threads=threads,warps=warps,gto=gto,policy=policy,status=status,outputs=int(re.search(r'number of points: (\d+)',text)[1]),cycles=r['cycles'],instrs=r['instrs'],kernel_sha256=hashlib.sha256((app/'kernel.vxbin').read_bytes()).hexdigest(),**counters,log=log_path(log))
    rows.append(row)
    with (OUT/'checks.csv').open('w',newline='') as out:w=csv.DictWriter(out,list(row));w.writeheader();w.writerows(rows)
    print(row,flush=True)

@@ -2,54 +2,32 @@
 
 Read [RESULTS.md](RESULTS.md), [AUDIT_NOTES.md](AUDIT_NOTES.md), [headline_summary.csv](results/headline_summary.csv), and [AUDIT.json](results/AUDIT.json). This study is published on `final-evaluation`; earlier rounds and their evidence remain included. Reports/slides were not replaced. Historical notes elsewhere describe the snapshots before publication.
 
-## Source and experiment boundaries
+## Current reproduction entry point
 
-The final isolated source is `/home/zhao2003/cs254a_project3/vortex_closure_20261210`, pinned to upstream `da55a516a48b49013724f697d3c12a48932b449f`, using the existing RV32 v3.0.2 toolchain at `/home/zhao2003/tools_vortex302`.
-
-Apply `patches/simx_closure_v4_da55a516.patch` **alone** to clean pinned upstream source. It includes all required earlier functionality and the new packet header. Do not stack it with an old patch or rerun one-time mutation scripts. The full patch was applied to pristine files and resulting sources compared byte for byte with this checkout; see [SOURCE_SNAPSHOT.json](results/SOURCE_SNAPSHOT.json). No new clean OS/toolchain installation was tested.
-
-When copying an existing configured checkout, rerun configure: generated `VORTEX_HOME` is absolute. A first copied-path attempt here was rejected because new audit counters were absent. This was fixed before accepting v4 measurements.
+Follow [docs/REPRODUCE.md](../../../docs/REPRODUCE.md) from a fresh checkout. It covers Ubuntu dependencies, the pinned Vortex source/toolchain, the complete final patch, SimX checks, public Nangate45 library verification and fresh RTL synthesis. Commands use reader-selected paths:
 
 ```bash
-cd /home/zhao2003/cs254a_project3/vortex_closure_20261210/build
-../configure --xlen=32 --tooldir=/home/zhao2003/tools_vortex302
-grep VORTEX_HOME config.mk
+export VORTEX_ROOT="$HOME/cs254a-vortex-final"
+export VORTEX_OUTPUT="$HOME/cs254a-reproduce-first"
+export STUDY="$PWD/experiments/post_presentation/closure_v4"
+python3 "$STUDY/run_smoke.py"
 ```
 
-## Run on the configured machine
+Configure and build Vortex before running the smoke test, as described in the guide. Apply `patches/simx_closure_v4_da55a516.patch` alone to clean upstream `da55a516a48b49013724f697d3c12a48932b449f`; never stack older patches. Use RV32 toolchain v3.0.2. Source hashes in [SOURCE_SNAPSHOT.json](results/SOURCE_SNAPSHOT.json) still identify the unchanged implementation; absolute paths in old raw records describe the original campaign only.
 
-Use Ubuntu Bash. Run SimX jobs one at a time; they share a build directory. RTL jobs use independent temporary builds.
+## Fresh runs and preserved evidence
 
-```bash
-study='/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4'
-python3 "$study/run_performance.py"
-python3 "$study/run_boundary_controls.py"
-python3 "$study/run_validation.py"
-python3 "$study/check_mixed_flags.py"
-python3 "$study/run_frontend_rtl.py"
-python3 "$study/run_window_rtl.py"
-python3 "$study/run_fcsr_cost.py"
-```
+Current runners accept `VORTEX_ROOT`, `VORTEX_OUTPUT`, `YOSYS`, `VERILATOR`, `STA` and `LIBERTY` as applicable. They create independent output folders, refuse existing nonempty result folders and never write into the archived study directories. The window runner now executes every synthesis point instead of skipping rows found in a committed CSV. Select a new output root for a rerun.
 
-Performance has 128 main runs plus 16 boundary-attribution controls (72 repeat pairs), all output checked. It is a targeted ablation set: original/line-only/early-only/combined frontend, correct serial/shared FCSR, integer-only/FP-only/load-only/expanded issue, plus selected four-warp and delayed-link controls. The added controls distinguish younger integer ALUs crossing older FP instructions from genuine FP candidates. It is not a full Cartesian sweep. The first run in each configuration invokes upstream `blackbox.sh`; subsequent policies reuse the same compiled kernel. Comparison flags fix one core, four lanes, issue/fetch width one and GTO enabled. Main MixFU uses four slots plus staging; Conv3 uses eight plus staging. Capacity stays matched within every comparison.
+The optional `RTL_RUNTIME_PREFIX` supports relocatable tool distributions; ordinary installed tools need no author-specific runtime prefix. Recorded versions are Yosys 0.57+157 (b9dc57841), Verilator 5.028 and OpenSTA 2.0.17. Version changes can change mapping results even when functional checks pass.
 
-Default frontend behavior is strict single transfer per slice per cycle. Set `SIMX_FRONTEND_CONSERVATIVE=1` to register early feedback. `SIMX_FRONTEND_LEGACY_PORTS=1` restores v3's potentially double-transfer behavior for diagnostics only; conservative mode always enforces strict ports. `SIMX_FCSR_SERIAL_READERS=1` is the final correct serial control; `SIMX_FCSR_OVERLAP=1` additionally permits ordinary commutative flag writers. Test holds/rejection injection are disabled in performance runs.
+Main experiment runners are `run_performance.py`, `run_boundary_controls.py`, `run_validation.py`, `check_mixed_flags.py`, `run_frontend_rtl.py`, `run_window_rtl.py` and `run_fcsr_cost.py`. Run SimX jobs sequentially; RTL jobs use independent temporary builds. Directed fixtures are checked in; wrappers no longer regenerate source files. Old preparation/export/cleanup scripts remain historical technical provenance, not required entry points.
 
-Validation runs 48 ordinary FCSR cases across both timing modes, 12 mixed-lane flag cases, 12 frontend/memory regressions, and a focused arbitrary-packet-order helper test. `prepare_validation.py` derives the existing directed fixtures; it does not alter v3 sources/data. New helpers and their errors are included in the complete patch.
+The recorded campaign has 144 performance runs/72 matching pairs, 60 FCSR integration cases and 12 frontend/memory regressions. Capacity, GTO, timing assumptions, raw failed alternatives and model boundaries remain documented in [RESULTS.md](RESULTS.md) and [AUDIT_NOTES.md](AUDIT_NOTES.md). Fresh output is separate from published measurements. Cleanup verification is described in [SUBMISSION_CHECK.md](../../../docs/SUBMISSION_CHECK.md).
 
-The tools are the previously installed Yosys, Verilator and OpenSTA documented in earlier rounds. New local RTL comparisons all use Nangate45 typical, 2 ns clock, 0.1 ns I/O delay, 5 fF output load, no wire parasitics, and ABC timing-aware mapping with `BUF_X1`, 5 fF load, and 2000 ps target. Raw unconstrained-ABC frontend results are retained in `results/frontend_rtl_raw`: their severe high-fanout timing failures are **not** the accepted timing results. The buffered results include the buffer/drive-strength area. These settings differ from the earlier default-ABC area tables, so only matched new tables should be subtracted here.
+New local RTL comparisons retain Nangate45 typical, 2 ns, 0.1 ns I/O delay, 5 fF output load and matched drive/load-aware ABC mapping. Archived `frontend_rtl_raw` failures are not accepted timing results. Standalone positive slack is not whole-GPU clock closure. The unchanged FCSR controller reuses its prior functional validation, but its synthesis/netlist/timing execute afresh.
 
-`run_window_rtl.py` reuses completed measured rows. To rerun all six points, use a new output copy rather than mixing old and changed sources. The nine-entry Verilator model is compiled at `-O0` solely to avoid a very slow host C++ optimizer; RTL synthesis settings and simulation behavior do not change. The stopped initial compiler attempt is retained. One-time `stop_slow_validation_build.py` is historical cleanup, not a reproduction step.
-
-## Check and plot existing evidence
-
-Run with Windows Python/matplotlib, or a Linux Python with matplotlib installed. This does not run simulations:
-
-```powershell
-python 'Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/analyze.py'
-```
-
-It reparses performance logs, checks repeatability and matched binaries/instruction counts, verifies strict-port counters, integration completion, RTL model checks, cell-area sums, positive buffered timing and source hashes, then writes the summaries and two figures. `export_snapshot.py` regenerates the full patch/source snapshot on the configured Linux checkout.
+`analyze.py` is the historical evidence-analysis script, not a source build or synthesis command. It requires matplotlib and re-derives the archived tables/figures; ordinary readers can inspect the published CSVs and AUDIT.json without running it. Use the portable runners for fresh reproduction instead of executing historical one-time scripts.
 
 ## Cost-model interpretation
 

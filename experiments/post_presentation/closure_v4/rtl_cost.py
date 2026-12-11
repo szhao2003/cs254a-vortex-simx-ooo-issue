@@ -1,8 +1,10 @@
 """Common constrained mapping and cell-area cross-check for new local models."""
 import hashlib,json,os,re,subprocess
 from pathlib import Path
-LIB=Path('/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib');YOSYS='/home/zhao2003/tools/yosys/bin/yosys';VERILATOR='/home/zhao2003/tools/verilator/bin/verilator';STA='/home/zhao2003/cs254a_project3/rtl_tools/usr/bin/sta'
-env=os.environ.copy();env.update(TCL_LIBRARY='/home/zhao2003/cs254a_project3/rtl_tools/usr/share/tcltk/tcl8.6',LD_LIBRARY_PATH='/home/zhao2003/cs254a_project3/rtl_tools/usr/lib/x86_64-linux-gnu:'+env.get('LD_LIBRARY_PATH',''))
+from repro_config import liberty, tool, tool_env
+LIB=liberty();YOSYS=tool('YOSYS','yosys');VERILATOR=tool('VERILATOR','verilator');STA=tool('STA','sta')
+env=tool_env()
+
 def run(cmd,log,cwd=None):
  with log.open('w') as out:p=subprocess.run(cmd,cwd=cwd,env=env,stdout=out,stderr=subprocess.STDOUT)
  if p.returncode:raise RuntimeError(str(log))

@@ -1,6 +1,6 @@
 # Performance exploration, third round
 
-Start with [RESULTS.md](RESULTS.md), [ablation_summary.csv](results/ablation_summary.csv), and [AUDIT.json](results/AUDIT.json). This directory preserves quick screens as well as the subsequently repeated design points. It is a local research snapshot; these changes have not been pushed to GitHub. The earlier two rounds remain unchanged.
+Start with [RESULTS.md](RESULTS.md), [ablation_summary.csv](results/ablation_summary.csv), and [AUDIT.json](results/AUDIT.json). This published directory preserves the historical third-round screens and repeated design points. Its original-machine commands below are provenance for that phase. For the submitted final source and portable commands, use [the artifact reproduction guide](../../../docs/REPRODUCE.md); earlier evidence remains unchanged.
 
 ## What changed
 

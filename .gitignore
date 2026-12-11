@@ -10,6 +10,7 @@
 /rtl-mutation-output/
 /rtl-before-reference/
 /rtl-before-cost/
+/reproduction-output/
 __pycache__/
 *.pyc
 # Private review correspondence; retained locally with the review package.

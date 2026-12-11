@@ -1,12 +1,12 @@
 """Targeted v4 integration and arbitrary-order packet bookkeeping checks."""
 import json,os,subprocess,tempfile
 from pathlib import Path
-HERE=Path(__file__).resolve().parent;OUT=HERE/'results/validation';OUT.mkdir(parents=True,exist_ok=True)
-ROOT=Path('/home/zhao2003/cs254a_project3/vortex_closure_20261210')
+from repro_config import vortex_root, output_dir, log_path
+HERE=Path(__file__).resolve().parent;OUT=output_dir('validation')
+ROOT=vortex_root()
 def run(cmd,log,env=None):
  with log.open('w') as f:p=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT,env=env)
  if p.returncode:raise RuntimeError(str(log))
-run(['python3',str(HERE/'prepare_validation.py')],OUT/'prepare.log')
 with tempfile.TemporaryDirectory(prefix='packet-test-') as tmp:
  cpp=Path(tmp)/'test.cpp';cpp.write_bytes((HERE/'packet_completion_test.cpp').read_bytes());exe=Path(tmp)/'packet_test'
  assert (HERE/'packet_completion.h').read_bytes()==(ROOT/'sim/simx/packet_completion.h').read_bytes()

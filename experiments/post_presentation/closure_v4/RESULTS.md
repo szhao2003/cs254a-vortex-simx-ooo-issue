@@ -97,4 +97,4 @@ This now gives the instructor evidence for the main frontend cost and its timing
 - P1 key ablations and expanded-window local cost: completed, including boundary/candidate attribution and negative outcomes.
 - Evidence checks: 144 performance runs/72 identical repeat pairs, 60 FCSR integration runs/10,496 checked outputs, 12 frontend/memory regressions, local RTL reference campaigns, mapped-cell area sums, and clean patch/source reconstruction.
 
-Use registered-feedback results as the conservative main conclusion and fast results as a timing-assumption comparison. Preserve optimized in-order as an alternative when expanded issue does not help. Source/patch hashes freeze the final local snapshot; no final report/slides were rewritten and nothing was pushed to GitHub.
+Use registered-feedback results as the conservative main conclusion and fast results as a timing-assumption comparison. Preserve optimized in-order as an alternative when expanded issue does not help. Source/patch hashes identify the published implementation. The report is submitted separately; [the artifact guide](../../../docs/REPRODUCE.md) provides portable build and fresh-synthesis commands.
