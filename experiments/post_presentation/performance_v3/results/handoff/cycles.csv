@@ -1,0 +1,85 @@
+workload,args,warps,buffer_slots,scan_depth,data_link_latency,policy,cycles,instrs,bypasses,load_bypasses,fp_bypasses,early_handoffs,line_hits,nonempty_warp_cycles,supplied_at_most_2,max_selected,kernel_sha256,log
+controlled8,-n4 -x4 -y1,1,8,9,0,original_i,11173,1140,0,0,0,0,0,2637,2364,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/original_i.log
+controlled8,-n4 -x4 -y1,1,8,9,0,original_alu,11173,1140,58,0,0,0,0,2523,2523,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/original_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,0,line_i,8343,1140,0,0,0,0,1035,6912,1290,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/line_i.log
+controlled8,-n4 -x4 -y1,1,8,9,0,stream_i,8283,1140,0,0,0,1027,1035,7046,1180,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/stream_i.log
+controlled8,-n4 -x4 -y1,1,8,9,0,stream_alu,7995,1140,256,0,0,1027,1035,6758,1465,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/stream_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,0,stream_load,7995,1140,256,0,0,1027,1035,6758,1465,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/stream_load.log
+controlled8,-n4 -x4 -y1,1,8,9,0,stream_all,7995,1140,256,0,0,1027,1035,6758,1465,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link0/stream_all.log
+conv3,-n16,1,8,9,0,original_i,50896,5060,0,0,0,0,0,10583,10221,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/original_i.log
+conv3,-n16,1,8,9,0,original_alu,50896,5060,0,0,0,0,0,10583,10221,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/original_alu.log
+conv3,-n16,1,8,9,0,line_i,31368,5060,0,0,0,0,4675,20701,8489,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/line_i.log
+conv3,-n16,1,8,9,0,stream_i,29944,5060,0,0,0,4163,4675,22623,6456,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/stream_i.log
+conv3,-n16,1,8,9,0,stream_alu,29944,5060,63,0,0,4163,4675,22623,6456,1,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/stream_alu.log
+conv3,-n16,1,8,9,0,stream_load,28577,5060,383,256,0,4163,4675,21256,6393,5,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/stream_load.log
+conv3,-n16,1,8,9,0,stream_all,28030,5060,511,192,192,4163,4675,20709,6398,7,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link0/stream_all.log
+mstress,-n32,1,8,9,0,original_i,17481,1881,0,0,0,0,0,2048,1986,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/original_i.log
+mstress,-n32,1,8,9,0,original_alu,17481,1881,4,0,0,0,0,2044,1998,1,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/original_alu.log
+mstress,-n32,1,8,9,0,line_i,9975,1881,0,0,0,0,1719,8974,870,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/line_i.log
+mstress,-n32,1,8,9,0,stream_i,9943,1881,0,0,0,1838,1719,9221,370,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/stream_i.log
+mstress,-n32,1,8,9,0,stream_alu,9972,1881,192,0,0,1838,1719,9250,371,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/stream_alu.log
+mstress,-n32,1,8,9,0,stream_load,9534,1881,330,128,0,1838,1719,8811,372,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/stream_load.log
+mstress,-n32,1,8,9,0,stream_all,9534,1881,330,128,0,1838,1719,8811,372,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link0/stream_all.log
+controlled8,-n4 -x4 -y1,1,8,9,8,original_i,11292,1140,0,0,0,0,0,3564,2729,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/original_i.log
+controlled8,-n4 -x4 -y1,1,8,9,8,original_alu,11286,1140,121,0,0,0,0,3088,3088,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/original_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,8,line_i,9495,1140,0,0,0,0,1035,8064,1930,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/line_i.log
+controlled8,-n4 -x4 -y1,1,8,9,8,stream_i,9435,1140,0,0,0,1027,1035,8198,1820,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/stream_i.log
+controlled8,-n4 -x4 -y1,1,8,9,8,stream_alu,9051,1140,256,0,0,1027,1035,7814,2105,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/stream_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,8,stream_load,9051,1140,256,0,0,1027,1035,7814,2105,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/stream_load.log
+controlled8,-n4 -x4 -y1,1,8,9,8,stream_all,9051,1140,256,0,0,1027,1035,7814,2105,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link8/stream_all.log
+conv3,-n16,1,8,9,8,original_i,52386,5060,0,0,0,0,0,14730,13375,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/original_i.log
+conv3,-n16,1,8,9,8,original_alu,52386,5060,0,0,0,0,0,14730,13375,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/original_alu.log
+conv3,-n16,1,8,9,8,line_i,35336,5060,0,0,0,0,4675,24669,9704,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/line_i.log
+conv3,-n16,1,8,9,8,stream_i,33912,5060,0,0,0,4163,4675,26591,7800,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/stream_i.log
+conv3,-n16,1,8,9,8,stream_alu,33912,5060,63,0,0,4163,4675,26591,7800,1,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/stream_alu.log
+conv3,-n16,1,8,9,8,stream_load,31291,5060,383,256,0,4163,4675,23970,7417,5,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/stream_load.log
+conv3,-n16,1,8,9,8,stream_all,31105,5060,511,192,192,4163,4675,23784,7422,7,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link8/stream_all.log
+mstress,-n32,1,8,9,8,original_i,17497,1881,0,0,0,0,0,4391,4247,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/original_i.log
+mstress,-n32,1,8,9,8,original_alu,17497,1881,6,0,0,0,0,4391,4299,1,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/original_alu.log
+mstress,-n32,1,8,9,8,line_i,12039,1881,0,0,0,0,1719,11051,531,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/line_i.log
+mstress,-n32,1,8,9,8,stream_i,12015,1881,0,0,0,1838,1719,11293,384,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/stream_i.log
+mstress,-n32,1,8,9,8,stream_alu,12046,1881,192,0,0,1838,1719,11324,383,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/stream_alu.log
+mstress,-n32,1,8,9,8,stream_load,11602,1881,324,128,0,1838,1719,10879,384,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/stream_load.log
+mstress,-n32,1,8,9,8,stream_all,11602,1881,324,128,0,1838,1719,10879,384,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link8/stream_all.log
+controlled8,-n4 -x4 -y1,1,8,9,24,original_i,12655,1140,0,0,0,0,0,7708,5319,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/original_i.log
+controlled8,-n4 -x4 -y1,1,8,9,24,original_alu,12523,1140,232,0,0,0,0,5967,5601,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/original_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,24,line_i,11799,1140,0,0,0,0,1035,10368,3210,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/line_i.log
+controlled8,-n4 -x4 -y1,1,8,9,24,stream_i,11739,1140,0,0,0,1027,1035,10502,3100,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/stream_i.log
+controlled8,-n4 -x4 -y1,1,8,9,24,stream_alu,11355,1140,256,0,0,1027,1035,10118,3385,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/stream_alu.log
+controlled8,-n4 -x4 -y1,1,8,9,24,stream_load,11355,1140,256,0,0,1027,1035,10118,3385,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/stream_load.log
+controlled8,-n4 -x4 -y1,1,8,9,24,stream_all,11355,1140,256,0,0,1027,1035,10118,3385,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w1-link24/stream_all.log
+conv3,-n16,1,8,9,24,original_i,58520,5060,0,0,0,0,0,23829,12168,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/original_i.log
+conv3,-n16,1,8,9,24,original_alu,58520,5060,0,0,0,0,0,23829,12168,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/original_alu.log
+conv3,-n16,1,8,9,24,line_i,43528,5060,0,0,0,0,4675,32861,11752,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/line_i.log
+conv3,-n16,1,8,9,24,stream_i,42104,5060,0,0,0,4163,4675,34783,9848,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/stream_i.log
+conv3,-n16,1,8,9,24,stream_alu,42104,5060,63,0,0,4163,4675,34783,9848,1,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/stream_alu.log
+conv3,-n16,1,8,9,24,stream_load,38371,5060,441,256,0,4163,4675,31050,9879,5,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/stream_load.log
+conv3,-n16,1,8,9,24,stream_all,38301,5060,511,192,128,4163,4675,30980,9918,7,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w1-link24/stream_all.log
+mstress,-n32,1,8,9,24,original_i,17556,1881,0,0,0,0,0,11415,4394,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/original_i.log
+mstress,-n32,1,8,9,24,original_alu,17556,1881,192,0,0,0,0,11384,4999,3,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/original_alu.log
+mstress,-n32,1,8,9,24,line_i,16180,1881,0,0,0,0,1719,15192,553,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/line_i.log
+mstress,-n32,1,8,9,24,stream_i,16175,1881,0,0,0,1838,1719,15453,416,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/stream_i.log
+mstress,-n32,1,8,9,24,stream_alu,16205,1881,192,0,0,1838,1719,15483,415,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/stream_alu.log
+mstress,-n32,1,8,9,24,stream_load,15760,1881,320,128,0,1838,1719,15037,416,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/stream_load.log
+mstress,-n32,1,8,9,24,stream_all,15760,1881,320,128,0,1838,1719,15037,416,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w1-link24/stream_all.log
+controlled8,-n4 -x4 -y1,4,8,9,0,original_i,3085,1152,0,0,0,0,0,8535,4586,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/original_i.log
+controlled8,-n4 -x4 -y1,4,8,9,0,original_alu,2974,1152,97,0,0,0,0,7602,6550,1,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/original_alu.log
+controlled8,-n4 -x4 -y1,4,8,9,0,line_i,2892,1152,0,0,0,0,993,9770,1885,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/line_i.log
+controlled8,-n4 -x4 -y1,4,8,9,0,stream_i,2851,1152,0,0,0,1036,1009,9428,1751,0,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/stream_i.log
+controlled8,-n4 -x4 -y1,4,8,9,0,stream_alu,2640,1152,176,0,0,1036,968,8817,1754,2,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/stream_alu.log
+controlled8,-n4 -x4 -y1,4,8,9,0,stream_load,2640,1152,176,0,0,1036,968,8817,1754,2,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/stream_load.log
+controlled8,-n4 -x4 -y1,4,8,9,0,stream_all,2640,1152,176,0,0,1036,968,8817,1754,2,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395,results/handoff/controlled8-w4-link0/stream_all.log
+conv3,-n16,4,8,9,0,original_i,13019,5072,0,0,0,0,0,14163,12924,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/original_i.log
+conv3,-n16,4,8,9,0,original_alu,13019,5072,2,0,0,0,0,14160,12947,1,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/original_alu.log
+conv3,-n16,4,8,9,0,line_i,10392,5072,0,0,0,0,2956,22441,12604,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/line_i.log
+conv3,-n16,4,8,9,0,stream_i,9710,5072,0,0,0,4172,3332,26350,7963,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/stream_i.log
+conv3,-n16,4,8,9,0,stream_alu,9726,5072,67,0,0,4172,3211,26069,8261,1,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/stream_alu.log
+conv3,-n16,4,8,9,0,stream_load,9280,5072,416,306,0,4172,3359,24571,8150,6,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/stream_load.log
+conv3,-n16,4,8,9,0,stream_all,9132,5072,556,256,194,4172,3387,23913,8080,7,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/handoff/conv3-w4-link0/stream_all.log
+mstress,-n8,4,8,9,0,original_i,4766,1956,0,0,0,0,0,7934,7018,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/original_i.log
+mstress,-n8,4,8,9,0,original_alu,4765,1956,81,0,0,0,0,7152,6550,3,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/original_alu.log
+mstress,-n8,4,8,9,0,line_i,3668,1956,0,0,0,0,1251,12512,2427,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/line_i.log
+mstress,-n8,4,8,9,0,stream_i,3672,1956,0,0,0,1880,1410,12949,825,0,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/stream_i.log
+mstress,-n8,4,8,9,0,stream_alu,3641,1956,100,0,0,1880,1436,12870,772,8,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/stream_alu.log
+mstress,-n8,4,8,9,0,stream_load,3591,1956,202,79,0,1880,1515,12809,948,6,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/stream_load.log
+mstress,-n8,4,8,9,0,stream_all,3591,1956,202,79,0,1880,1515,12809,948,6,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d,results/handoff/mstress-w4-link0/stream_all.log

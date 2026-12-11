@@ -1,0 +1,29 @@
+#include <vx_spawn2.h>
+#include "common.h"
+
+__kernel void kernel_main(kernel_arg_t* __UNIFORM__ arg) {
+    auto src0 = reinterpret_cast<const TYPE*>(arg->src0_addr);
+    auto src1 = reinterpret_cast<const TYPE*>(arg->src1_addr);
+    auto dst = reinterpret_cast<TYPE*>(arg->dst_addr);
+    const size_t x = blockIdx.x * blockDim.x + threadIdx.x;
+    const size_t start = x * arg->task_size;
+    for (size_t i = 0; i < arg->task_size; ++i) {
+        const size_t index = start + i;
+        TYPE lhs, rhs, sum, work0;
+        asm volatile(
+            "lw %[lhs], 0(%[src0])\n\t"
+            "lw %[rhs], 0(%[src1])\n\t"
+            "add %[sum], %[lhs], %[rhs]\n\t"
+            "addi %[sum], %[sum], 0\n\t"
+            "addi %[sum], %[sum], 0\n\t"
+            "addi %[sum], %[sum], 0\n\t"
+            "xor %[work0], %[src0], %[src0]\n\t"
+            "addi %[sum], %[sum], 0\n\t"
+            "or %[sum], %[sum], %[work0]\n\t"
+            "sw %[sum], 0(%[dst])\n\t"
+            : [lhs] "=&r"(lhs), [rhs] "=&r"(rhs), [sum] "=&r"(sum), [work0] "=&r"(work0)
+            : [src0] "r"(src0 + index), [src1] "r"(src1 + index),
+              [dst] "r"(dst + index)
+            : "memory");
+    }
+}

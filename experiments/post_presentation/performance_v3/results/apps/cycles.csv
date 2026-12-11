@@ -1,0 +1,51 @@
+workload,args,warps,buffer_slots,scan_depth,data_link_latency,policy,status,cycles,instrs,bypasses,load_bypasses,fp_bypasses,kernel_sha256,log
+mixfu,-n8 -i16,1,8,9,0,original_i,passed,87648,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b8/original_i.log
+mixfu,-n8 -i16,1,8,9,0,stream_i,passed,63655,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b8/stream_i.log
+mixfu,-n8 -i16,1,8,9,0,stream_all,passed,63359,8980,3052,0,348,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b8/stream_all.log
+mixfu,-n8 -i16,1,8,9,0,flags_i,passed,34932,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b8/flags_i.log
+mixfu,-n8 -i16,1,8,9,0,flags_all,passed,34301,8980,1861,0,458,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b8/flags_all.log
+softmax,-n16,1,8,9,0,original_i,passed,1262570,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b8/original_i.log
+softmax,-n16,1,8,9,0,stream_i,passed,678644,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b8/stream_i.log
+softmax,-n16,1,8,9,0,stream_all,passed,673873,116918,5579,4,4,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b8/stream_all.log
+softmax,-n16,1,8,9,0,flags_i,passed,678644,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b8/flags_i.log
+softmax,-n16,1,8,9,0,flags_all,passed,673873,116918,5579,4,4,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b8/flags_all.log
+jacobi,-n16,1,8,9,0,original_i,passed,160072,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b8/original_i.log
+jacobi,-n16,1,8,9,0,stream_i,passed,88989,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b8/stream_i.log
+jacobi,-n16,1,8,9,0,stream_all,passed,88574,14112,426,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b8/stream_all.log
+jacobi,-n16,1,8,9,0,flags_i,passed,88989,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b8/flags_i.log
+jacobi,-n16,1,8,9,0,flags_all,passed,88574,14112,426,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b8/flags_all.log
+pathfinder,-n16,1,8,9,0,original_i,passed,35613,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b8/original_i.log
+pathfinder,-n16,1,8,9,0,stream_i,passed,28116,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b8/stream_i.log
+pathfinder,-n16,1,8,9,0,stream_all,passed,27516,2880,120,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b8/stream_all.log
+pathfinder,-n16,1,8,9,0,flags_i,passed,28116,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b8/flags_i.log
+pathfinder,-n16,1,8,9,0,flags_all,passed,27516,2880,120,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b8/flags_all.log
+conv3,-n32,1,8,9,0,original_i,passed,202768,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b8/original_i.log
+conv3,-n32,1,8,9,0,stream_i,passed,119052,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b8/stream_i.log
+conv3,-n32,1,8,9,0,stream_all,passed,111391,20228,2047,768,768,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b8/stream_all.log
+conv3,-n32,1,8,9,0,flags_i,passed,119052,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b8/flags_i.log
+conv3,-n32,1,8,9,0,flags_all,passed,111391,20228,2047,768,768,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b8/flags_all.log
+mixfu,-n8 -i16,1,16,17,0,original_i,passed,87648,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b16/original_i.log
+mixfu,-n8 -i16,1,16,17,0,stream_i,passed,63655,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b16/stream_i.log
+mixfu,-n8 -i16,1,16,17,0,stream_all,passed,63359,8980,3052,0,348,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b16/stream_all.log
+mixfu,-n8 -i16,1,16,17,0,flags_i,passed,34920,8980,0,0,0,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b16/flags_i.log
+mixfu,-n8 -i16,1,16,17,0,flags_all,passed,34301,8980,1861,0,458,96fed8dcb6e6f4fb386b4c6bfe265cbc69ed72ffa79ebc80b2a4ef8295cec191,results/apps/mixfu-b16/flags_all.log
+softmax,-n16,1,16,17,0,original_i,passed,1262570,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b16/original_i.log
+softmax,-n16,1,16,17,0,stream_i,passed,678638,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b16/stream_i.log
+softmax,-n16,1,16,17,0,stream_all,passed,673678,116918,5579,4,4,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b16/stream_all.log
+softmax,-n16,1,16,17,0,flags_i,passed,678638,116918,0,0,0,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b16/flags_i.log
+softmax,-n16,1,16,17,0,flags_all,passed,673678,116918,5579,4,4,dc45ea2f7b42ffd44c5150af6e2da9edc070233bd2747220a5b6d593d964b64d,results/apps/softmax-b16/flags_all.log
+jacobi,-n16,1,16,17,0,original_i,passed,160072,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b16/original_i.log
+jacobi,-n16,1,16,17,0,stream_i,passed,88989,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b16/stream_i.log
+jacobi,-n16,1,16,17,0,stream_all,passed,88574,14112,426,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b16/stream_all.log
+jacobi,-n16,1,16,17,0,flags_i,passed,88989,14112,0,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b16/flags_i.log
+jacobi,-n16,1,16,17,0,flags_all,passed,88574,14112,426,0,0,2863032b1f9ea88b03eade92069aeff78d72b5cf7982aaca4851ca8bbd6f5bc2,results/apps/jacobi-b16/flags_all.log
+pathfinder,-n16,1,16,17,0,original_i,passed,35613,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b16/original_i.log
+pathfinder,-n16,1,16,17,0,stream_i,passed,28116,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b16/stream_i.log
+pathfinder,-n16,1,16,17,0,stream_all,passed,27516,2880,120,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b16/stream_all.log
+pathfinder,-n16,1,16,17,0,flags_i,passed,28116,2880,0,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b16/flags_i.log
+pathfinder,-n16,1,16,17,0,flags_all,passed,27516,2880,120,0,0,ba0d56d15b36c39f6a53435041e3b1cb091561eaa94880fef79e2794299b421f,results/apps/pathfinder-b16/flags_all.log
+conv3,-n32,1,16,17,0,original_i,passed,202768,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b16/original_i.log
+conv3,-n32,1,16,17,0,stream_i,passed,119052,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b16/stream_i.log
+conv3,-n32,1,16,17,0,stream_all,passed,111391,20228,2047,768,768,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b16/stream_all.log
+conv3,-n32,1,16,17,0,flags_i,passed,119052,20228,0,0,0,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b16/flags_i.log
+conv3,-n32,1,16,17,0,flags_all,passed,111391,20228,2047,768,768,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d,results/apps/conv3-b16/flags_all.log

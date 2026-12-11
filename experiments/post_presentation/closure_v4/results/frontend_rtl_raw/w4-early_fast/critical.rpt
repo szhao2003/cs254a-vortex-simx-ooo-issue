@@ -1,0 +1,197 @@
+Startpoint: _4810_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[31] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4810_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4810_/Q (DFF_X1)
+   0.0137    0.1128 v _3604_/ZN (INV_X1)
+   0.6419    0.7547 ^ _3625_/ZN (OAI211_X1)
+   0.6532    1.4079 ^ _3645_/Z (MUX2_X1)
+   0.1511    1.5590 ^ _4143_/ZN (AND4_X1)
+   0.0498    1.6087 v _4152_/ZN (NAND4_X1)
+   0.1224    1.7311 ^ _4163_/ZN (NOR4_X1)
+   0.0674    1.7986 v _4173_/ZN (NAND4_X1)
+   0.1569    1.9555 ^ _4184_/ZN (NOR4_X1)
+   0.0724    2.0278 v _4194_/ZN (NAND4_X1)
+   0.1593    2.1871 ^ _4205_/ZN (NOR4_X1)
+   0.0618    2.2489 v _4215_/ZN (NAND4_X1)
+   0.0747    2.3236 ^ _4219_/ZN (NOR2_X1)
+   0.0384    2.3620 v _4228_/ZN (NAND4_X1)
+   0.0411    2.4030 v _4231_/ZN (XNOR2_X1)
+   0.0000    2.4030 v handoff_pc[31] (out)
+             2.4030   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.4030   data arrival time
+-------------------------------------------------------------
+            -0.5030   slack (VIOLATED)
+
+
+Startpoint: _4810_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[30] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4810_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4810_/Q (DFF_X1)
+   0.0137    0.1128 v _3604_/ZN (INV_X1)
+   0.6419    0.7547 ^ _3625_/ZN (OAI211_X1)
+   0.6532    1.4079 ^ _3645_/Z (MUX2_X1)
+   0.1511    1.5590 ^ _4143_/ZN (AND4_X1)
+   0.0498    1.6087 v _4152_/ZN (NAND4_X1)
+   0.1224    1.7311 ^ _4163_/ZN (NOR4_X1)
+   0.0674    1.7986 v _4173_/ZN (NAND4_X1)
+   0.1569    1.9555 ^ _4184_/ZN (NOR4_X1)
+   0.0724    2.0278 v _4194_/ZN (NAND4_X1)
+   0.1593    2.1871 ^ _4205_/ZN (NOR4_X1)
+   0.0618    2.2489 v _4215_/ZN (NAND4_X1)
+   0.0747    2.3236 ^ _4219_/ZN (NOR2_X1)
+   0.0298    2.3534 v _4225_/ZN (NAND3_X1)
+   0.0391    2.3925 v _4229_/ZN (XNOR2_X1)
+   0.0000    2.3925 v handoff_pc[30] (out)
+             2.3925   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.3925   data arrival time
+-------------------------------------------------------------
+            -0.4925   slack (VIOLATED)
+
+
+Startpoint: _4810_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[29] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4810_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4810_/Q (DFF_X1)
+   0.0137    0.1128 v _3604_/ZN (INV_X1)
+   0.6419    0.7547 ^ _3625_/ZN (OAI211_X1)
+   0.6532    1.4079 ^ _3645_/Z (MUX2_X1)
+   0.1511    1.5590 ^ _4143_/ZN (AND4_X1)
+   0.0498    1.6087 v _4152_/ZN (NAND4_X1)
+   0.1224    1.7311 ^ _4163_/ZN (NOR4_X1)
+   0.0674    1.7986 v _4173_/ZN (NAND4_X1)
+   0.1569    1.9555 ^ _4184_/ZN (NOR4_X1)
+   0.0724    2.0278 v _4194_/ZN (NAND4_X1)
+   0.1593    2.1871 ^ _4205_/ZN (NOR4_X1)
+   0.0618    2.2489 v _4215_/ZN (NAND4_X1)
+   0.0747    2.3236 ^ _4219_/ZN (NOR2_X1)
+   0.0216    2.3452 v _4222_/ZN (NAND2_X1)
+   0.0374    2.3827 v _4226_/ZN (XNOR2_X1)
+   0.0000    2.3827 v handoff_pc[29] (out)
+             2.3827   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.3827   data arrival time
+-------------------------------------------------------------
+            -0.4827   slack (VIOLATED)
+
+
+Startpoint: _4810_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[28] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4810_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4810_/Q (DFF_X1)
+   0.0137    0.1128 v _3604_/ZN (INV_X1)
+   0.6419    0.7547 ^ _3625_/ZN (OAI211_X1)
+   0.6532    1.4079 ^ _3645_/Z (MUX2_X1)
+   0.1511    1.5590 ^ _4143_/ZN (AND4_X1)
+   0.0498    1.6087 v _4152_/ZN (NAND4_X1)
+   0.1224    1.7311 ^ _4163_/ZN (NOR4_X1)
+   0.0674    1.7986 v _4173_/ZN (NAND4_X1)
+   0.1569    1.9555 ^ _4184_/ZN (NOR4_X1)
+   0.0724    2.0278 v _4194_/ZN (NAND4_X1)
+   0.1593    2.1871 ^ _4205_/ZN (NOR4_X1)
+   0.0618    2.2489 v _4215_/ZN (NAND4_X1)
+   0.0747    2.3236 ^ _4219_/ZN (NOR2_X1)
+   0.0461    2.3697 ^ _4223_/Z (XOR2_X1)
+   0.0000    2.3697 ^ handoff_pc[28] (out)
+             2.3697   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.3697   data arrival time
+-------------------------------------------------------------
+            -0.4697   slack (VIOLATED)
+
+
+Startpoint: _4810_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[27] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4810_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4810_/Q (DFF_X1)
+   0.0137    0.1128 v _3604_/ZN (INV_X1)
+   0.6419    0.7547 ^ _3625_/ZN (OAI211_X1)
+   0.6532    1.4079 ^ _3645_/Z (MUX2_X1)
+   0.1511    1.5590 ^ _4143_/ZN (AND4_X1)
+   0.0498    1.6087 v _4152_/ZN (NAND4_X1)
+   0.1224    1.7311 ^ _4163_/ZN (NOR4_X1)
+   0.0674    1.7986 v _4173_/ZN (NAND4_X1)
+   0.1569    1.9555 ^ _4184_/ZN (NOR4_X1)
+   0.0724    2.0278 v _4194_/ZN (NAND4_X1)
+   0.1593    2.1871 ^ _4205_/ZN (NOR4_X1)
+   0.0618    2.2489 v _4215_/ZN (NAND4_X1)
+   0.0502    2.2991 v _4220_/ZN (XNOR2_X1)
+   0.0000    2.2991 v handoff_pc[27] (out)
+             2.2991   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.2991   data arrival time
+-------------------------------------------------------------
+            -0.3991   slack (VIOLATED)
+
+

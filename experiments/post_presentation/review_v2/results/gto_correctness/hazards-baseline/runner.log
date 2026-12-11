@@ -1,0 +1,4 @@
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/hazards-baseline/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/hazards-baseline/trace.log:PERF: instrs=220, cycles=738, IPC=0.298
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/hazards-baseline/b1_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/hazards-baseline/b1_release.log:PERF: instrs=220, cycles=738, IPC=0.298

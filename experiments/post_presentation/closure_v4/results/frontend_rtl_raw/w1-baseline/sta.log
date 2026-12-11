@@ -1,0 +1,46 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _4562_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[31] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4562_/CK (DFF_X1)
+   0.0991    0.0991 ^ _4562_/Q (DFF_X1)
+   0.0137    0.1128 v _3354_/ZN (INV_X1)
+   0.6325    0.7453 ^ _3377_/ZN (OAI211_X1)
+   0.6088    1.3540 ^ _3497_/Z (MUX2_X1)
+   0.1365    1.4906 ^ _3504_/ZN (AND4_X1)
+   0.0476    1.5382 v _3513_/ZN (NAND4_X1)
+   0.1151    1.6533 ^ _3524_/ZN (NOR4_X1)
+   0.0943    1.7476 ^ _3534_/ZN (AND4_X1)
+   0.0693    1.8169 ^ _3543_/ZN (AND4_X1)
+   0.0440    1.8609 v _3552_/ZN (NAND4_X1)
+   0.1514    2.0123 ^ _3563_/ZN (NOR4_X1)
+   0.0618    2.0741 v _3573_/ZN (NAND4_X1)
+   0.0747    2.1487 ^ _3577_/ZN (NOR2_X1)
+   0.0384    2.1871 v _3586_/ZN (NAND4_X1)
+   0.0411    2.2282 v _3589_/ZN (XNOR2_X1)
+   0.0000    2.2282 v handoff_pc[31] (out)
+             2.2282   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -2.2282   data arrival time
+-------------------------------------------------------------
+            -0.3282   slack (VIOLATED)
+
+

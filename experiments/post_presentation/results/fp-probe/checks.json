@@ -1,0 +1,30 @@
+[
+  {
+    "policy": "baseline",
+    "war_checks": 32,
+    "independent_checks": 32,
+    "successful_fp_crossings": 0,
+    "unique_issues": 1088
+  },
+  {
+    "policy": "s2",
+    "war_checks": 32,
+    "independent_checks": 32,
+    "successful_fp_crossings": 0,
+    "unique_issues": 1088
+  },
+  {
+    "policy": "fp2",
+    "war_checks": 32,
+    "independent_checks": 32,
+    "successful_fp_crossings": 32,
+    "unique_issues": 1088
+  },
+  {
+    "policy": "fp5",
+    "war_checks": 32,
+    "independent_checks": 32,
+    "successful_fp_crossings": 32,
+    "unique_issues": 1088
+  }
+]

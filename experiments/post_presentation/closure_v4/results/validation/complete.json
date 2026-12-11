@@ -1,0 +1,6 @@
+{
+  "packet_counter_targeted_test": "passed",
+  "fcsr_runs": 48,
+  "frontend_and_memory_runs": 12,
+  "registered_feedback_included": true
+}

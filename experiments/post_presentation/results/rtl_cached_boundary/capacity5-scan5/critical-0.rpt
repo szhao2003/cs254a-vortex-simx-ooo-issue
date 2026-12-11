@@ -1,0 +1,215 @@
+Startpoint: _1515_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1454_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+------------------------------------------------------------------------------------
+                   0.0000    0.0000    0.0000   clock clk (rise edge)
+                             0.0000    0.0000   clock network delay (ideal)
+                   0.0000    0.0000    0.0000 ^ _1515_/CK (DFF_X1)
+                   0.0217    0.1015    0.1015 v _1515_/Q (DFF_X1)
+   11   13.0288                                 occupancy[1] (net)
+                   0.0217    0.0000    0.1015 v _1019_/A2 (OR2_X1)
+                   0.0123    0.0620    0.1635 v _1019_/ZN (OR2_X1)
+    3    5.0179                                 _0478_ (net)
+                   0.0123    0.0000    0.1635 v _1058_/B1 (AOI21_X1)
+                   0.0900    0.1023    0.2658 ^ _1058_/ZN (AOI21_X1)
+    8   16.3972                                 _0484_ (net)
+                   0.0900    0.0000    0.2658 ^ _1255_/A2 (NAND3_X1)
+                   0.2051    0.2742    0.5401 v _1255_/ZN (NAND3_X1)
+   31   78.1105                                 _0591_ (net)
+                   0.2051    0.0000    0.5401 v _1256_/B2 (AOI21_X1)
+                   0.3821    0.5427    1.0828 ^ _1256_/ZN (AOI21_X1)
+   30   79.2467                                 _0592_ (net)
+                   0.3821    0.0000    1.0829 ^ _1258_/S (MUX2_X1)
+                   0.0143    0.0593    1.1421 v _1258_/Z (MUX2_X1)
+    1    1.3721                                 _0260_ (net)
+                   0.0143    0.0000    1.1421 v _1454_/D (DFF_X1)
+                                       1.1421   data arrival time
+
+                   0.0000    2.0000    2.0000   clock clk (rise edge)
+                             0.0000    2.0000   clock network delay (ideal)
+                             0.0000    2.0000   clock reconvergence pessimism
+                                       2.0000 ^ _1454_/CK (DFF_X1)
+                            -0.0425    1.9575   library setup time
+                                       1.9575   data required time
+------------------------------------------------------------------------------------
+                                       1.9575   data required time
+                                      -1.1421   data arrival time
+------------------------------------------------------------------------------------
+                                       0.8153   slack (MET)
+
+
+Startpoint: _1515_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1455_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+------------------------------------------------------------------------------------
+                   0.0000    0.0000    0.0000   clock clk (rise edge)
+                             0.0000    0.0000   clock network delay (ideal)
+                   0.0000    0.0000    0.0000 ^ _1515_/CK (DFF_X1)
+                   0.0217    0.1015    0.1015 v _1515_/Q (DFF_X1)
+   11   13.0288                                 occupancy[1] (net)
+                   0.0217    0.0000    0.1015 v _1019_/A2 (OR2_X1)
+                   0.0123    0.0620    0.1635 v _1019_/ZN (OR2_X1)
+    3    5.0179                                 _0478_ (net)
+                   0.0123    0.0000    0.1635 v _1058_/B1 (AOI21_X1)
+                   0.0900    0.1023    0.2658 ^ _1058_/ZN (AOI21_X1)
+    8   16.3972                                 _0484_ (net)
+                   0.0900    0.0000    0.2658 ^ _1255_/A2 (NAND3_X1)
+                   0.2051    0.2742    0.5401 v _1255_/ZN (NAND3_X1)
+   31   78.1105                                 _0591_ (net)
+                   0.2051    0.0000    0.5401 v _1256_/B2 (AOI21_X1)
+                   0.3821    0.5427    1.0828 ^ _1256_/ZN (AOI21_X1)
+   30   79.2467                                 _0592_ (net)
+                   0.3821    0.0000    1.0829 ^ _1260_/S (MUX2_X1)
+                   0.0143    0.0593    1.1421 v _1260_/Z (MUX2_X1)
+    1    1.3721                                 _0261_ (net)
+                   0.0143    0.0000    1.1421 v _1455_/D (DFF_X1)
+                                       1.1421   data arrival time
+
+                   0.0000    2.0000    2.0000   clock clk (rise edge)
+                             0.0000    2.0000   clock network delay (ideal)
+                             0.0000    2.0000   clock reconvergence pessimism
+                                       2.0000 ^ _1455_/CK (DFF_X1)
+                            -0.0425    1.9575   library setup time
+                                       1.9575   data required time
+------------------------------------------------------------------------------------
+                                       1.9575   data required time
+                                      -1.1421   data arrival time
+------------------------------------------------------------------------------------
+                                       0.8153   slack (MET)
+
+
+Startpoint: _1515_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1456_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+------------------------------------------------------------------------------------
+                   0.0000    0.0000    0.0000   clock clk (rise edge)
+                             0.0000    0.0000   clock network delay (ideal)
+                   0.0000    0.0000    0.0000 ^ _1515_/CK (DFF_X1)
+                   0.0217    0.1015    0.1015 v _1515_/Q (DFF_X1)
+   11   13.0288                                 occupancy[1] (net)
+                   0.0217    0.0000    0.1015 v _1019_/A2 (OR2_X1)
+                   0.0123    0.0620    0.1635 v _1019_/ZN (OR2_X1)
+    3    5.0179                                 _0478_ (net)
+                   0.0123    0.0000    0.1635 v _1058_/B1 (AOI21_X1)
+                   0.0900    0.1023    0.2658 ^ _1058_/ZN (AOI21_X1)
+    8   16.3972                                 _0484_ (net)
+                   0.0900    0.0000    0.2658 ^ _1255_/A2 (NAND3_X1)
+                   0.2051    0.2742    0.5401 v _1255_/ZN (NAND3_X1)
+   31   78.1105                                 _0591_ (net)
+                   0.2051    0.0000    0.5401 v _1256_/B2 (AOI21_X1)
+                   0.3821    0.5427    1.0828 ^ _1256_/ZN (AOI21_X1)
+   30   79.2467                                 _0592_ (net)
+                   0.3821    0.0000    1.0829 ^ _1262_/S (MUX2_X1)
+                   0.0143    0.0593    1.1421 v _1262_/Z (MUX2_X1)
+    1    1.3721                                 _0262_ (net)
+                   0.0143    0.0000    1.1421 v _1456_/D (DFF_X1)
+                                       1.1421   data arrival time
+
+                   0.0000    2.0000    2.0000   clock clk (rise edge)
+                             0.0000    2.0000   clock network delay (ideal)
+                             0.0000    2.0000   clock reconvergence pessimism
+                                       2.0000 ^ _1456_/CK (DFF_X1)
+                            -0.0425    1.9575   library setup time
+                                       1.9575   data required time
+------------------------------------------------------------------------------------
+                                       1.9575   data required time
+                                      -1.1421   data arrival time
+------------------------------------------------------------------------------------
+                                       0.8153   slack (MET)
+
+
+Startpoint: _1515_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1457_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+------------------------------------------------------------------------------------
+                   0.0000    0.0000    0.0000   clock clk (rise edge)
+                             0.0000    0.0000   clock network delay (ideal)
+                   0.0000    0.0000    0.0000 ^ _1515_/CK (DFF_X1)
+                   0.0217    0.1015    0.1015 v _1515_/Q (DFF_X1)
+   11   13.0288                                 occupancy[1] (net)
+                   0.0217    0.0000    0.1015 v _1019_/A2 (OR2_X1)
+                   0.0123    0.0620    0.1635 v _1019_/ZN (OR2_X1)
+    3    5.0179                                 _0478_ (net)
+                   0.0123    0.0000    0.1635 v _1058_/B1 (AOI21_X1)
+                   0.0900    0.1023    0.2658 ^ _1058_/ZN (AOI21_X1)
+    8   16.3972                                 _0484_ (net)
+                   0.0900    0.0000    0.2658 ^ _1255_/A2 (NAND3_X1)
+                   0.2051    0.2742    0.5401 v _1255_/ZN (NAND3_X1)
+   31   78.1105                                 _0591_ (net)
+                   0.2051    0.0000    0.5401 v _1256_/B2 (AOI21_X1)
+                   0.3821    0.5427    1.0828 ^ _1256_/ZN (AOI21_X1)
+   30   79.2467                                 _0592_ (net)
+                   0.3821    0.0000    1.0829 ^ _1264_/S (MUX2_X1)
+                   0.0143    0.0593    1.1421 v _1264_/Z (MUX2_X1)
+    1    1.3721                                 _0263_ (net)
+                   0.0143    0.0000    1.1421 v _1457_/D (DFF_X1)
+                                       1.1421   data arrival time
+
+                   0.0000    2.0000    2.0000   clock clk (rise edge)
+                             0.0000    2.0000   clock network delay (ideal)
+                             0.0000    2.0000   clock reconvergence pessimism
+                                       2.0000 ^ _1457_/CK (DFF_X1)
+                            -0.0425    1.9575   library setup time
+                                       1.9575   data required time
+------------------------------------------------------------------------------------
+                                       1.9575   data required time
+                                      -1.1421   data arrival time
+------------------------------------------------------------------------------------
+                                       0.8153   slack (MET)
+
+
+Startpoint: _1515_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1458_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout       Cap      Slew     Delay      Time   Description
+------------------------------------------------------------------------------------
+                   0.0000    0.0000    0.0000   clock clk (rise edge)
+                             0.0000    0.0000   clock network delay (ideal)
+                   0.0000    0.0000    0.0000 ^ _1515_/CK (DFF_X1)
+                   0.0217    0.1015    0.1015 v _1515_/Q (DFF_X1)
+   11   13.0288                                 occupancy[1] (net)
+                   0.0217    0.0000    0.1015 v _1019_/A2 (OR2_X1)
+                   0.0123    0.0620    0.1635 v _1019_/ZN (OR2_X1)
+    3    5.0179                                 _0478_ (net)
+                   0.0123    0.0000    0.1635 v _1058_/B1 (AOI21_X1)
+                   0.0900    0.1023    0.2658 ^ _1058_/ZN (AOI21_X1)
+    8   16.3972                                 _0484_ (net)
+                   0.0900    0.0000    0.2658 ^ _1255_/A2 (NAND3_X1)
+                   0.2051    0.2742    0.5401 v _1255_/ZN (NAND3_X1)
+   31   78.1105                                 _0591_ (net)
+                   0.2051    0.0000    0.5401 v _1256_/B2 (AOI21_X1)
+                   0.3821    0.5427    1.0828 ^ _1256_/ZN (AOI21_X1)
+   30   79.2467                                 _0592_ (net)
+                   0.3821    0.0000    1.0829 ^ _1266_/S (MUX2_X1)
+                   0.0143    0.0593    1.1421 v _1266_/Z (MUX2_X1)
+    1    1.3721                                 _0264_ (net)
+                   0.0143    0.0000    1.1421 v _1458_/D (DFF_X1)
+                                       1.1421   data arrival time
+
+                   0.0000    2.0000    2.0000   clock clk (rise edge)
+                             0.0000    2.0000   clock network delay (ideal)
+                             0.0000    2.0000   clock reconvergence pessimism
+                                       2.0000 ^ _1458_/CK (DFF_X1)
+                            -0.0425    1.9575   library setup time
+                                       1.9575   data required time
+------------------------------------------------------------------------------------
+                                       1.9575   data required time
+                                      -1.1421   data arrival time
+------------------------------------------------------------------------------------
+                                       0.8153   slack (MET)
+
+

@@ -1,0 +1,26 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/tests/regression/mixfu'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=1 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=4 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=1 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=4 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./mixfu -n16 -i64
+open device connection
+number of points: 16
+buffer size: 2048 bytes
+allocate device memory
+dev_dst=0x30000
+load kernel module
+start device
+wait for completion
+Error: exception: duplicate FCSR reservation
+terminate called after throwing an instance of 'std::runtime_error'
+  what():  unreserved FCSR packet
+Aborted (core dumped)
+make: *** [../common.mk:245: run-simx] Error 134
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/tests/regression/mixfu'

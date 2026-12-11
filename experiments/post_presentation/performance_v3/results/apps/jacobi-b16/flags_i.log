@@ -1,0 +1,56 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/jacobi'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=1 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=16 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=1 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=16 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./jacobi -n16
+open device connection
+number of points: 16
+data type: float
+allocate device memory
+dev_src0=0x30000
+dev_src1=0x30400
+dev_src2=0x30440
+dev_dst=0x30480
+allocate host buffers
+upload source buffer0
+upload source buffer1
+upload source buffer2
+load kernel module
+start device
+download destination buffer
+wait for completion
+upload source buffer1
+0
+download destination buffer
+verify result
+0.519844
+0.159249
+1.931251
+1.482591
+3.062732
+0.474745
+2.280196
+33.411312
+1.206096
+0.412028
+6.117527
+1.037577
+1.211579
+1.091994
+0.520430
+0.594901
+total_cycles=88989 total_insn=14112
+cleanup
+PERF: instrs=14112, cycles=88989, IPC=0.159
+WINDOW_STATS core=cluster0-socket0-core0 mode=b1 issued=14112 bypassed=0 blocked_no_candidate=16070 blocked_dependency=10730 blocked_fu=539 blocked_ready=1178 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=17 head_first=0 cross_fp=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=14112 occupancy_1=15132 blocked_occupancy_1=7049 selected_1=0 occupancy_2=8990 blocked_occupancy_2=8142 selected_2=0 occupancy_3=4967 blocked_occupancy_3=3773 selected_3=0 occupancy_4=4054 blocked_occupancy_4=3308 selected_4=0 occupancy_5=9518 blocked_occupancy_5=6245 selected_5=0 boundary=4494 non_alu=14824 scoreboard=26232 queued=12877 fu=1098 offered=0 lost=0
+PROTO_STATS core=cluster0-socket0-core0 line_buffer=1 cross_store=0 load_priority=0 buffer_slots=16 scan_depth=17 line_hits=12599 fetch_requests=1513 load_bypass=0 load_bypasses=0 fp_issue=0 fp_bypasses=0 early_pc=1 early_handoffs=10339 occupancy_0=0 selected_0=14112 occupancy_1=15132 selected_1=0 occupancy_2=8990 selected_2=0 occupancy_3=4967 selected_3=0 occupancy_4=4054 selected_4=0 occupancy_5=1909 selected_5=0 occupancy_6=1255 selected_6=0 occupancy_7=864 selected_7=0 occupancy_8=746 selected_8=0 occupancy_9=738 selected_9=0 occupancy_10=390 selected_10=0 occupancy_11=209 selected_11=0 occupancy_12=770 selected_12=0 occupancy_13=850 selected_13=0 occupancy_14=515 selected_14=0 occupancy_15=146 selected_15=0 occupancy_16=307 selected_16=0 occupancy_17=819 selected_17=0
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/jacobi'

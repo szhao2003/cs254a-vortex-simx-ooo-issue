@@ -1,0 +1,4 @@
+{'warps': 1, 'shared': 0, 'limit': 16, 'area_um2': 144.172, 'slack_ns': 1.2871, 'flops': 12, 'cells': 96}
+{'warps': 1, 'shared': 1, 'limit': 16, 'area_um2': 206.948, 'slack_ns': 1.2837, 'flops': 17, 'cells': 140}
+{'warps': 4, 'shared': 0, 'limit': 16, 'area_um2': 580.944, 'slack_ns': 0.9146, 'flops': 48, 'cells': 395}
+{'warps': 4, 'shared': 1, 'limit': 16, 'area_um2': 836.304, 'slack_ns': 0.8988, 'flops': 68, 'cells': 559}

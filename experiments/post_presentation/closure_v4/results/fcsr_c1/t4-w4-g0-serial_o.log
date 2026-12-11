@@ -1,0 +1,38 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/tests/regression/window_matrix'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_SIMD_WIDTH=4 -DVX_CFG_NUM_FPU_LANES=4 -DVX_CFG_NUM_ALU_LANES=4 -DVX_CFG_NUM_LSU_LANES=4 -DVX_CFG_NUM_SFU_LANES=4"     make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_SIMD_WIDTH=4 -DVX_CFG_NUM_FPU_LANES=4 -DVX_CFG_NUM_ALU_LANES=4 -DVX_CFG_NUM_LSU_LANES=4 -DVX_CFG_NUM_SFU_LANES=4"     make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./window_matrix -n4 -x4 -y1
+open device connection
+CONFIG cores=1, warps=4, threads=4
+data type: integer
+number of points: 128
+buffer size: 512 bytes
+allocate device memory
+dev_src0=0x30000
+dev_src1=0x30200
+dev_dst=0x30400
+allocate host buffers
+upload source buffer0
+upload source buffer1
+load kernel module
+launch kernel
+grid_dim=8x1, block_dim=4x1
+download destination buffer
+wait for completion
+verify result
+cleanup
+PERF: instrs=2192, cycles=5067, IPC=0.433
+WINDOW_STATS core=cluster0-socket0-core0 mode=o4 issued=2192 bypassed=179 blocked_no_candidate=7169 blocked_dependency=4195 blocked_fu=681 blocked_ready=268 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=9 head_first=0 cross_fp=1 occupancy_0=0 blocked_occupancy_0=0 selected_0=2013 occupancy_1=3264 blocked_occupancy_1=2431 selected_1=123 occupancy_2=2082 blocked_occupancy_2=1580 selected_2=25 occupancy_3=1664 blocked_occupancy_3=1247 selected_3=8 occupancy_4=1315 blocked_occupancy_4=988 selected_4=17 occupancy_5=7204 blocked_occupancy_5=6067 selected_5=6 boundary=6043 non_alu=5676 scoreboard=7092 queued=2590 fu=976 offered=268 lost=89
+PROTO_STATS core=cluster0-socket0-core0 line_buffer=1 cross_store=0 load_priority=0 buffer_slots=8 scan_depth=9 line_hits=1611 fetch_requests=581 load_bypass=1 load_bypasses=4 fp_issue=1 fp_bypasses=15 early_pc=1 early_handoffs=1636 strict_ports=1 conservative=1 max_transfers=1 max_slice_transfers=1 dual_cycles=0 fill_forward=0 occupancy_0=0 selected_0=2013 occupancy_1=3264 selected_1=123 occupancy_2=2082 selected_2=25 occupancy_3=1664 selected_3=8 occupancy_4=1315 selected_4=17 occupancy_5=1582 selected_5=3 occupancy_6=1491 selected_6=3 occupancy_7=1317 selected_7=0 occupancy_8=845 selected_8=0 occupancy_9=1969 selected_9=0 occupancy_10=0 selected_10=0 occupancy_11=0 selected_11=0 occupancy_12=0 selected_12=0 occupancy_13=0 selected_13=0 occupancy_14=0 selected_14=0 occupancy_15=0 selected_15=0 occupancy_16=0 selected_16=0 occupancy_17=0 selected_17=0
+FCSR_STATS overlap=0 track_readers=1 blocked_checks=8542 shared_reservations=0 peak_flag_writers=1
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_closure_20261210/build/tests/regression/window_matrix'

@@ -1,0 +1,7 @@
+capacity,design,checks,simultaneous,full_cycles,fp_bypasses,load_bypasses
+5,inorder,18000,5133,15095,0,0
+5,integer,18000,5299,14917,0,0
+5,expanded,18000,5825,14391,358,187
+9,inorder,18000,5133,15068,0,0
+9,integer,18000,5270,14892,0,0
+9,expanded,18000,5848,14270,375,211

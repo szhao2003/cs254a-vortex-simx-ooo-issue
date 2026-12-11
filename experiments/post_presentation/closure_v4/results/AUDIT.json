@@ -1,0 +1,21 @@
+{
+  "performance_runs": 144,
+  "identical_repeat_pairs": 72,
+  "matched_kernel_and_instruction_counts": true,
+  "strict_port_violations": 0,
+  "frontend_rtl_configurations": 12,
+  "frontend_reference_cycles": 144000,
+  "window_rtl_configurations": 6,
+  "window_reference_cycles": 108000,
+  "all_buffered_frontend_slacks_positive": true,
+  "all_expanded_window_slacks_positive": true,
+  "fcsr_integration_runs": 60,
+  "fcsr_outputs_checked": 10496,
+  "frontend_memory_integration_runs": 12,
+  "arbitrary_packet_order_helper_check": true,
+  "source_reconstruction_checked": true,
+  "area_model": "conditional separate-component budget only; no whole-core PPA",
+  "prior_v3_preserved": true,
+  "primary_performance_runs": 128,
+  "boundary_attribution_runs": 16
+}

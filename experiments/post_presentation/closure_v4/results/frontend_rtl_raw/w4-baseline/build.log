@@ -1,0 +1,47 @@
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:43:27: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'LINE_REUSE' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   43 |   wire old_hit=LINE_REUSE && line_valid && !invalidate && line_tag==fq_pc[fh][31:6];
+      |                           ^~
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.028
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:45:28: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'LINE_REUSE' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   45 |   wire fill_hit=LINE_REUSE && rfire && rsp_pc[31:6]==fq_pc[fh][31:6];
+      |                            ^~
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:56:24: Operator ASSIGNW expects 32 bits on the Assign RHS, but Assign RHS's COND generates 512 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   56 |   wire [31:0] emit_word=rfire?(rsp_line >> (rsp_pc[5:2]*32)):(line_data >> (fq_pc[fh][5:2]*32));
+      |                        ^
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:76:18: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'EARLY' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   76 |   wire seq=EARLY && sequential(emit_word);
+      |                  ^~
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:78:41: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'REGISTER_FEEDBACK' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   78 |   assign handoff_valid=REGISTER_FEEDBACK?hvalid:(emit&&seq);
+      |                                         ^
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:79:38: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'REGISTER_FEEDBACK' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   79 |   assign handoff_pc=REGISTER_FEEDBACK?hpc:(emit_pc+32'd4);
+      |                                      ^
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:80:39: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'REGISTER_FEEDBACK' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   80 |   assign handoff_wid=REGISTER_FEEDBACK?hwid:emit_wid;
+      |                                       ^
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w4-baseline/frontend_slice.sv:93:20: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'LINE_REUSE' generates 32 bits.
+                                                                                                                                                                                 : ... note: In instance 'frontend_slice'
+   93 |       if(LINE_REUSE&&rfire)begin line_valid<=1;line_data<=rsp_line;line_tag<=rsp_pc[31:6];end
+      |                    ^~
+make: Entering directory '/tmp/frontend-ref-6y3c4c8c/obj'
+ccache g++  -I.  -MMD -I/home/zhao2003/tools/verilator/share/verilator/include -I/home/zhao2003/tools/verilator/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DTEST_WARPS=4 -DTEST_LINE=0 -DTEST_EARLY=0 -DTEST_REGISTER=0   -Os  -c -o reference.o /tmp/frontend-ref-6y3c4c8c/reference.cpp
+ccache g++ -Os  -I.  -MMD -I/home/zhao2003/tools/verilator/share/verilator/include -I/home/zhao2003/tools/verilator/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DTEST_WARPS=4 -DTEST_LINE=0 -DTEST_EARLY=0 -DTEST_REGISTER=0   -c -o verilated.o /home/zhao2003/tools/verilator/share/verilator/include/verilated.cpp
+ccache g++ -Os  -I.  -MMD -I/home/zhao2003/tools/verilator/share/verilator/include -I/home/zhao2003/tools/verilator/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DTEST_WARPS=4 -DTEST_LINE=0 -DTEST_EARLY=0 -DTEST_REGISTER=0   -c -o verilated_threads.o /home/zhao2003/tools/verilator/share/verilator/include/verilated_threads.cpp
+/usr/bin/python3 /home/zhao2003/tools/verilator/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vfrontend_slice.cpp Vfrontend_slice___024root__DepSet_hd4ba88ca__0.cpp Vfrontend_slice___024root__DepSet_h0b54d0a6__0.cpp Vfrontend_slice___024root__Slow.cpp Vfrontend_slice___024root__DepSet_hd4ba88ca__0__Slow.cpp Vfrontend_slice___024root__DepSet_h0b54d0a6__0__Slow.cpp Vfrontend_slice__Syms.cpp > Vfrontend_slice__ALL.cpp
+echo "" > Vfrontend_slice__ALL.verilator_deplist.tmp
+ccache g++ -Os  -I.  -MMD -I/home/zhao2003/tools/verilator/share/verilator/include -I/home/zhao2003/tools/verilator/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TIMING=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-shadow -Wno-sign-compare -Wno-tautological-compare -Wno-uninitialized -Wno-unused-but-set-parameter -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable    -DTEST_WARPS=4 -DTEST_LINE=0 -DTEST_EARLY=0 -DTEST_REGISTER=0   -c -o Vfrontend_slice__ALL.o Vfrontend_slice__ALL.cpp
+g++    reference.o verilated.o verilated_threads.o Vfrontend_slice__ALL.a    -pthread -lpthread -latomic   -o Vfrontend_slice
+rm Vfrontend_slice__ALL.verilator_deplist.tmp
+make: Leaving directory '/tmp/frontend-ref-6y3c4c8c/obj'
+- V e r i l a t i o n   R e p o r t: Verilator 5.028 2024-08-21 rev v5.028
+- Verilator: Built from 0.017 MB sources in 2 modules, into 0.051 MB in 7 C++ files needing 0.000 MB
+- Verilator: Walltime 0.775 s (elab=0.003, cvt=0.003, bld=0.762); cpu 0.007 s on 4 threads; alloced 15.484 MB

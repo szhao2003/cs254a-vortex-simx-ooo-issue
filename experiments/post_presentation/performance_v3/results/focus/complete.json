@@ -1,0 +1,5 @@
+{
+  "rows": 48,
+  "repeats": 1,
+  "latency_scope": "existing core-to-data-L1 link, each direction; not DRAM latency"
+}

@@ -1,0 +1,16 @@
+{
+  "new_release_logs_checked": 184,
+  "new_performance_rows": 92,
+  "reused_round1_release_logs": 660,
+  "distinct_complete_software_depth_groups": 34,
+  "joined_design_points": 374,
+  "pairwise_cycle_checks": 1833820,
+  "pairwise_configurations": 18,
+  "additional_rtl_reference_cycles": 1427020,
+  "formal_status": "proved_inductively",
+  "formal_negative_control": true,
+  "gto_directed_runs": 20,
+  "gto_writeback_audits": 20,
+  "gto_deep_index": 4,
+  "note": "Counts across model variants are not unique stimuli or exhaustive coverage. Trace analysis is reported separately."
+}

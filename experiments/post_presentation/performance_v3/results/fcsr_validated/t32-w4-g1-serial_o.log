@@ -1,0 +1,38 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/window_matrix'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=32 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_SIMD_WIDTH=4 -DVX_CFG_NUM_FPU_LANES=4 -DVX_CFG_NUM_ALU_LANES=4 -DVX_CFG_NUM_LSU_LANES=4 -DVX_CFG_NUM_SFU_LANES=4"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=32 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_SIMD_WIDTH=4 -DVX_CFG_NUM_FPU_LANES=4 -DVX_CFG_NUM_ALU_LANES=4 -DVX_CFG_NUM_LSU_LANES=4 -DVX_CFG_NUM_SFU_LANES=4"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./window_matrix -n1 -x32 -y1
+open device connection
+CONFIG cores=1, warps=4, threads=32
+data type: integer
+number of points: 256
+buffer size: 1024 bytes
+allocate device memory
+dev_src0=0x30000
+dev_src1=0x30400
+dev_dst=0x30800
+allocate host buffers
+upload source buffer0
+upload source buffer1
+load kernel module
+launch kernel
+grid_dim=8x1, block_dim=20x1
+download destination buffer
+wait for completion
+verify result
+cleanup
+PERF: instrs=920, cycles=9280, IPC=0.099
+WINDOW_STATS core=cluster0-socket0-core0 mode=o4 issued=920 bypassed=249 blocked_no_candidate=15961 blocked_dependency=12104 blocked_fu=1915 blocked_ready=331 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=9 head_first=0 cross_fp=1 occupancy_0=0 blocked_occupancy_0=0 selected_0=671 occupancy_1=2990 blocked_occupancy_1=2779 selected_1=131 occupancy_2=1687 blocked_occupancy_2=1610 selected_2=33 occupancy_3=2985 blocked_occupancy_3=2895 selected_3=39 occupancy_4=1457 blocked_occupancy_4=1388 selected_4=30 occupancy_5=21969 blocked_occupancy_5=21639 selected_5=16 boundary=18509 non_alu=17160 scoreboard=28138 queued=21979 fu=2676 offered=331 lost=82
+PROTO_STATS core=cluster0-socket0-core0 line_buffer=1 cross_store=0 load_priority=0 buffer_slots=8 scan_depth=9 line_hits=741 fetch_requests=179 load_bypass=1 load_bypasses=6 fp_issue=1 fp_bypasses=30 early_pc=1 early_handoffs=676 occupancy_0=0 selected_0=671 occupancy_1=2990 selected_1=131 occupancy_2=1687 selected_2=33 occupancy_3=2985 selected_3=39 occupancy_4=1457 selected_4=30 occupancy_5=2162 selected_5=8 occupancy_6=2967 selected_6=0 occupancy_7=1859 selected_7=0 occupancy_8=3076 selected_8=8 occupancy_9=11905 selected_9=0 occupancy_10=0 selected_10=0 occupancy_11=0 selected_11=0 occupancy_12=0 selected_12=0 occupancy_13=0 selected_13=0 occupancy_14=0 selected_14=0 occupancy_15=0 selected_15=0 occupancy_16=0 selected_16=0 occupancy_17=0 selected_17=0
+FCSR_STATS overlap=0 track_readers=1 blocked_checks=24196 shared_reservations=0 peak_flag_writers=1
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/window_matrix'

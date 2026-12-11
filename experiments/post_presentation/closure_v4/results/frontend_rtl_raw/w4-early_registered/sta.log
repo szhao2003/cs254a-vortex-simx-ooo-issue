@@ -1,0 +1,48 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _5203_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _5236_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _5203_/CK (DFF_X1)
+   0.1040    0.1040 ^ _5203_/Q (DFF_X1)
+   0.0142    0.1182 v _3832_/ZN (INV_X1)
+   0.6525    0.7707 ^ _3970_/ZN (OAI211_X1)
+   0.7593    1.5301 ^ _4013_/Z (MUX2_X1)
+   0.1901    1.7201 ^ _4909_/ZN (AND4_X1)
+   0.0539    1.7740 v _4918_/ZN (NAND4_X1)
+   0.1579    1.9319 ^ _4926_/ZN (NOR4_X1)
+   0.0598    1.9917 v _4936_/ZN (NAND4_X1)
+   0.1588    2.1506 ^ _4944_/ZN (NOR4_X1)
+   0.0598    2.2104 v _4954_/ZN (NAND4_X1)
+   0.1873    2.3977 ^ _4963_/ZN (NOR4_X1)
+   0.0525    2.4502 v _4973_/ZN (NAND4_X1)
+   0.0747    2.5248 ^ _4976_/ZN (NOR2_X1)
+   0.0390    2.5638 v _4985_/ZN (NAND4_X1)
+   0.0440    2.6078 v _4988_/ZN (XNOR2_X1)
+   0.0586    2.6664 v _4989_/Z (MUX2_X1)
+   0.0000    2.6664 v _5236_/D (DFF_X1)
+             2.6664   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _5236_/CK (DFF_X1)
+  -0.0430    1.9570   library setup time
+             1.9570   data required time
+-------------------------------------------------------------
+             1.9570   data required time
+            -2.6664   data arrival time
+-------------------------------------------------------------
+            -0.7094   slack (VIOLATED)
+
+

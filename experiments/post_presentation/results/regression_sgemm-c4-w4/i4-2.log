@@ -1,0 +1,25 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/tests/regression/sgemm'
+CONFIGS="-DVX_CFG_NUM_CORES=4 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4"     make -C /home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=4 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4"     make -C /home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_research_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_research_20261210/build/sw/runtime:/home/zhao2003/cs254a_project3/rtl_tools/usr/lib/x86_64-linux-gnu: VORTEX_DRIVER=simx ./sgemm -n16
+sgemm vortex2: 16x16
+Elapsed: 33 ms
+PERF: instrs=7552, cycles=4899, IPC=1.542
+WINDOW_STATS core=cluster0-socket0-core0 mode=b1 issued=1888 bypassed=0 blocked_no_candidate=2523 blocked_dependency=38 blocked_fu=4 blocked_ready=155 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=5 head_first=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=1888 occupancy_1=3169 blocked_occupancy_1=1301 selected_1=0 occupancy_2=902 blocked_occupancy_2=750 selected_2=0 occupancy_3=574 blocked_occupancy_3=461 selected_3=0 occupancy_4=218 blocked_occupancy_4=162 selected_4=0 occupancy_5=76 blocked_occupancy_5=46 selected_5=0 boundary=1087 non_alu=285 scoreboard=0 queued=38 fu=4 offered=0 lost=0
+WINDOW_STATS core=cluster0-socket1-core0 mode=b1 issued=1888 bypassed=0 blocked_no_candidate=2362 blocked_dependency=48 blocked_fu=4 blocked_ready=142 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket1-core0 depth=5 head_first=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=1888 occupancy_1=3059 blocked_occupancy_1=1120 selected_1=0 occupancy_2=947 blocked_occupancy_2=783 selected_2=0 occupancy_3=632 blocked_occupancy_3=497 selected_3=0 occupancy_4=204 blocked_occupancy_4=130 selected_4=0 occupancy_5=39 blocked_occupancy_5=26 selected_5=0 boundary=1086 non_alu=323 scoreboard=0 queued=48 fu=4 offered=0 lost=0
+WINDOW_STATS core=cluster0-socket2-core0 mode=b1 issued=1888 bypassed=0 blocked_no_candidate=2349 blocked_dependency=56 blocked_fu=4 blocked_ready=176 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket2-core0 depth=5 head_first=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=1888 occupancy_1=2984 blocked_occupancy_1=1143 selected_1=0 occupancy_2=937 blocked_occupancy_2=798 selected_2=0 occupancy_3=536 blocked_occupancy_3=413 selected_3=0 occupancy_4=195 blocked_occupancy_4=152 selected_4=0 occupancy_5=121 blocked_occupancy_5=79 selected_5=0 boundary=1048 non_alu=306 scoreboard=0 queued=56 fu=4 offered=0 lost=0
+WINDOW_STATS core=cluster0-socket3-core0 mode=b1 issued=1888 bypassed=0 blocked_no_candidate=2442 blocked_dependency=48 blocked_fu=4 blocked_ready=163 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket3-core0 depth=5 head_first=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=1888 occupancy_1=3179 blocked_occupancy_1=1242 selected_1=0 occupancy_2=869 blocked_occupancy_2=717 selected_2=0 occupancy_3=629 blocked_occupancy_3=500 selected_3=0 occupancy_4=243 blocked_occupancy_4=167 selected_4=0 occupancy_5=51 blocked_occupancy_5=31 selected_5=0 boundary=1068 non_alu=331 scoreboard=0 queued=48 fu=4 offered=0 lost=0
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_research_20261210/build/tests/regression/sgemm'

@@ -1,0 +1,1089 @@
+diff --git a/sim/common/simobject.h b/sim/common/simobject.h
+index 5cc55e3..6e92ea4 100644
+--- a/sim/common/simobject.h
++++ b/sim/common/simobject.h
+@@ -817,6 +817,26 @@ public:
+     this->queue_pop();
+   }
+ 
++  // Only packets already delivered to the endpoint are addressable.
++  uint32_t available() const {
++    this->assert_endpoint();
++    return this->queue_size();
++  }
++
++  const Pkt& peek_at(uint32_t index) const {
++    __assert(index < this->available(), "channel index out of range");
++    return storage_.at(index);
++  }
++
++  void pop_at(uint32_t index) {
++    __assert(index < this->available(), "channel index out of range");
++    // Move the selected packet to the front so the ordinary pop accounts for it.
++    for (; index > 0; --index) {
++      std::swap(storage_.at(index), storage_.at(index - 1));
++    }
++    this->queue_pop();
++  }
++
+   [[nodiscard]] bool try_pop(Pkt* out) {
+     __assert(out != nullptr, "output target is null");
+     if (this->empty()) return false;
+diff --git a/sim/common/simobject_functional.h b/sim/common/simobject_functional.h
+index 1166817..f40b707 100644
+--- a/sim/common/simobject_functional.h
++++ b/sim/common/simobject_functional.h
+@@ -822,6 +822,26 @@ public:
+     this->queue_pop();
+   }
+ 
++  // Only packets already delivered to the endpoint are addressable.
++  uint32_t available() const {
++    this->assert_endpoint();
++    return this->queue_size();
++  }
++
++  const Pkt& peek_at(uint32_t index) const {
++    __assert(index < this->available(), "channel index out of range");
++    return storage_.at(index);
++  }
++
++  void pop_at(uint32_t index) {
++    __assert(index < this->available(), "channel index out of range");
++    // Move the selected packet to the front so the ordinary pop accounts for it.
++    for (; index > 0; --index) {
++      std::swap(storage_.at(index), storage_.at(index - 1));
++    }
++    this->queue_pop();
++  }
++
+   [[nodiscard]] bool try_pop(Pkt* out) {
+     __assert(out != nullptr, "output target is null");
+     if (this->empty()) return false;
+diff --git a/sim/simx/core.cpp b/sim/simx/core.cpp
+index aa732c4..a39d7d4 100644
+--- a/sim/simx/core.cpp
++++ b/sim/simx/core.cpp
+@@ -19,6 +19,7 @@
+ #include <sstream>
+ #include <unordered_map>
+ #include <cstring>
++#include <cstdlib>
+ 
+ #include "scheduler.h"
+ #include "decode.h"
+@@ -88,6 +89,133 @@ static uint32_t gather_merge_lanes(uint32_t fu) {
+   return (lanes < VX_CFG_SIMD_WIDTH) ? lanes : 0;
+ }
+ 
++namespace {
++
++bool sequential_word(uint32_t code) {
++  uint32_t op = code & 0x7f, funct3 = (code >> 12) & 7;
++  switch (op) {
++  case 0x13: case 0x33: case 0x37: case 0x17: return true;
++  case 0x03: return funct3 <= 2 || funct3 == 4 || funct3 == 5;
++  case 0x23: return funct3 <= 2;
++  case 0x07: case 0x27: return funct3 == 2;
++  case 0x43: case 0x47: case 0x4b: case 0x4f: return ((code >> 25) & 3) == 0;
++  case 0x53:
++    switch (code >> 25) {
++    case 0: case 4: case 8: case 12: case 16: case 20: case 44: case 80: case 112: case 120: return true;
++    case 96: case 104: return ((code >> 20) & 31) <= 1;
++    default: return false;
++    }
++  default: return false; // All branches, jumps, CSR, fences and custom control wait.
++  }
++}
++
++bool is_window_alu(const instr_trace_t* trace) {
++  const auto& instr = *trace->instr_ptr;
++  return std::holds_alternative<AluType>(trace->op_type)
++      && !instr.is_macro_op() && !instr.is_wstall() && !instr.get_issue_yield()
++      && (instr.get_fu_lock() == instr.get_fu_unlock())
++      && !instr.fcsr_reads() && !instr.fcsr_writes();
++}
++
++bool is_window_fp(const instr_trace_t* trace) {
++  const auto& instr = *trace->instr_ptr;
++  return std::holds_alternative<FpuType>(trace->op_type)
++      && !instr.is_macro_op() && !instr.is_wstall() && !instr.get_issue_yield()
++      && instr.get_fu_lock() == instr.get_fu_unlock()
++      && !(instr.fcsr_reads() & ~Instr::FCSR_FRM)
++      && !(instr.fcsr_writes() & ~Instr::FCSR_FFLAGS);
++}
++
++bool window_fcsr_conflict(const instr_trace_t* older, const instr_trace_t* younger) {
++  const auto& a = *older->instr_ptr;
++  const auto& b = *younger->instr_ptr;
++  bool flag_or = is_window_fp(older) && is_window_fp(younger);
++  return (a.fcsr_writes() & b.fcsr_reads()) || (a.fcsr_reads() & b.fcsr_writes())
++      || ((a.fcsr_writes() & b.fcsr_writes()) && !flag_or);
++}
++
++bool is_window_load(const instr_trace_t* trace) {
++  const auto* type = std::get_if<LsuType>(&trace->op_type);
++  const auto& instr = *trace->instr_ptr;
++  return type && *type == LsuType::LOAD && !instr.is_macro_op()
++      && !instr.is_wstall() && !instr.get_issue_yield()
++      && instr.get_fu_lock() == instr.get_fu_unlock()
++      && !instr.fcsr_reads() && !instr.fcsr_writes();
++}
++
++bool can_cross_in_window(const instr_trace_t* trace, bool cross_fp, bool cross_store) {
++  // This helper classifies older entries; candidate classes are checked
++  // separately. The historical cross-FP option only admits younger integer
++  // ALUs. New load/FP candidates have independent opt-in flags and must pass
++  // typed register, FCSR, queued-LSU-order, scoreboard and FU checks.
++  if (cross_fp && std::holds_alternative<FpuType>(trace->op_type)) {
++    const auto& instr = *trace->instr_ptr;
++    if (!instr.is_macro_op() && !instr.is_wstall() && !instr.get_issue_yield()
++     && (instr.get_fu_lock() == instr.get_fu_unlock()))
++      return true;
++  }
++  if (is_window_alu(trace))
++    return true;
++  const auto* lsu = std::get_if<LsuType>(&trace->op_type);
++  const auto& instr = *trace->instr_ptr;
++  return lsu && (*lsu == LsuType::LOAD || (cross_store && *lsu == LsuType::STORE))
++      && !instr.is_macro_op() && !instr.is_wstall() && !instr.get_issue_yield()
++      && (instr.get_fu_lock() == instr.get_fu_unlock());
++}
++
++bool window_register_conflict(const instr_trace_t* older, const instr_trace_t* younger) {
++  auto reads_destination = [](const instr_trace_t* reader, const instr_trace_t* writer) {
++    if (!writer->wb)
++      return false;
++    for (const auto& src : reader->src_regs) {
++      if (src.type == writer->dst_reg.type && src.idx == writer->dst_reg.idx)
++        return true;
++    }
++    return false;
++  };
++  return reads_destination(younger, older)  // RAW
++      || reads_destination(older, younger)  // WAR
++      || (older->wb && younger->wb          // WAW
++          && older->dst_reg.type == younger->dst_reg.type
++          && older->dst_reg.idx == younger->dst_reg.idx);
++}
++
++bool window_option(const char* name) {
++  const char* mode = std::getenv(name);
++  return mode && std::strcmp(mode, "1") == 0;
++}
++
++uint32_t scan_depth() {
++  const char* value = std::getenv("SIMX_OOO_SCAN_DEPTH");
++  if (!value) return 5; // Initial behavior includes the staging head.
++  char* end = nullptr;
++  unsigned long depth = std::strtoul(value, &end, 10);
++  if (*end || depth < 1 || depth > VX_CFG_IBUF_SIZE + 1) {
++    std::cerr << "SIMX_OOO_SCAN_DEPTH must fit IBUF_SIZE plus staged head\n";
++    std::abort();
++  }
++  return static_cast<uint32_t>(depth);
++}
++
++struct ResearchStats {
++  uint64_t occupancy[6] = {}, blocked_occupancy[6] = {}, selected[6] = {};
++  uint64_t boundary = 0, non_alu = 0, scoreboard = 0, queued = 0, fu = 0;
++  uint64_t offered = 0, lost = 0;
++};
++
++struct WindowStats {
++  uint64_t issued = 0;
++  uint64_t bypassed = 0;
++  uint64_t blocked_no_candidate = 0;
++  uint64_t blocked_dependency = 0;
++  uint64_t blocked_fu = 0;
++  uint64_t blocked_ready = 0;
++  uint64_t operand_rejects = 0;
++  uint64_t bypass_operand_rejects = 0;
++};
++
++} // namespace
++
+ class Core::Impl {
+ public:
+   Impl(const SimContext& ctx, Core* simobject)
+@@ -101,7 +229,7 @@ public:
+     , lmem_switch_(VX_CFG_NUM_LSU_BLOCKS)
+     , mem_coalescers_(VX_CFG_NUM_LSU_BLOCKS)
+     // As the scoreboard's out_arb: a matrix arbiter past 8 warps per slot.
+-    , ibuffer_arbs_(VX_CFG_ISSUE_WIDTH, {(PER_ISSUE_WARPS > 8) ? ArbiterType::GreedyMatrix : ArbiterType::GreedyRR, PER_ISSUE_WARPS})
++    , ibuffer_arbs_(VX_CFG_ISSUE_WIDTH, {window_option("SIMX_GTO") ? ArbiterType::GTO : ((PER_ISSUE_WARPS > 8) ? ArbiterType::GreedyMatrix : ArbiterType::GreedyRR), PER_ISSUE_WARPS})
+     , issue_lock_owner_(VX_CFG_ISSUE_WIDTH, kLockOpen)
+     , issue_yield_(VX_CFG_ISSUE_WIDTH, kNoYield)
+     , fu_credits_(VX_CFG_ISSUE_WIDTH, std::vector<uint32_t>((uint32_t)FUType::Count, 0))
+@@ -441,7 +569,69 @@ public:
+     this->reset();
+   }
+ 
++  ~Impl() {
++    if (window_stats_enabled_) {
++      std::ostringstream out;
++      out << "WINDOW_STATS core=" << simobject_->name()
++          << " mode=" << (ooo_window_enabled_ ? "o4" : "b1")
++          << " issued=" << window_stats_.issued
++          << " bypassed=" << window_stats_.bypassed
++          << " blocked_no_candidate=" << window_stats_.blocked_no_candidate
++          << " blocked_dependency=" << window_stats_.blocked_dependency
++          << " blocked_fu=" << window_stats_.blocked_fu
++          << " blocked_ready=" << window_stats_.blocked_ready
++          << " operand_rejects=" << window_stats_.operand_rejects
++          << " bypass_operand_rejects=" << window_stats_.bypass_operand_rejects
++          << '\n';
++      std::cerr << out.str();
++      std::ostringstream detail;
++      detail << "RESEARCH_STATS core=" << simobject_->name()
++             << " depth=" << scan_depth_ << " head_first=" << head_first_ << " cross_fp=" << cross_fp_;
++      for (uint32_t i = 0; i < 6; ++i) {
++        detail << " occupancy_" << i << "=" << research_.occupancy[i]
++               << " blocked_occupancy_" << i << "=" << research_.blocked_occupancy[i]
++               << " selected_" << i << "=" << research_.selected[i];
++      }
++      detail << " boundary=" << research_.boundary << " non_alu=" << research_.non_alu
++             << " scoreboard=" << research_.scoreboard << " queued=" << research_.queued
++             << " fu=" << research_.fu << " offered=" << research_.offered
++             << " lost=" << research_.lost << '\n';
++      std::cerr << detail.str();
++      std::ostringstream proto;
++      proto << "PROTO_STATS core=" << simobject_->name()
++            << " line_buffer=" << fetch_line_enabled_ << " cross_store=" << cross_store_
++            << " load_priority=" << load_priority_ << " buffer_slots=" << VX_CFG_IBUF_SIZE
++            << " scan_depth=" << scan_depth_ << " line_hits=" << line_hits_
++            << " fetch_requests=" << perf_stats_.ifetches << " load_bypass=" << load_bypass_
++            << " load_bypasses=" << load_bypasses_ << " fp_issue=" << fp_issue_ << " fp_bypasses=" << fp_bypasses_ << " early_pc=" << early_pc_ << " early_handoffs=" << early_handoffs_;
++      for (uint32_t i = 0; i < 18; ++i)
++        proto << " occupancy_" << i << "=" << proto_occupancy_[i]
++              << " selected_" << i << "=" << proto_selected_[i];
++      proto << '\n';
++      std::cerr << proto.str();
++    }
++  }
++
++  void sequential_handoff(instr_trace_t* trace) {
++  #if !defined(VX_CFG_EXT_C_ENABLE) && !defined(VX_CFG_VM_ENABLE)
++    if (early_pc_ && sequential_word(trace->code)) {
++      trace->fetch_pc_advanced = true;
++      scheduler_->advance_pc(trace, 4);
++      scheduler_->resume_sequential(trace->wid);
++      ++early_handoffs_;
++    }
++  #else
++    __unused(trace);
++  #endif
++  }
++
++  void invalidate_fetch_lines() {
++    for (auto& line : fetch_lines_) line.valid = false;
++  }
++
+   void reset() {
++    fetch_lines_.resize(VX_CFG_FETCH_WIDTH);
++    this->invalidate_fetch_lines();
+     for (auto& arb : ibuffer_arbs_) {
+       arb.reset();
+     }
+@@ -640,9 +830,18 @@ public:
+         ++perf_stats_.ibuf_stalls;
+       }
+       if (progressed) {
++      #if !defined(VX_CFG_EXT_C_ENABLE) && !defined(VX_CFG_VM_ENABLE)
++        if (fetch_line_enabled_) {
++          auto& line = fetch_lines_.at(f);
++          line.address = uint64_t(trace->PC) & ~uint64_t(VX_CFG_MEM_BLOCK_SIZE - 1);
++          std::memcpy(line.bytes.data(), mem_rsp.data->data(), VX_CFG_MEM_BLOCK_SIZE);
++          line.valid = true;
++        }
++      #endif
+         if (emit) {
+           trace->log_once(false);
+           ++ibuf_queued_.at(trace->wid);
++          this->sequential_handoff(trace);
+           DP(1, "Fetch: code=0x" << std::hex << trace->code << std::dec << ", cid=" << trace->cid
+                  << ", wid=" << trace->wid << ", tmask=" << trace->tmask
+                  << ", PC=0x" << std::hex << trace->PC << " (#" << std::dec << trace->uuid << ")");
+@@ -676,6 +875,25 @@ public:
+     if (trace == nullptr)
+       return;
+ 
++  #if !defined(VX_CFG_EXT_C_ENABLE) && !defined(VX_CFG_VM_ENABLE)
++    if (fetch_line_enabled_) {
++      const auto& line = fetch_lines_.at(f);
++      uint64_t address = uint64_t(req_addr) & ~uint64_t(VX_CFG_MEM_BLOCK_SIZE - 1);
++      if (line.valid && line.address == address) {
++        if (!ibuf_queue_full_r_.at(trace->wid) && decode_latch.try_push(trace)) {
++          uint32_t offset = trace->PC & (VX_CFG_MEM_BLOCK_SIZE - 1);
++          std::memcpy(&trace->code, line.bytes.data() + offset, sizeof(uint32_t));
++          ++ibuf_queued_.at(trace->wid);
++          ++line_hits_;
++          this->sequential_handoff(trace);
++          fetch_latch.pop();
++          DT(3, simobject_->name() << " fetch-line-hit: " << *trace);
++        }
++        return;
++      }
++    }
++  #endif
++
+     // Avoid leaking icache tags when the request port back-pressures.
+     if (pending_icache.full()) {
+       ++perf_stats_.fetch_stalls;
+@@ -755,17 +973,29 @@ public:
+     // with the resolved target.
+     {
+       bool is_rvc = (trace->code & 0x3u) != 0x3u;
+-      scheduler_->advance_pc(trace, is_rvc ? 2 : 4);
++      if (!trace->fetch_pc_advanced)
++        scheduler_->advance_pc(trace, is_rvc ? 2 : 4);
++      else if (trace->fetch_stall || instr->is_macro_op() || instr->get_issue_yield()
++            || instr->get_fu_lock() != instr->get_fu_unlock()) {
++        std::cerr << "Sequential predecode disagrees with decoded control semantics\n";
++        std::abort();
++      }
+     }
+ 
+     // Resume warp for non-stalling instructions (ALU, FPU);
+     // stalling instructions (LSU, SFU, TCU, branches) stay suspended until commit
+-    if (!trace->fetch_stall) {
++    if (!trace->fetch_stall && !trace->fetch_pc_advanced) {
+       scheduler_->resume(trace->wid);
+     }
+ 
+     DT(3, simobject_->name() << "-pipeline decode: " << *trace);
+ 
++    // Flush the private copy at an instruction-fence decode as well as at
++    // host-driven I-cache invalidation. The prototype is for immutable code
++    // during a launch; it does not add self-modifying-code support upstream.
++    if ((trace->code & 0x707f) == 0x100f)
++      this->invalidate_fetch_lines();
++
+     // insert to ibuffer
+     trace->ibuf_time = SimPlatform::instance().cycles();
+     ibuffer->push(trace);
+@@ -799,8 +1029,11 @@ public:
+ 
+     // issue ibuffer instructions
+     for (uint32_t iw = 0; iw < VX_CFG_ISSUE_WIDTH; ++iw) {
++      std::array<uint32_t, PER_ISSUE_WARPS> candidate_indices{};
+       bool any_scrb_blocked = false;
+       BitVector<> ready_set(PER_ISSUE_WARPS);
++      BitVector<> head_set(PER_ISSUE_WARPS);
++      uint32_t bypass_requests = 0;
+       BitVector<> yield_set(PER_ISSUE_WARPS);
+       auto yielded = issue_yield_.at(iw);
+       issue_yield_.at(iw) = kNoYield;
+@@ -810,6 +1043,11 @@ public:
+         if (ibuffer->empty())
+           continue;
+ 
++        if (window_stats_enabled_) {
++          ++research_.occupancy[std::min(5u, ibuffer->available())];
++          ++proto_occupancy_[std::min(17u, ibuffer->available())];
++        }
++
+         // check scoreboard against sequencer micro-op (handles uop WAW/RAW)
+         auto trace = ibuffer->peek();
+ 
+@@ -839,7 +1077,20 @@ public:
+ 
+         this->check_issue_timeout(iw, wid, trace, uop_trace);
+ 
+-        if (scoreboard_->in_use(uop_trace)) {
++        bool head_blocked = scoreboard_->in_use(uop_trace);
++      #ifndef NDEBUG
++        // Directed correctness stress only. Holding one ready head allows all
++        // five delivered positions to fill, without weakening a performance run.
++        if (test_hold_pc_ && wid == 0 && uop_trace->PC == test_hold_pc_) {
++          if (!test_hold_started_) {
++            test_hold_started_ = true;
++            test_hold_until_ = SimPlatform::instance().cycles() + 150;
++          }
++          if (SimPlatform::instance().cycles() < test_hold_until_)
++            head_blocked = true;
++        }
++      #endif
++        if (head_blocked) {
+           auto uses = scoreboard_->get_uses(uop_trace);
+           if (!uop_trace->log_once(true)) {
+             DTH(4, "*** scoreboard-stall: dependents={");
+@@ -856,25 +1107,13 @@ public:
+           any_scrb_blocked = true;
+         } else {
+           uop_trace->log_once(false);
+-          if (seq_starting) {
+-            continue;
+-          }
+-          // While a warp holds the issue lock, no other warp of the slot issues,
+-          // whatever its unit.
+-          auto lock_owner = issue_lock_owner_.at(iw);
+-          if (lock_owner != kLockOpen && lock_owner != w) {
+-            continue;
+-          }
+-          if (yielded == w) {
+-            continue;
+-          }
+-          auto fu = (int)uop_trace->fu_type;
+-          // FU dispatch queue near full: the warp does not request. Credits also
+-          // count ops still in operand collection. The flag reaches issue through
+-          // two registers, so a warp sees the count as of two cycles back.
+-          if (fu_full_seen_.at(iw).test(fu)) {
+-            continue;
+-          }
++        }
++        // FU credits also count ops still in operand collection, as of two cycles back.
++        auto lock_owner = issue_lock_owner_.at(iw);
++        if (seq_starting || yielded == w || (lock_owner != kLockOpen && lock_owner != w))
++          continue;
++        bool head_ready = !head_blocked && !fu_full_seen_.at(iw).test((int)uop_trace->fu_type);
++        if (head_ready) {
+         #ifdef VX_CFG_EXT_RTU_ENABLE
+           // A TRACE macro must hold a ray-pool slot before its head uop enters
+           // the SFU, or it stalls at the head of that unit's queue and starves
+@@ -885,42 +1124,151 @@ public:
+             continue; // ray pool full
+           }
+         #endif
+-          ready_set.set(w); // mark instruction as ready
++          ready_set.set(w);
++          head_set.set(w);
+           if (uop_trace->instr_ptr->get_issue_yield()) {
+             yield_set.set(w);
+           }
++        } else if ((ooo_window_enabled_ || window_stats_enabled_) && lock_owner == kLockOpen) {
++          bool has_alu = false;
++          bool has_independent_alu = false;
++          uint32_t ready_index = 0;
++          if (window_stats_enabled_)
++            ++research_.blocked_occupancy[std::min(5u, ibuffer->available())];
++          for (uint32_t index = 1, count = std::min(scan_depth_, ibuffer->available()); index < count; ++index) {
++            if (!can_cross_in_window(ibuffer->peek_at(index - 1), cross_fp_ || fp_issue_, cross_store_)) {
++              if (window_stats_enabled_) ++research_.boundary;
++              break;
++            }
++            auto candidate = ibuffer->peek_at(index);
++            if (!is_window_alu(candidate) && !(load_bypass_ && is_window_load(candidate))
++             && !(fp_issue_ && is_window_fp(candidate))) {
++              if (window_stats_enabled_) ++research_.non_alu;
++              continue;
++            }
++            has_alu = true;
++            if (scoreboard_->in_use(candidate)) {
++              if (window_stats_enabled_) ++research_.scoreboard;
++              continue;
++            }
++            bool conflict = false;
++            for (uint32_t older = 0; older < index && !conflict; ++older) {
++              conflict = window_register_conflict(ibuffer->peek_at(older), candidate)
++                  || window_fcsr_conflict(ibuffer->peek_at(older), candidate)
++                  || (is_window_load(candidate) && ibuffer->peek_at(older)->fu_type == FUType::LSU);
++            }
++            if (conflict) {
++              if (window_stats_enabled_) ++research_.queued;
++              continue;
++            }
++            has_independent_alu = true;
++            if (!fu_full_seen_.at(iw).test((int)candidate->fu_type)) {
++              ready_index = index;
++              break;
++            }
++            if (window_stats_enabled_) ++research_.fu;
++          }
++          if (window_stats_enabled_) {
++            // One reason per scanned blocked warp-cycle, before warp arbitration.
++            if (ready_index != 0)
++              ++window_stats_.blocked_ready;
++            else if (has_independent_alu)
++              ++window_stats_.blocked_fu;
++            else if (has_alu)
++              ++window_stats_.blocked_dependency;
++            else
++              ++window_stats_.blocked_no_candidate;
++          }
++          if (ooo_window_enabled_ && ready_index != 0) {
++            ++bypass_requests;
++            candidate_indices.at(w) = ready_index;
++            ready_set.set(w);
++          }
+         }
+       }
+ 
++      if (window_stats_enabled_) research_.offered += bypass_requests;
++      uint32_t accepted_bypass = 0;
++    #ifndef NDEBUG
++      const auto offered_set = ready_set;
++    #endif
++      if (head_first_ && head_set.any()) ready_set = head_set;
++      if (load_priority_) {
++        BitVector<> load_set(PER_ISSUE_WARPS);
++        for (uint32_t w = 0; w < PER_ISSUE_WARPS; ++w) {
++          if (!ready_set.test(w)) continue;
++          uint32_t wid = w * VX_CFG_ISSUE_WIDTH + iw;
++          auto candidate = ibuffers_.at(wid)->peek_at(candidate_indices.at(w));
++          auto type = std::get_if<LsuType>(&candidate->op_type);
++          if (type && *type == LsuType::LOAD) load_set.set(w);
++        }
++        if (load_set.any()) ready_set = load_set;
++      }
+       // The arbiter advances only on an issue that fires.
+       if (ready_set.any() && !operands_.at(iw)->Input.full()) {
+         // select one instruction from ready set
+         auto w = ibuffer_arbs_.at(iw).select(ready_set);
+         uint32_t wid = w * VX_CFG_ISSUE_WIDTH + iw;
+         auto& ibuffer = ibuffers_.at(wid);
+-        auto trace = ibuffer->peek();
++        auto index = candidate_indices.at(w);
++        auto trace = ibuffer->peek_at(index);
++      #ifndef NDEBUG
++        if (trace_arb_) {
++          std::ostringstream snapshot;
++          snapshot << simobject_->name() << "-window arb: slot=" << iw
++                   << " chosen=" << w << " index=" << index << " requests=";
++          for (uint32_t r = 0; r < PER_ISSUE_WARPS; ++r)
++            if (offered_set.test(r))
++              snapshot << r << ":" << candidate_indices.at(r) << ":" << head_set.test(r) << ",";
++          snapshot << " fu=";
++          for (uint32_t f = 0; f < (uint32_t)FUType::Count; ++f)
++            snapshot << f << ":" << fu_full_seen_.at(iw).test(f) << ":" << fu_credits_.at(iw).at(f) << ",";
++          DT(4, snapshot.str());
++        }
++      #endif
+ 
+-        // Retrieve the (already-generated) micro-op from the sequencer
++        // The sequencer can still hold the blocked head while a younger ALU issues.
+         auto seq = sequencers_.at(wid);
+-        auto uop_trace = seq->get(trace);
+-
+-        // to operand stage
+-        if (operands_.at(iw)->Input.try_send(uop_trace)) {
++        auto uop_trace = (index == 0) ? seq->get(trace) : trace;
++
++        bool inject_reject = false;
++      #ifndef NDEBUG
++        // Exercise the retry path deterministically even when the channel has room.
++        if (index != 0 && reject_first_bypass_) {
++          inject_reject = true;
++          reject_first_bypass_ = false;
++        }
++      #endif
++        if (!inject_reject && operands_.at(iw)->Input.try_send(uop_trace)) {
+           ibuffer_arbs_.at(iw).commit(w);
++          if (window_stats_enabled_) {
++            ++window_stats_.issued;
++            window_stats_.bypassed += (index != 0);
++            ++research_.selected[std::min(5u, index)];
++            ++proto_selected_[std::min(17u, index)];
++            load_bypasses_ += (index != 0 && is_window_load(trace));
++            fp_bypasses_ += (index != 0 && is_window_fp(trace));
++            accepted_bypass = (index != 0);
++          }
+           // capture register operands at issue (Operands owns regfile)
+           operands_.at(iw)->fetch_operands(uop_trace);
+           // spend a dispatch credit for the target FU
+           ++fu_credits_.at(iw).at((int)uop_trace->fu_type);
+           // An issue candidate is staged from the cycle after both the warp's
+           // previous issue and its own arrival in the buffer.
+-          staged_since_.at(wid) = std::max(last_issue_.at(wid), trace->ibuf_time) + 1;
++          if (index == 0) {
++            staged_since_.at(wid) = std::max(last_issue_.at(wid), trace->ibuf_time) + 1;
++          }
+           last_issue_.at(wid) = SimPlatform::instance().cycles();
+           DT(3, simobject_->name() << "-pipeline issue: " << *uop_trace);
++          if (index != 0) {
++            DT(3, simobject_->name() << "-window bypass: index=" << index << ", " << *uop_trace);
++          }
+           if (uop_trace->wb) {
+             // update scoreboard
+             scoreboard_->reserve(uop_trace);
+           }
+-          if (uop_trace->instr_ptr->fcsr_writes()) {
++          if (uop_trace->instr_ptr->fcsr_writes() || uop_trace->instr_ptr->fcsr_reads()) {
+             scoreboard_->reserve_fcsr(uop_trace);
+           }
+           // Issue lock: a sequence's first uop (lock without unlock) takes it
+@@ -940,7 +1288,7 @@ public:
+             issue_yield_.at(iw) = w;
+           }
+           // Advance sequencer; pop ibuffer only when all micro-ops issued
+-          if (seq->advance()) {
++          if (index != 0 || seq->advance()) {
+             if (trace->instr_ptr->is_macro_op()) {
+               // A macro that stalled fetch at decode releases its warp once
+               // its last micro-op issues.
+@@ -953,20 +1301,24 @@ public:
+               trace->~instr_trace_t();
+               trace_pool_.deallocate(trace, 1);
+             }
+-            ibuffer->pop();
+-            if (!head_staged_.at(wid)) {
++            ibuffer->pop_at(index);
++            if (index != 0) {
+               this->ibuf_release(wid);
+-            }
+-            head_staged_.at(wid) = false;
+-            // The staging register takes the next instruction in the cycle it
+-            // hands this one off, so its buffer slot frees now.
+-            if (!ibuffer->empty()) {
+-              auto next = ibuffer->peek();
+-              if (!next->instr_ptr->is_macro_op()
+-               && SimPlatform::instance().cycles() > next->ibuf_time) {
+-                head_staged_.at(wid) = true;
++            } else {
++              if (!head_staged_.at(wid)) {
+                 this->ibuf_release(wid);
+               }
++              head_staged_.at(wid) = false;
++              // The staging register takes the next instruction in the cycle it
++              // hands this one off, so its buffer slot frees now.
++              if (!ibuffer->empty()) {
++                auto next = ibuffer->peek();
++                if (!next->instr_ptr->is_macro_op()
++                 && SimPlatform::instance().cycles() > next->ibuf_time) {
++                  head_staged_.at(wid) = true;
++                  this->ibuf_release(wid);
++                }
++              }
+             }
+           } else if (seq->last() && !head_staged_.at(wid)) {
+             // The macro's last micro-op takes the staging register as this one
+@@ -974,9 +1326,17 @@ public:
+             head_staged_.at(wid) = true;
+             this->ibuf_release(wid);
+           }
++        } else {
++          if (window_stats_enabled_) {
++            ++window_stats_.operand_rejects;
++            window_stats_.bypass_operand_rejects += (index != 0);
++          }
++          DT(3, simobject_->name() << "-operand reject: injected=" << inject_reject
++                << ", index=" << index << ", " << *uop_trace);
+         }
+       }
+ 
++      if (window_stats_enabled_) research_.lost += bypass_requests - accepted_bypass;
+       // track scoreboard stalls
+       if (any_scrb_blocked) {
+         ++perf_stats_.scrb_stalls;
+@@ -1189,9 +1549,10 @@ public:
+       operands_.at(iw)->writeback(trace);
+       if (scoreboard_->commit_packet(trace)) {
+         scoreboard_->release(trace);
++        DT(3, simobject_->name() << "-scoreboard release: " << *trace);
+       }
+     }
+-    if (trace->eop && trace->instr_ptr->fcsr_writes()) {
++    if (trace->eop && (trace->instr_ptr->fcsr_writes() || trace->instr_ptr->fcsr_reads())) {
+       scoreboard_->release_fcsr(trace);
+     }
+ 
+@@ -1210,6 +1571,7 @@ public:
+       }
+       // track committed instructions
+       perf_stats_.instrs += 1;
++      DT(3, simobject_->name() << "-instruction counted: " << *trace);
+ 
+       // instruction completed
+       pending_instrs_.remove(trace);
+@@ -1381,6 +1743,39 @@ private:
+   uint32_t    mpm_class_;
+   Scheduler::Ptr scheduler_;
+ 
++  const bool ooo_window_enabled_ = window_option("SIMX_OOO_WINDOW");
++  const bool window_stats_enabled_ = window_option("SIMX_OOO_STATS");
++  WindowStats window_stats_;
++  const uint32_t scan_depth_ = scan_depth();
++  const bool head_first_ = window_option("SIMX_OOO_HEAD_FIRST");
++  ResearchStats research_;
++  const bool cross_fp_ = window_option("SIMX_OOO_CROSS_FP");
++  const bool cross_store_ = window_option("SIMX_OOO_CROSS_STORE");
++  const bool load_priority_ = window_option("SIMX_OOO_LOAD_PRIORITY");
++  const bool load_bypass_ = window_option("SIMX_OOO_LOAD_BYPASS");
++  uint64_t load_bypasses_ = 0;
++  const bool fp_issue_ = window_option("SIMX_OOO_FP_ISSUE");
++  uint64_t fp_bypasses_ = 0;
++  const bool early_pc_ = window_option("SIMX_FETCH_EARLY_PC");
++  uint64_t early_handoffs_ = 0;
++  const bool fetch_line_enabled_ = window_option("SIMX_FETCH_LINE_BUFFER");
++  struct FetchLine {
++    std::array<uint8_t, VX_CFG_MEM_BLOCK_SIZE> bytes{};
++    uint64_t address = 0;
++    bool valid = false;
++  };
++  std::vector<FetchLine> fetch_lines_;
++  uint64_t line_hits_ = 0;
++  std::array<uint64_t, 18> proto_occupancy_{};
++  std::array<uint64_t, 18> proto_selected_{};
++#ifndef NDEBUG
++  bool reject_first_bypass_ = window_option("SIMX_OOO_REJECT_FIRST_BYPASS");
++  const bool trace_arb_ = window_option("SIMX_OOO_TRACE_ARB");
++  const uint64_t test_hold_pc_ = std::getenv("SIMX_OOO_TEST_HOLD_PC")
++      ? std::strtoull(std::getenv("SIMX_OOO_TEST_HOLD_PC"), nullptr, 0) : 0;
++  bool test_hold_started_ = false;
++  uint64_t test_hold_until_ = 0;
++#endif
+   std::vector<TFifo<instr_trace_t*>::Ptr> ibuffers_;
+   Scoreboard::Ptr scoreboard_;
+   std::vector<Operands::Ptr> operands_;
+@@ -1644,3 +2039,5 @@ PoolAllocator<instr_trace_t, 64>& Core::trace_pool() {
+ #ifdef VX_CFG_VM_ENABLE
+ void Core::set_satp(uint64_t satp) { impl_->set_satp(satp); }
+ #endif
++
++void Core::invalidate_fetch_lines() { impl_->invalidate_fetch_lines(); }
+diff --git a/sim/simx/core.h b/sim/simx/core.h
+index 5640ed9..cead409 100644
+--- a/sim/simx/core.h
++++ b/sim/simx/core.h
+@@ -159,6 +159,8 @@ public:
+ 
+   ProcessorImpl* processor() const;
+ 
++  void invalidate_fetch_lines();
++
+   Scheduler&  scheduler();
+   Scoreboard& scoreboard();
+   CsrUnit&    csr_unit();
+diff --git a/sim/simx/instr_trace.h b/sim/simx/instr_trace.h
+index 37fd1a3..60a25a0 100644
+--- a/sim/simx/instr_trace.h
++++ b/sim/simx/instr_trace.h
+@@ -33,6 +33,7 @@ public:
+   ThreadMask  tmask;
+   Word        PC;
+   uint32_t    code;
++  bool        fetch_pc_advanced;
+   bool        wb;
+ 
+   RegOpd      dst_reg;
+@@ -87,6 +88,7 @@ public:
+     , tmask(0)
+     , PC(0)
+     , code(0)
++    , fetch_pc_advanced(false)
+     , wb(false)
+     , dst_reg({RegType::None, 0})
+     , src_regs(NUM_SRC_REGS, {RegType::None, 0})
+@@ -115,6 +117,7 @@ public:
+     , tmask(rhs.tmask)
+     , PC(rhs.PC)
+     , code(rhs.code)
++    , fetch_pc_advanced(rhs.fetch_pc_advanced)
+     , wb(rhs.wb)
+     , dst_reg(rhs.dst_reg)
+     , src_regs(rhs.src_regs)
+diff --git a/sim/simx/scheduler.cpp b/sim/simx/scheduler.cpp
+index 5781fbd..c9abfa6 100644
+--- a/sim/simx/scheduler.cpp
++++ b/sim/simx/scheduler.cpp
+@@ -315,6 +315,13 @@ void Scheduler::resume(uint32_t wid) {
+   DT(3, core_->name() << " warp-state: wid=" << wid << ", stalled=false");
+ }
+ 
++void Scheduler::resume_sequential(uint32_t wid) {
++  assert(active_warps_.test(wid));
++  assert(stalled_warps_next_.test(wid));
++  stalled_warps_.reset(wid);
++  stalled_warps_next_.reset(wid);
++}
++
+ void Scheduler::advance_pc(const instr_trace_t* trace, uint32_t inc) {
+   warps_.at(trace->wid).PC += inc;
+ }
+diff --git a/sim/simx/scheduler.h b/sim/simx/scheduler.h
+index a594a66..aa06328 100644
+--- a/sim/simx/scheduler.h
++++ b/sim/simx/scheduler.h
+@@ -132,6 +132,7 @@ public:
+   void schedule_end();
+   void suspend(uint32_t wid);
+   void resume(uint32_t wid);
++  void resume_sequential(uint32_t wid);
+   // Advance the warp's PC by `inc` bytes (called at decode with 2 or 4
+   // depending on is_rvc; mirrors the hardware warp-PC update at decode).
+   void advance_pc(const instr_trace_t* trace, uint32_t inc);
+diff --git a/sim/simx/scoreboard.cpp b/sim/simx/scoreboard.cpp
+index 7701aa1..8470c8a 100644
+--- a/sim/simx/scoreboard.cpp
++++ b/sim/simx/scoreboard.cpp
+@@ -13,6 +13,9 @@
+ 
+ #include "scoreboard.h"
+ #include <algorithm>
++#include <cstdlib>
++#include <cstring>
++#include <iostream>
+ 
+ using namespace vortex;
+ 
+@@ -23,10 +26,24 @@ Scoreboard::Scoreboard(const SimContext& ctx, const char* name)
+   for (auto& in_use_reg : in_use_regs_) {
+     in_use_reg.resize((int)RegType::Count);
+   }
++  const char* option = std::getenv("SIMX_FCSR_OVERLAP");
++  flag_overlap_ = option && std::strcmp(option, "1") == 0;
++  const char* serial = std::getenv("SIMX_FCSR_SERIAL_READERS");
++  track_fcsr_ = flag_overlap_ || (serial && std::strcmp(serial,"1") == 0);
++  fcsr_readers_.resize(VX_CFG_NUM_WARPS);
++  fcsr_writers_.resize(VX_CFG_NUM_WARPS);
++  noncomm_flags_.resize(VX_CFG_NUM_WARPS);
+   this->on_reset();
+ }
+ 
+ Scoreboard::~Scoreboard() {
++  const char* stats = std::getenv("SIMX_OOO_STATS");
++  if (stats && std::strcmp(stats,"1") == 0)
++    std::cout << std::dec << "FCSR_STATS overlap=" << flag_overlap_
++              << " track_readers=" << track_fcsr_
++              << " blocked_checks=" << fcsr_blocked_checks_
++              << " shared_reservations=" << shared_flag_reservations_
++              << " peak_flag_writers=" << peak_flag_writers_ << std::endl;
+ }
+ 
+ void Scoreboard::on_reset() {
+@@ -36,6 +53,10 @@ void Scoreboard::on_reset() {
+     }
+   }
+   std::fill(in_use_fcsr_.begin(), in_use_fcsr_.end(), 0);
++  std::fill(fcsr_readers_.begin(), fcsr_readers_.end(), std::array<uint32_t,2>{});
++  std::fill(fcsr_writers_.begin(), fcsr_writers_.end(), std::array<uint32_t,2>{});
++  std::fill(noncomm_flags_.begin(), noncomm_flags_.end(), 0);
++  fcsr_blocked_checks_ = shared_flag_reservations_ = peak_flag_writers_ = 0;
+   owners_.clear();
+   commit_counts_.clear();
+   pending_releases_.clear();
+@@ -45,7 +66,15 @@ void Scoreboard::on_tick() {
+   uint64_t now = SimPlatform::instance().cycles();
+   while (!pending_releases_.empty() && pending_releases_.front().due <= now) {
+     auto& r = pending_releases_.front();
+-    if (r.fcsr != 0) {
++    if (track_fcsr_ && (r.fcsr || r.reads)) {
++      for (unsigned bit=0; bit<2; ++bit) {
++        if (r.reads & (1u<<bit)) { assert(fcsr_readers_[r.wid][bit]); --fcsr_readers_[r.wid][bit]; }
++        if (r.fcsr & (1u<<bit)) { assert(fcsr_writers_[r.wid][bit]); --fcsr_writers_[r.wid][bit]; }
++      }
++      if ((r.fcsr & Instr::FCSR_FFLAGS) && !r.commutative) {
++        assert(noncomm_flags_[r.wid]); --noncomm_flags_[r.wid];
++      }
++    } else if (r.fcsr != 0) {
+       in_use_fcsr_.at(r.wid) &= ~r.fcsr;
+     } else {
+       owners_.erase(get_reg_id(r.reg, r.wid));
+@@ -60,7 +89,23 @@ void Scoreboard::on_tick() {
+ 
+ bool Scoreboard::in_use(instr_trace_t* trace) const {
+   auto& instr = *trace->instr_ptr;
+-  if (in_use_fcsr_.at(trace->wid) & (instr.fcsr_reads() | instr.fcsr_writes())) {
++  if (track_fcsr_) {
++    for (unsigned bit=0; bit<2; ++bit) {
++      const auto mask = 1u<<bit;
++      if (((instr.fcsr_reads() & mask) && fcsr_readers_[trace->wid][bit] >= kFcsrCountLimit)
++       || ((instr.fcsr_writes() & mask) && fcsr_writers_[trace->wid][bit] >= kFcsrCountLimit)) {
++        ++fcsr_blocked_checks_; return true;
++      }
++      if ((instr.fcsr_reads() & mask) && fcsr_writers_[trace->wid][bit]) { ++fcsr_blocked_checks_; return true; }
++      if (instr.fcsr_writes() & mask) {
++        if (fcsr_readers_[trace->wid][bit]) { ++fcsr_blocked_checks_; return true; }
++        const bool shared_or = flag_overlap_ && mask == Instr::FCSR_FFLAGS && commutative_flags(trace)
++                            && noncomm_flags_[trace->wid] == 0;
++        if (fcsr_writers_[trace->wid][bit] && !shared_or) { ++fcsr_blocked_checks_; return true; }
++      }
++    }
++  } else if (in_use_fcsr_.at(trace->wid) & (instr.fcsr_reads() | instr.fcsr_writes())) {
++    ++fcsr_blocked_checks_;
+     return true;
+   }
+   if (trace->wb) {
+@@ -120,14 +165,42 @@ void Scoreboard::release(instr_trace_t* trace) {
+   this->tick_wake();
+ }
+ 
++bool Scoreboard::commutative_flags(const instr_trace_t* trace) {
++  const auto& instr = *trace->instr_ptr;
++  return std::holds_alternative<FpuType>(trace->op_type)
++      && !instr.is_macro_op() && !instr.is_wstall() && !instr.get_issue_yield()
++      && instr.get_fu_lock() == instr.get_fu_unlock()
++      && !(instr.fcsr_reads() & ~Instr::FCSR_FRM)
++      && instr.fcsr_writes() == Instr::FCSR_FFLAGS;
++}
++
+ void Scoreboard::reserve_fcsr(instr_trace_t* trace) {
+   uint8_t fields = trace->instr_ptr->fcsr_writes();
++  if (track_fcsr_) {
++    if ((fields & Instr::FCSR_FFLAGS) && fcsr_writers_[trace->wid][0]) ++shared_flag_reservations_;
++    for (unsigned bit=0; bit<2; ++bit) {
++      if (trace->instr_ptr->fcsr_reads() & (1u<<bit)) ++fcsr_readers_[trace->wid][bit];
++      if (fields & (1u<<bit)) ++fcsr_writers_[trace->wid][bit];
++    }
++    peak_flag_writers_ = std::max(peak_flag_writers_, fcsr_writers_[trace->wid][0]);
++    if ((fields & Instr::FCSR_FFLAGS) && !commutative_flags(trace)) ++noncomm_flags_[trace->wid];
++    return;
++  }
++  if (!fields) return;
+   assert((in_use_fcsr_.at(trace->wid) & fields) == 0);
+   in_use_fcsr_.at(trace->wid) |= fields;
+ }
+ 
+ void Scoreboard::release_fcsr(instr_trace_t* trace) {
+   uint8_t fields = trace->instr_ptr->fcsr_writes();
++  if (track_fcsr_) {
++    pending_releases_.push_back({trace->wid, {RegType::None,0}, fields,
++        SimPlatform::instance().cycles() + kReleaseDelay,
++        trace->instr_ptr->fcsr_reads(), commutative_flags(trace)});
++    this->tick_wake();
++    return;
++  }
++  if (!fields) return;
+   assert((in_use_fcsr_.at(trace->wid) & fields) == fields);
+   pending_releases_.push_back({trace->wid, {RegType::None, 0}, fields,
+                                SimPlatform::instance().cycles() + kReleaseDelay});
+diff --git a/sim/simx/scoreboard.h b/sim/simx/scoreboard.h
+index d5514bc..bc06afb 100644
+--- a/sim/simx/scoreboard.h
++++ b/sim/simx/scoreboard.h
+@@ -16,6 +16,7 @@
+ #include "types.h"
+ #include "instr_trace.h"
+ #include <deque>
++#include <array>
+ #include <unordered_map>
+ #include <vector>
+ 
+@@ -78,10 +79,21 @@ private:
+     RegOpd   reg;
+     uint8_t  fcsr;
+     uint64_t due;
++    uint8_t reads = 0;
++    bool commutative = false;
+   };
+ 
+   std::vector<std::vector<RegMask>> in_use_regs_;
+   std::vector<uint8_t> in_use_fcsr_;
++  bool flag_overlap_ = false;
++  bool track_fcsr_ = false;
++  static constexpr uint32_t kFcsrCountLimit = 16;
++  mutable uint64_t fcsr_blocked_checks_ = 0;
++  uint64_t shared_flag_reservations_ = 0;
++  uint32_t peak_flag_writers_ = 0;
++  std::vector<std::array<uint32_t, 2>> fcsr_readers_, fcsr_writers_;
++  std::vector<uint32_t> noncomm_flags_;
++  static bool commutative_flags(const instr_trace_t* trace);
+   std::deque<pending_release_t> pending_releases_;
+   std::unordered_map<uint32_t, instr_trace_t*> owners_;
+   std::unordered_map<uint32_t, uint32_t> commit_counts_;
+diff --git a/sim/simx/socket.cpp b/sim/simx/socket.cpp
+index 74db221..62b20a3 100644
+--- a/sim/simx/socket.cpp
++++ b/sim/simx/socket.cpp
+@@ -505,7 +505,10 @@ public:
+ 
+   void dcache_flush_begin(bool l1_only) { dcaches_->flush_begin(l1_only); }
+   bool dcache_flush_done() const { return dcaches_->flush_done(); }
+-  void icache_flush_begin() { icaches_->flush_begin(); }
++  void icache_flush_begin() {
++    for (auto& core : cores_) core->invalidate_fetch_lines();
++    icaches_->flush_begin();
++  }
+   bool icache_flush_done() const { return icaches_->flush_done(); }
+ #ifdef VX_CFG_EXT_TEX_ENABLE
+   void tcache_flush_begin() { tcache_->flush_begin(); }
+diff --git a/sim/simx/types.h b/sim/simx/types.h
+index 431fa71..49a3071 100644
+--- a/sim/simx/types.h
++++ b/sim/simx/types.h
+@@ -944,6 +944,7 @@ enum class ArbiterType {
+   RoundRobin,
+   Matrix,
+   GreedyRR,
++  GTO,
+   GreedyMatrix
+ };
+ 
+@@ -952,6 +953,7 @@ inline std::ostream &operator<<(std::ostream &os, const ArbiterType& type) {
+   case ArbiterType::Priority:   os << "Priority"; break;
+   case ArbiterType::RoundRobin: os << "RoundRobin"; break;
+   case ArbiterType::Matrix:     os << "Matrix"; break;
++  case ArbiterType::GTO:        os << "GTO"; break;
+   case ArbiterType::GreedyRR:   os << "GreedyRR"; break;
+   case ArbiterType::GreedyMatrix: os << "GreedyMatrix"; break;
+   default: assert(false);
+@@ -1032,8 +1034,8 @@ private:
+ // one keeps granting its owner while it requests, without updating the order.
+ class MatrixArbiter : public IArbiterImpl {
+ public:
+-  MatrixArbiter(uint32_t size, bool greedy = false)
+-    : size_(size), greedy_(greedy) {
++  MatrixArbiter(uint32_t size, bool greedy = false, bool low_index_first = false)
++    : size_(size), greedy_(greedy), low_index_first_(low_index_first) {
+     this->reset();
+   }
+ 
+@@ -1061,8 +1063,8 @@ public:
+ 
+   void reset() override {
+     order_.clear();
+-    for (uint32_t i = size_; i-- > 0;) {
+-      order_.push_back(i);
++    for (uint32_t i = 0; i < size_; ++i) {
++      order_.push_back(low_index_first_ ? i : size_ - 1 - i);
+     }
+     last_grant_ = -1u;
+   }
+@@ -1070,6 +1072,7 @@ public:
+ private:
+   uint32_t size_;
+   bool greedy_;
++  bool low_index_first_;
+   std::vector<uint32_t> order_;
+   uint32_t last_grant_;
+ };
+@@ -1127,6 +1130,9 @@ public:
+     case ArbiterType::GreedyRR:
+       impl_ = std::make_shared<GreedyRRArbiter>(size);
+       break;
++    case ArbiterType::GTO:
++      impl_ = std::make_shared<MatrixArbiter>(size, true, true);
++      break;
+     case ArbiterType::GreedyMatrix:
+       impl_ = std::make_shared<MatrixArbiter>(size, true);
+       break;
+@@ -1462,6 +1468,18 @@ public:
+     return channel_.size();
+   }
+ 
++  uint32_t available() const {
++    return channel_.available();
++  }
++
++  const Type& peek_at(uint32_t index) const {
++    return channel_.peek_at(index);
++  }
++
++  void pop_at(uint32_t index) {
++    channel_.pop_at(index);
++  }
++
+   bool try_push(const Type& value) {
+     return channel_.try_send(value, delay_);
+   }
+diff --git a/sw/common/ringqueue.h b/sw/common/ringqueue.h
+index 6cb8db7..de084f7 100644
+--- a/sw/common/ringqueue.h
++++ b/sw/common/ringqueue.h
+@@ -87,6 +87,16 @@ public:
+     --size_;
+   }
+ 
++  T& at(uint32_t index) {
++    __assert(index < size_, "RingQueue: index out of range");
++    return *ptr((head_ + index) % capacity_);
++  }
++
++  const T& at(uint32_t index) const {
++    __assert(index < size_, "RingQueue: index out of range");
++    return *ptr((head_ + index) % capacity_);
++  }
++
+   void push(const T& v) {
+     __assert(size_ < capacity_, "RingQueue: full");
+     new (&storage_[tail_]) T(v);

@@ -1,0 +1,5 @@
+{
+  "base": "da55a516a48b49013724f697d3c12a48932b449f",
+  "checkout": "/home/zhao2003/cs254a_project3/vortex_closure_20261210",
+  "notes": "v3 preserved; explicit frontend ports and packet-counted FCSR release"
+}

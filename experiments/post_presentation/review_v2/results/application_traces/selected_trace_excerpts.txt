@@ -1,0 +1,375 @@
+
+=== ('sgemm3', 'i4'): first sequence-divergence neighborhoods ===
+TRACE        361: cluster0-socket0-core0-window arb: slot=0 chosen=7 index=0 requests=0:0:1,1:0:1,2:0:1,5:0:1,7:0:1, fu=0:0:3,1:0:0,2:0:0,3:0:0,
+TRACE        361: cluster0-socket0-core0-pipeline issue: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#60129542159)
+TRACE        361: cluster0-socket0-core0-window arb: slot=1 chosen=6 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,6:0:1,7:0:1, fu=0:0:3,1:0:0,2:0:0,3:0:0,
+TRACE        361: cluster0-socket0-core0-pipeline issue: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#55834574863)
+TRACE        362: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#60129542158)
+TRACE        364: cluster0-socket0-core0-scoreboard release: cid=0, wid=15, cta_id=3, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#64424509456)
+TRACE        365: cluster0-socket0-core0-scoreboard release: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#38654705679)
+TRACE        365: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        365: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#21474836496)
+TRACE        366: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#17179869200)
+TRACE        366: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        366: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800002f0, wb=1, rd=x8, rs0=x4, ex=ALU (#21474836497)
+TRACE        367: cluster0-socket0-core0-scoreboard release: cid=0, wid=6, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#25769803792)
+TRACE        367: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,5:0:1, fu=0:0:0,1:0:0,2:0:0,3:0:0,
+TRACE        367: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#16)
+TRACE        368: cluster0-socket0-core0-scoreboard release: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#51539607567)
+TRACE        368: cluster0-socket0-core0-scoreboard release: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#47244640271)
+TRACE        368: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,5:0:1, fu=0:0:1,1:0:0,2:0:0,3:0:0,
+TRACE        368: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800002f0, wb=1, rd=x8, rs0=x4, ex=ALU (#17)
+TRACE        369: cluster0-socket0-core0-scoreboard release: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#60129542159)
+TRACE        369: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#55834574863)
+TRACE        369: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,2:0:1,3:0:1,4:0:1,5:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        369: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#8589934608)
+TRACE        369: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        369: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800002f4, wb=1, rd=x10, rs0=x4, ex=ALU (#21474836498)
+
+=== ('sgemm3', 'legacy5'): first sequence-divergence neighborhoods ===
+TRACE        361: cluster0-socket0-core0-window arb: slot=0 chosen=7 index=0 requests=0:0:1,1:0:1,2:0:1,5:0:1,7:0:1, fu=0:0:3,1:0:0,2:0:0,3:0:0,
+TRACE        361: cluster0-socket0-core0-pipeline issue: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#60129542159)
+TRACE        361: cluster0-socket0-core0-window arb: slot=1 chosen=6 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,6:0:1,7:0:1, fu=0:0:3,1:0:0,2:0:0,3:0:0,
+TRACE        361: cluster0-socket0-core0-pipeline issue: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#55834574863)
+TRACE        362: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#60129542158)
+TRACE        364: cluster0-socket0-core0-scoreboard release: cid=0, wid=15, cta_id=3, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#64424509456)
+TRACE        365: cluster0-socket0-core0-scoreboard release: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#38654705679)
+TRACE        365: cluster0-socket0-core0-window arb: slot=1 chosen=6 index=1 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:1:0,5:1:0,6:1:0,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        365: cluster0-socket0-core0-pipeline issue: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800002f0, wb=1, rd=x8, rs0=x4, ex=ALU (#55834574865)
+TRACE        366: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#17179869200)
+TRACE        366: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:1:0,5:1:0,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        366: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#21474836496)
+TRACE        367: cluster0-socket0-core0-scoreboard release: cid=0, wid=6, cta_id=1, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#25769803792)
+TRACE        367: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,5:0:1, fu=0:0:0,1:0:0,2:0:0,3:0:0,
+TRACE        367: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#16)
+TRACE        368: cluster0-socket0-core0-scoreboard release: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#51539607567)
+TRACE        368: cluster0-socket0-core0-scoreboard release: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#47244640271)
+TRACE        368: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,5:0:1,6:1:0, fu=0:0:1,1:0:0,2:0:0,3:0:0,
+TRACE        368: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800002f0, wb=1, rd=x8, rs0=x4, ex=ALU (#17)
+TRACE        369: cluster0-socket0-core0-scoreboard release: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#60129542159)
+TRACE        369: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800002e8, wb=1, rd=x11, ex=ALU (#55834574863)
+TRACE        369: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,2:0:1,3:0:1,4:0:1,5:0:1,6:1:0,7:1:0, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        369: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800002ec, wb=1, rd=x11, rs0=x11, ex=ALU (#8589934608)
+TRACE        369: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,5:1:0,7:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE        369: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800002f0, wb=1, rd=x8, rs0=x4, ex=ALU (#21474836497)
+TRACE       2361: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x6, cid=40 (#42949673030)
+TRACE       2361: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x2, cid=44 (#47244640326)
+TRACE       2361: cluster0-socket0-core0-coalescer0 mem-rsp: mask=0011, tag=0x6, cid=40 (#42949673030)
+TRACE       2361: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0xd, cid=28 (#30064771143)
+TRACE       2361: cluster0-socket0-core0-window arb: slot=0 chosen=2 index=0 requests=0:0:1,2:0:1, fu=0:0:3,1:1:4,2:0:0,3:0:0,
+TRACE       2361: cluster0-socket0-core0-pipeline issue: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#17179869261)
+TRACE       2362: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x6, cid=40 (#42949673030)
+TRACE       2362: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0xd, cid=28 (#30064771143)
+TRACE       2362: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x7, cid=52 (#55834574918)
+TRACE       2362: cluster0-socket0-core0-scoreboard release: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800008b8, wb=1, rd=x9, rs0=x2, ex=LSU (#8589934663)
+TRACE       2362: cluster0-socket0-core0-scoreboard release: cid=0, wid=1, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#4294967373)
+TRACE       2363: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x7, cid=52 (#55834574918)
+TRACE       2363: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0xe, cid=28 (#30064771144)
+TRACE       2364: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0xe, cid=28 (#30064771144)
+TRACE       2364: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x10, cid=52 (#55834574919)
+TRACE       2364: cluster0-socket0-core0-scoreboard release: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800008bc, wb=1, rd=x18, rs0=x2, ex=LSU (#21474836552)
+TRACE       2365: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#38654705736)
+TRACE       2365: cluster0-socket0-core0-scoreboard release: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x800008b4, wb=1, rd=x8, rs0=x2, ex=LSU (#42949673030)
+TRACE       2365: cluster0-socket0-core0-scoreboard release: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#30064771148)
+TRACE       2365: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=3 requests=0:0:1,1:0:1,2:0:1,4:0:1,5:3:0, fu=0:0:0,1:0:0,2:0:0,3:0:0,
+TRACE       2365: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x8000031c, wb=1, rd=x11, rs0=x0, ex=ALU (#47244640336)
+TRACE       2366: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x10, cid=52 (#55834574919)
+TRACE       2366: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfff405ac, 0xfff405a8, 0xfff405a4, 0xfff405a0}, tag=0x6, cid=0 (#64424509511)
+TRACE       2366: cluster0-socket0-core0-coalescer1 mem-rsp: mask=1100, tag=0x8, cid=44 (#47244640327)
+TRACE       2366: cluster0-socket0-core0-scoreboard release: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800008c0, wb=1, rd=x2, rs0=x2, ex=ALU (#60129542217)
+TRACE       2366: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#55834574924)
+TRACE       2366: cluster0-socket0-core0-window arb: slot=1 chosen=4 index=0 requests=0:0:1,1:0:1,2:0:1,4:0:1, fu=0:0:1,1:0:0,2:0:0,3:0:0,
+TRACE       2366: cluster0-socket0-core0-pipeline issue: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#38654705740)
+TRACE       2367: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x8, cid=44 (#47244640327)
+TRACE       2367: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#42949673032)
+TRACE       2367: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x2, cid=44 (#47244640326)
+TRACE       2367: cluster0-socket0-core0-scoreboard release: cid=0, wid=15, cta_id=3, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#64424509516)
+TRACE       2367: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=0:0:1,1:0:1,6:0:1, fu=0:0:0,1:1:4,2:0:0,3:0:0,
+TRACE       2367: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x80000308, wb=1, rd=x10, ex=ALU (#51539607627)
+TRACE       2367: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE       2367: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#12884901965)
+TRACE       2368: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfff5857c, 0xfff58578, 0xfff58574, 0xfff58570}, tag=0x2, cid=0 (#51539607622)
+TRACE       2368: cluster0-socket0-core0-scoreboard release: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#42949673036)
+TRACE       2368: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=0:0:1,1:0:1,3:1:0, fu=0:0:1,1:1:4,2:0:0,3:0:0,
+TRACE       2368: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#8589934669)
+TRACE       2368: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1, fu=0:0:3,1:0:0,2:0:0,3:0:0,
+TRACE       2368: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000314, wb=1, rd=x8, rs0=x2, ex=LSU (#12884901966)
+TRACE       2369: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#51539607622)
+TRACE       2369: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#64424509511)
+TRACE       2369: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#17179869261)
+TRACE       2369: cluster0-socket0-core0-scoreboard release: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x800008b8, wb=1, rd=x9, rs0=x2, ex=LSU (#30064771143)
+TRACE       2369: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,3:1:0, fu=0:0:2,1:1:4,2:0:0,3:0:0,
+TRACE       2369: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#77)
+TRACE       2369: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1, fu=0:1:3,1:0:1,2:0:0,3:0:0,
+TRACE       2369: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000318, wb=1, rd=x1, rs0=x2, ex=LSU (#12884901967)
+
+=== ('sgemm3', 's2'): first sequence-divergence neighborhoods ===
+TRACE       2361: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x6, cid=40 (#42949673030)
+TRACE       2361: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x2, cid=44 (#47244640326)
+TRACE       2361: cluster0-socket0-core0-coalescer0 mem-rsp: mask=0011, tag=0x6, cid=40 (#42949673030)
+TRACE       2361: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0xd, cid=28 (#30064771143)
+TRACE       2361: cluster0-socket0-core0-window arb: slot=0 chosen=2 index=0 requests=0:0:1,2:0:1, fu=0:0:3,1:1:4,2:0:0,3:0:0,
+TRACE       2361: cluster0-socket0-core0-pipeline issue: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#17179869261)
+TRACE       2362: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x6, cid=40 (#42949673030)
+TRACE       2362: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0xd, cid=28 (#30064771143)
+TRACE       2362: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x7, cid=52 (#55834574918)
+TRACE       2362: cluster0-socket0-core0-scoreboard release: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800008b8, wb=1, rd=x9, rs0=x2, ex=LSU (#8589934663)
+TRACE       2362: cluster0-socket0-core0-scoreboard release: cid=0, wid=1, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#4294967373)
+TRACE       2363: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x7, cid=52 (#55834574918)
+TRACE       2363: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0xe, cid=28 (#30064771144)
+TRACE       2364: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0xe, cid=28 (#30064771144)
+TRACE       2364: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x10, cid=52 (#55834574919)
+TRACE       2364: cluster0-socket0-core0-scoreboard release: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800008bc, wb=1, rd=x18, rs0=x2, ex=LSU (#21474836552)
+TRACE       2365: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#38654705736)
+TRACE       2365: cluster0-socket0-core0-scoreboard release: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x800008b4, wb=1, rd=x8, rs0=x2, ex=LSU (#42949673030)
+TRACE       2365: cluster0-socket0-core0-scoreboard release: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#30064771148)
+TRACE       2365: cluster0-socket0-core0-window arb: slot=1 chosen=4 index=0 requests=0:0:1,1:0:1,2:0:1,4:0:1, fu=0:0:0,1:0:0,2:0:0,3:0:0,
+TRACE       2365: cluster0-socket0-core0-pipeline issue: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#38654705740)
+TRACE       2366: cluster0-socket0-core0-lsu mem-rsp: mask=0011, tag=0x10, cid=52 (#55834574919)
+TRACE       2366: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfff405ac, 0xfff405a8, 0xfff405a4, 0xfff405a0}, tag=0x6, cid=0 (#64424509511)
+TRACE       2366: cluster0-socket0-core0-coalescer1 mem-rsp: mask=1100, tag=0x8, cid=44 (#47244640327)
+TRACE       2366: cluster0-socket0-core0-scoreboard release: cid=0, wid=14, cta_id=3, tmask=1111, PC=0x800008c0, wb=1, rd=x2, rs0=x2, ex=ALU (#60129542217)
+TRACE       2366: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#55834574924)
+TRACE       2366: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1, fu=0:0:1,1:0:0,2:0:0,3:0:0,
+TRACE       2366: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#12884901965)
+TRACE       2367: cluster0-socket0-core0-lsu mem-rsp: mask=1100, tag=0x8, cid=44 (#47244640327)
+TRACE       2367: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#42949673032)
+TRACE       2367: cluster0-socket0-core0-coalescer1 mem-rsp: mask=0011, tag=0x2, cid=44 (#47244640326)
+TRACE       2367: cluster0-socket0-core0-scoreboard release: cid=0, wid=15, cta_id=3, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#64424509516)
+TRACE       2367: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=0:0:1,1:0:1,6:0:1, fu=0:0:0,1:1:4,2:0:0,3:0:0,
+TRACE       2367: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x80000308, wb=1, rd=x10, ex=ALU (#51539607627)
+TRACE       2367: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1, fu=0:0:2,1:0:0,2:0:0,3:0:0,
+TRACE       2367: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000314, wb=1, rd=x8, rs0=x2, ex=LSU (#12884901966)
+TRACE       2368: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfff5857c, 0xfff58578, 0xfff58574, 0xfff58570}, tag=0x2, cid=0 (#51539607622)
+TRACE       2368: cluster0-socket0-core0-scoreboard release: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x8000030c, wb=1, rd=x10, rs0=x10, ex=ALU (#42949673036)
+TRACE       2368: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=0:0:1,1:0:1,3:1:0, fu=0:0:1,1:1:4,2:0:0,3:0:0,
+TRACE       2368: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#8589934669)
+TRACE       2368: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1, fu=0:0:2,1:0:1,2:0:0,3:0:0,
+TRACE       2368: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000318, wb=1, rd=x1, rs0=x2, ex=LSU (#12884901967)
+TRACE       2369: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#51539607622)
+TRACE       2369: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#64424509511)
+TRACE       2369: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#17179869261)
+TRACE       2369: cluster0-socket0-core0-scoreboard release: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x800008b8, wb=1, rd=x9, rs0=x2, ex=LSU (#30064771143)
+TRACE       2369: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1,3:1:0, fu=0:0:2,1:1:4,2:0:0,3:0:0,
+TRACE       2369: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x80000310, wb=1, rd=x10, rs0=x8, rs1=x10, ex=ALU (#77)
+TRACE       2369: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1, fu=0:0:2,1:0:2,2:0:0,3:0:0,
+TRACE       2369: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x8000031c, wb=1, rd=x11, rs0=x0, ex=ALU (#12884901968)
+
+=== ('sgemm2', 'legacy5'): first sequence-divergence neighborhoods ===
+TRACE       1128: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfff883ec, 0xfff883e8, 0xfff883e4, 0xfff883e0}, tag=0x0, cid=0 (#25769803801)
+TRACE       1128: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:2,1:0:1,2:0:0,3:0:0,
+TRACE       1128: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#8589934617)
+TRACE       1128: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=0 requests=0:0:1,2:0:1,3:0:1,5:0:1, fu=0:1:2,1:0:3,2:0:0,3:0:0,
+TRACE       1128: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#47244640282)
+TRACE       1129: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#25769803801)
+TRACE       1129: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#4294967321)
+TRACE       1129: cluster0-socket0-core0-scoreboard release: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#12884901915)
+TRACE       1129: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:1,1:0:2,2:0:0,3:0:0,
+TRACE       1129: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#8589934618)
+TRACE       1130: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffb826c, 0xfffb8268, 0xfffb8264, 0xfffb8260}, tag=0x0, cid=0 (#25)
+TRACE       1130: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffa02ac, 0xfffa02a8, 0xfffa02a4, 0xfffa02a0}, tag=0x0, cid=0 (#12884901913)
+TRACE       1130: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,2:1:0,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:1,1:0:3,2:0:0,3:0:0,
+TRACE       1130: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#8589934619)
+TRACE       1130: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=0 requests=4:1:0,5:0:1,7:0:1, fu=0:0:1,1:1:3,2:0:0,3:0:0,
+TRACE       1130: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#47244640283)
+TRACE       1131: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#12884901913)
+TRACE       1131: cluster0-socket0-core0-scoreboard release: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#27)
+TRACE       1132: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffa029c, 0xfffa0298, 0xfffa0294, 0xfffa0290}, tag=0x0, cid=0 (#12884901914)
+TRACE       1132: cluster0-socket0-core0-scoreboard release: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#38654705691)
+TRACE       1132: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:1:0,6:0:1, fu=0:0:1,1:1:2,2:0:0,3:0:0,
+TRACE       1132: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#51539607580)
+TRACE       1132: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=1 requests=1:0:1,4:1:0,5:1:0,6:0:1,7:0:1, fu=0:0:1,1:1:2,2:0:0,3:0:0,
+TRACE       1132: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x8000036c, wb=1, rd=x14, rs0=x0, rs1=x12, ex=ALU (#47244640285)
+TRACE       1133: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#25)
+TRACE       1133: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#12884901914)
+TRACE       1133: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#55834574876)
+TRACE       1133: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,3:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:2,1:0:2,2:0:0,3:0:0,
+TRACE       1133: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#42949672985)
+TRACE       1133: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1,4:1:0,6:0:1,7:0:1, fu=0:0:2,1:1:2,2:0:0,3:0:0,
+TRACE       1133: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#12884901916)
+TRACE       1134: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffb825c, 0xfffb8258, 0xfffb8254, 0xfffb8250}, tag=0x0, cid=0 (#26)
+TRACE       1134: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfff7041c, 0xfff70418, 0xfff70414, 0xfff70410}, tag=0x0, cid=0 (#38654705690)
+TRACE       1134: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#17179869211)
+TRACE       1134: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,3:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:2,1:0:2,2:0:0,3:0:0,
+TRACE       1134: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#42949672986)
+TRACE       1134: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=0:0:1,1:0:1,2:0:1,3:0:1,4:0:1,6:0:1,7:0:1, fu=0:0:3,1:0:1,2:0:0,3:0:0,
+TRACE       1134: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x8000036c, wb=1, rd=x14, rs0=x0, rs1=x12, ex=ALU (#12884901917)
+TRACE       1135: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,5:0:1, fu=0:0:2,1:1:3,2:0:0,3:0:0,
+TRACE       1135: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#42949672987)
+TRACE       1135: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,2:0:1,3:0:1, fu=0:1:4,1:0:1,2:0:0,3:0:0,
+TRACE       1135: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#21474836505)
+TRACE       1136: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,2:0:1,3:0:1, fu=0:1:4,1:0:1,2:0:0,3:0:0,
+TRACE       1136: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#21474836506)
+TRACE       9456: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x2, cid=0 (#17179869416)
+TRACE       9456: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x3, cid=0 (#17179869417)
+TRACE       9456: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#55834575081)
+TRACE       9456: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:2,2:0:1,3:0:0,
+TRACE       9456: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#51539607786)
+TRACE       9456: cluster0-socket0-core0-window arb: slot=1 chosen=6 index=0 requests=6:0:1, fu=0:0:0,1:1:3,2:0:2,3:0:0,
+TRACE       9456: cluster0-socket0-core0-pipeline issue: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#55834575083)
+TRACE       9457: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x3, cid=0 (#17179869417)
+TRACE       9457: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc016c, 0xfffc016c, 0xfffc016c, 0xfffc016c}, tag=0x2, cid=0 (#25769804010)
+TRACE       9457: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc016c, 0xfffc016c, 0xfffc016c, 0xfffc016c}, tag=0x2, cid=0 (#25769804010)
+TRACE       9457: cluster0-socket0-core0-scoreboard release: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#8589934826)
+TRACE       9457: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:3,2:0:1,3:0:0,
+TRACE       9457: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#51539607787)
+TRACE       9458: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x3, cid=0 (#55834575082)
+TRACE       9458: cluster0-socket0-core0-scoreboard release: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#235)
+TRACE       9459: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x3, cid=0 (#55834575082)
+TRACE       9459: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x0, cid=0 (#4294967528)
+TRACE       9459: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001c8, wb=1, rd=f11, rs0=x24, ex=LSU (#17179869415)
+TRACE       9460: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x0, cid=0 (#4294967528)
+TRACE       9460: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc00b4, 0xfffc00b4, 0xfffc00b4, 0xfffc00b4}, tag=0x0, cid=0 (#12884902120)
+TRACE       9460: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x1, cid=0 (#4294967529)
+TRACE       9460: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc00b4, 0xfffc00b4, 0xfffc00b4, 0xfffc00b4}, tag=0x0, cid=0 (#12884902120)
+TRACE       9460: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#17179869416)
+TRACE       9460: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1, fu=0:0:0,1:1:2,2:0:1,3:0:0,
+TRACE       9460: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800001dc, wb=1, rd=f15, rs0=f14, rs1=f10, rs2=f15, ex=FPU (#236)
+TRACE       9460: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,7:0:1, fu=0:0:0,1:0:0,2:1:3,3:0:0,
+TRACE       9460: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#21474836712)
+TRACE       9461: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x1, cid=0 (#4294967529)
+TRACE       9461: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc00b8, 0xfffc00b8, 0xfffc00b8, 0xfffc00b8}, tag=0x1, cid=0 (#12884902121)
+TRACE       9461: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x2, cid=0 (#4294967530)
+TRACE       9461: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc00b8, 0xfffc00b8, 0xfffc00b8, 0xfffc00b8}, tag=0x1, cid=0 (#12884902121)
+TRACE       9461: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#17179869417)
+TRACE       9461: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,7:0:1, fu=0:0:0,1:0:1,2:1:3,3:0:0,
+TRACE       9461: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#21474836713)
+TRACE       9462: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc02c4, 0xfffc02c4, 0xfffc02c4, 0xfffc02c4}, tag=0x3, cid=0 (#51539607784)
+TRACE       9462: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x2, cid=0 (#4294967530)
+TRACE       9462: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x0, cid=0 (#25769804008)
+TRACE       9462: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc02c4, 0xfffc02c4, 0xfffc02c4, 0xfffc02c4}, tag=0x3, cid=0 (#51539607784)
+TRACE       9462: cluster0-socket0-core0-scoreboard release: cid=0, wid=1, cta_id=0, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#4294967531)
+TRACE       9462: cluster0-socket0-core0-window arb: slot=0 chosen=4 index=0 requests=2:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:0,1:0:0,2:0:2,3:0:0,
+TRACE       9462: cluster0-socket0-core0-pipeline issue: cid=0, wid=8, cta_id=2, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#34359738601)
+TRACE       9462: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,7:0:1, fu=0:0:0,1:0:2,2:1:3,3:0:0,
+TRACE       9462: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#21474836714)
+TRACE       9463: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x0, cid=0 (#25769804008)
+TRACE       9463: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc02c8, 0xfffc02c8, 0xfffc02c8, 0xfffc02c8}, tag=0x0, cid=0 (#51539607785)
+TRACE       9463: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc00bc, 0xfffc00bc, 0xfffc00bc, 0xfffc00bc}, tag=0x2, cid=0 (#12884902122)
+TRACE       9463: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x1, cid=0 (#25769804009)
+TRACE       9463: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc02c8, 0xfffc02c8, 0xfffc02c8, 0xfffc02c8}, tag=0x0, cid=0 (#51539607785)
+TRACE       9463: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc00bc, 0xfffc00bc, 0xfffc00bc, 0xfffc00bc}, tag=0x2, cid=0 (#12884902122)
+TRACE       9463: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#55834575082)
+TRACE       9463: cluster0-socket0-core0-window arb: slot=0 chosen=4 index=0 requests=2:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:0,1:0:1,2:0:2,3:0:0,
+TRACE       9463: cluster0-socket0-core0-pipeline issue: cid=0, wid=8, cta_id=2, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#34359738602)
+TRACE       9463: cluster0-socket0-core0-window arb: slot=1 chosen=3 index=0 requests=3:0:1,7:0:1, fu=0:0:0,1:0:3,2:1:2,3:0:0,
+TRACE       9463: cluster0-socket0-core0-pipeline issue: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#30064771305)
+TRACE       9464: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x1, cid=0 (#25769804009)
+TRACE       9464: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x2, cid=0 (#25769804010)
+TRACE       9464: cluster0-socket0-core0-scoreboard release: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#47244640491)
+TRACE       9464: cluster0-socket0-core0-window arb: slot=0 chosen=4 index=0 requests=2:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:0,1:0:2,2:0:2,3:0:0,
+TRACE       9464: cluster0-socket0-core0-pipeline issue: cid=0, wid=8, cta_id=2, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#34359738603)
+
+=== ('sgemm2', 'head_first5'): first sequence-divergence neighborhoods ===
+TRACE       1127: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#25769803801)
+TRACE       1127: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#4294967321)
+TRACE       1127: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:2,1:0:1,2:0:0,3:0:0,
+TRACE       1127: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#8589934617)
+TRACE       1127: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=0 requests=0:0:1,2:0:1,3:0:1,5:0:1, fu=0:1:2,1:0:3,2:0:0,3:0:0,
+TRACE       1127: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#47244640282)
+TRACE       1128: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffb826c, 0xfffb8268, 0xfffb8264, 0xfffb8260}, tag=0x0, cid=0 (#25)
+TRACE       1128: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffa02ac, 0xfffa02a8, 0xfffa02a4, 0xfffa02a0}, tag=0x0, cid=0 (#12884901913)
+TRACE       1128: cluster0-socket0-core0-scoreboard release: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#12884901915)
+TRACE       1128: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:1,1:0:2,2:0:0,3:0:0,
+TRACE       1128: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#8589934618)
+TRACE       1129: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#12884901913)
+TRACE       1129: cluster0-socket0-core0-window arb: slot=0 chosen=1 index=0 requests=1:0:1,2:1:0,3:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:1,1:0:3,2:0:0,3:0:0,
+TRACE       1129: cluster0-socket0-core0-pipeline issue: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#8589934619)
+TRACE       1129: cluster0-socket0-core0-window arb: slot=1 chosen=5 index=0 requests=4:1:0,5:0:1,7:0:1, fu=0:0:1,1:1:3,2:0:0,3:0:0,
+TRACE       1129: cluster0-socket0-core0-pipeline issue: cid=0, wid=11, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#47244640283)
+TRACE       1130: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffa029c, 0xfffa0298, 0xfffa0294, 0xfffa0290}, tag=0x0, cid=0 (#12884901914)
+TRACE       1130: cluster0-socket0-core0-scoreboard release: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#27)
+TRACE       1131: cluster0-socket0-core0-coalescer0 mem-req: coalesced=4, lanes=2 (#25)
+TRACE       1131: cluster0-socket0-core0-coalescer1 mem-req: coalesced=4, lanes=2 (#12884901914)
+TRACE       1131: cluster0-socket0-core0-scoreboard release: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#38654705691)
+TRACE       1131: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:1:0,6:0:1, fu=0:0:1,1:1:2,2:0:0,3:0:0,
+TRACE       1131: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#51539607580)
+TRACE       1131: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1,4:1:0,5:1:0,6:0:1,7:0:1, fu=0:0:1,1:1:2,2:0:0,3:0:0,
+TRACE       1131: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#12884901916)
+TRACE       1132: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfffb825c, 0xfffb8258, 0xfffb8254, 0xfffb8250}, tag=0x0, cid=0 (#26)
+TRACE       1132: cluster0-socket0-core0-lsu mem-req: op=ST, mask=1111, addr={0xfff7041c, 0xfff70418, 0xfff70414, 0xfff70410}, tag=0x0, cid=0 (#38654705690)
+TRACE       1132: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x80000368, wb=1, rd=x13, rs0=x0, rs1=x13, ex=ALU (#55834574876)
+TRACE       1132: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,3:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:2,1:0:2,2:0:0,3:0:0,
+TRACE       1132: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#42949672985)
+TRACE       1132: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1,4:1:0,5:1:0,6:0:1,7:0:1, fu=0:0:2,1:1:2,2:0:0,3:0:0,
+TRACE       1132: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x8000036c, wb=1, rd=x14, rs0=x0, rs1=x12, ex=ALU (#12884901917)
+TRACE       1133: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#17179869211)
+TRACE       1133: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,3:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:2,1:0:2,2:0:0,3:0:0,
+TRACE       1133: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#42949672986)
+TRACE       1133: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,2:0:1,3:0:1,4:0:1,5:1:0,6:0:1,7:0:1, fu=0:0:3,1:0:1,2:0:0,3:0:0,
+TRACE       1133: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x8000035c, wb=0, rs0=x2, rs1=x9, ex=LSU (#21474836505)
+TRACE       1134: cluster0-socket0-core0-window arb: slot=0 chosen=5 index=0 requests=0:0:1,2:1:0,5:0:1, fu=0:0:2,1:1:3,2:0:0,3:0:0,
+TRACE       1134: cluster0-socket0-core0-pipeline issue: cid=0, wid=10, cta_id=2, tmask=1111, PC=0x80000364, wb=1, rd=x13, rs0=x11, ex=ALU (#42949672987)
+TRACE       1134: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=0:0:1,2:0:1,3:0:1, fu=0:1:3,1:0:2,2:0:0,3:0:0,
+TRACE       1134: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#21474836506)
+TRACE       1135: cluster0-socket0-core0-window arb: slot=1 chosen=3 index=0 requests=0:0:1,3:0:1, fu=0:1:3,1:0:2,2:0:0,3:0:0,
+TRACE       1135: cluster0-socket0-core0-pipeline issue: cid=0, wid=7, cta_id=1, tmask=1111, PC=0x80000360, wb=0, rs0=x2, rs1=x18, ex=LSU (#30064771098)
+
+=== ('sgemm2', 'fp5'): first sequence-divergence neighborhoods ===
+TRACE       9460: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x0, cid=0 (#8589934826)
+TRACE       9460: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc0164, 0xfffc0164, 0xfffc0164, 0xfffc0164}, tag=0x0, cid=0 (#25769804008)
+TRACE       9460: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc009c, 0xfffc009c, 0xfffc009c, 0xfffc009c}, tag=0x2, cid=0 (#4294967530)
+TRACE       9460: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x1, cid=0 (#17179869415)
+TRACE       9460: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc0164, 0xfffc0164, 0xfffc0164, 0xfffc0164}, tag=0x0, cid=0 (#25769804008)
+TRACE       9460: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc009c, 0xfffc009c, 0xfffc009c, 0xfffc009c}, tag=0x2, cid=0 (#4294967530)
+TRACE       9460: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001c8, wb=1, rd=f11, rs0=x24, ex=LSU (#55834575079)
+TRACE       9460: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:0,2:0:2,3:0:0,
+TRACE       9460: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#51539607784)
+TRACE       9460: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1,2:0:1,3:0:1,7:0:1, fu=0:0:0,1:0:2,2:1:2,3:0:0,
+TRACE       9460: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#12884902122)
+TRACE       9461: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x1, cid=0 (#17179869415)
+TRACE       9461: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc0168, 0xfffc0168, 0xfffc0168, 0xfffc0168}, tag=0x1, cid=0 (#25769804009)
+TRACE       9461: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x2, cid=0 (#17179869416)
+TRACE       9461: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc0168, 0xfffc0168, 0xfffc0168, 0xfffc0168}, tag=0x1, cid=0 (#25769804009)
+TRACE       9461: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#55834575080)
+TRACE       9461: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:1,2:0:2,3:0:0,
+TRACE       9461: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#51539607785)
+TRACE       9461: cluster0-socket0-core0-window arb: slot=1 chosen=1 index=0 requests=1:0:1,2:0:1,3:0:1,4:2:0,7:0:1, fu=0:0:0,1:0:3,2:0:1,3:0:0,
+TRACE       9461: cluster0-socket0-core0-pipeline issue: cid=0, wid=3, cta_id=0, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#12884902123)
+TRACE       9462: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x2, cid=0 (#17179869416)
+TRACE       9462: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x3, cid=0 (#17179869417)
+TRACE       9462: cluster0-socket0-core0-scoreboard release: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#55834575081)
+TRACE       9462: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:2,2:0:1,3:0:0,
+TRACE       9462: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#51539607786)
+TRACE       9462: cluster0-socket0-core0-window arb: slot=1 chosen=6 index=0 requests=4:2:0,6:0:1, fu=0:0:0,1:1:3,2:0:2,3:0:0,
+TRACE       9462: cluster0-socket0-core0-pipeline issue: cid=0, wid=13, cta_id=3, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#55834575083)
+TRACE       9463: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x3, cid=0 (#17179869417)
+TRACE       9463: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc016c, 0xfffc016c, 0xfffc016c, 0xfffc016c}, tag=0x2, cid=0 (#25769804010)
+TRACE       9463: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc016c, 0xfffc016c, 0xfffc016c, 0xfffc016c}, tag=0x2, cid=0 (#25769804010)
+TRACE       9463: cluster0-socket0-core0-scoreboard release: cid=0, wid=2, cta_id=0, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#8589934826)
+TRACE       9463: cluster0-socket0-core0-window arb: slot=0 chosen=6 index=0 requests=2:0:1,4:0:1,5:0:1,6:0:1,7:0:1, fu=0:0:0,1:0:3,2:0:1,3:0:0,
+TRACE       9463: cluster0-socket0-core0-pipeline issue: cid=0, wid=12, cta_id=3, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#51539607787)
+TRACE       9464: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x3, cid=0 (#55834575082)
+TRACE       9464: cluster0-socket0-core0-scoreboard release: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#235)
+TRACE       9464: cluster0-socket0-core0-window arb: slot=1 chosen=4 index=2 requests=4:2:0, fu=0:0:0,1:1:2,2:1:3,3:0:0,
+TRACE       9464: cluster0-socket0-core0-pipeline issue: cid=0, wid=9, cta_id=2, tmask=1111, PC=0x800001e8, wb=1, rd=x10, rs0=x0, ex=ALU (#38654705903)
+TRACE       9465: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x3, cid=0 (#55834575082)
+TRACE       9465: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x0, cid=0 (#4294967528)
+TRACE       9465: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001c8, wb=1, rd=f11, rs0=x24, ex=LSU (#17179869415)
+TRACE       9465: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=3 requests=0:3:0, fu=0:0:0,1:1:3,2:0:1,3:0:0,
+TRACE       9465: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800001e8, wb=1, rd=x10, rs0=x0, ex=ALU (#239)
+TRACE       9466: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x0, cid=0 (#4294967528)
+TRACE       9466: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc00b4, 0xfffc00b4, 0xfffc00b4, 0xfffc00b4}, tag=0x0, cid=0 (#12884902120)
+TRACE       9466: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x1, cid=0 (#4294967529)
+TRACE       9466: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc00b4, 0xfffc00b4, 0xfffc00b4, 0xfffc00b4}, tag=0x0, cid=0 (#12884902120)
+TRACE       9466: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#17179869416)
+TRACE       9466: cluster0-socket0-core0-window arb: slot=0 chosen=0 index=0 requests=0:0:1, fu=0:0:1,1:1:2,2:0:1,3:0:0,
+TRACE       9466: cluster0-socket0-core0-pipeline issue: cid=0, wid=0, cta_id=0, tmask=1111, PC=0x800001dc, wb=1, rd=f15, rs0=f14, rs1=f10, rs2=f15, ex=FPU (#236)
+TRACE       9466: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,7:0:1, fu=0:0:1,1:0:0,2:1:3,3:0:0,
+TRACE       9466: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001cc, wb=1, rd=f10, rs0=x24, ex=LSU (#21474836712)
+TRACE       9467: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x1, cid=0 (#4294967529)
+TRACE       9467: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc00b8, 0xfffc00b8, 0xfffc00b8, 0xfffc00b8}, tag=0x1, cid=0 (#12884902121)
+TRACE       9467: cluster0-socket0-core0-lmem_switch1 lmem-rsp: mask=1111, tag=0x2, cid=0 (#4294967530)
+TRACE       9467: cluster0-socket0-core0-lmem_switch1 lmem-req: op=LD, mask=1111, addr={0xfffc00b8, 0xfffc00b8, 0xfffc00b8, 0xfffc00b8}, tag=0x1, cid=0 (#12884902121)
+TRACE       9467: cluster0-socket0-core0-scoreboard release: cid=0, wid=4, cta_id=1, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#17179869417)
+TRACE       9467: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,7:0:1, fu=0:0:1,1:0:1,2:1:3,3:0:0,
+TRACE       9467: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#21474836713)
+TRACE       9468: cluster0-socket0-core0-lsu mem-req: op=LD, mask=1111, addr={0xfffc02c4, 0xfffc02c4, 0xfffc02c4, 0xfffc02c4}, tag=0x3, cid=0 (#51539607784)
+TRACE       9468: cluster0-socket0-core0-lsu mem-rsp: mask=1111, tag=0x2, cid=0 (#4294967530)
+TRACE       9468: cluster0-socket0-core0-lmem_switch0 lmem-rsp: mask=1111, tag=0x0, cid=0 (#25769804008)
+TRACE       9468: cluster0-socket0-core0-lmem_switch0 lmem-req: op=LD, mask=1111, addr={0xfffc02c4, 0xfffc02c4, 0xfffc02c4, 0xfffc02c4}, tag=0x3, cid=0 (#51539607784)
+TRACE       9468: cluster0-socket0-core0-scoreboard release: cid=0, wid=1, cta_id=0, tmask=1111, PC=0x800001d8, wb=1, rd=f15, rs0=f15, rs1=f11, rs2=f8, ex=FPU (#4294967531)
+TRACE       9468: cluster0-socket0-core0-window arb: slot=0 chosen=4 index=0 requests=2:0:1,4:0:1,5:0:1,7:0:1, fu=0:0:1,1:0:0,2:0:2,3:0:0,
+TRACE       9468: cluster0-socket0-core0-pipeline issue: cid=0, wid=8, cta_id=2, tmask=1111, PC=0x800001d0, wb=1, rd=f0, rs0=x24, ex=LSU (#34359738601)
+TRACE       9468: cluster0-socket0-core0-window arb: slot=1 chosen=2 index=0 requests=2:0:1,3:0:1,5:3:0,7:0:1, fu=0:0:1,1:0:2,2:1:3,3:0:0,
+TRACE       9468: cluster0-socket0-core0-pipeline issue: cid=0, wid=5, cta_id=1, tmask=1111, PC=0x800001d4, wb=1, rd=f1, rs0=x24, ex=LSU (#21474836714)

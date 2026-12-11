@@ -2,7 +2,15 @@
 
 This project adds restricted out-of-order issue to Vortex SimX. Each warp can issue an independent integer ALU instruction while an older instruction waits. The project also includes an optional RTL-style GTO arbiter and a standalone RTL window for estimating hardware costs.
 
+The [post-presentation study](experiments/post_presentation/README.md) adds bounded scanning, a cached-dependency RTL implementation, matched ablations, and an entry-capacity correction. The initial SimX container holds four configured buffer slots plus a staged head and can scan five delivered entries; the original standalone RTL stores four entries. The original results below are retained, and the new study separates these measurement boundaries.
+
+The [second-review results](experiments/post_presentation/review_v2/RESULTS.md) include direct/cached formal evidence and a further configuration correction: upstream defaults increase issue/fetch width at 32 warps. The new More Warps comparison fixes both widths; original within-configuration baseline/OoO results remain matched.
+
 ## Repository versions
+
+The [v4 technical closure](experiments/post_presentation/closure_v4/RESULTS.md) on `final-evaluation` audits frontend ports/feedback and FCSR packets, adds frontend and expanded-window RTL costs, and provides conservative repeated results. Start with its [reproduction guide](experiments/post_presentation/closure_v4/README.md) and [checked evidence](experiments/post_presentation/closure_v4/results/AUDIT.json). Earlier branches and results remain preserved.
+
+The retained [third-round performance study](experiments/post_presentation/performance_v3/RESULTS.md) separates frontend supply, concurrent FP flag updates, and expanded OoO. Its [reproduction guide](experiments/post_presentation/performance_v3/README.md) documents that historical snapshot. Use v4 for final corrected frontend bandwidth, packet handling, conservative timing assumptions and local hardware costs.
 
 Use **[final-evaluation](https://github.com/szhao2003/cs254a-vortex-simx-ooo-issue/tree/final-evaluation)** for the implementation, correctness checks, experiments, and RTL estimate. The repository contains a patch against Vortex, rather than a full copy of the upstream source. Step 2 downloads the matching source.
 

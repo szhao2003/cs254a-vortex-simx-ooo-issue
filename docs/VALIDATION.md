@@ -1,5 +1,9 @@
 # Validation and scope
 
+## Post-presentation extension
+
+The December 10 [research study](../experiments/post_presentation/README.md) retains the initial results below and adds bounded scanning, cached-dependency RTL, performance ablations, reference campaigns, and a capacity correction. The initial SimX scans up to four configured buffer slots plus a staged head; the original RTL stores four entries. The extension evaluates both four- and five-entry standalone models without claiming whole-GPU integration. See the study's `RESULTS.md` and `results/AUDIT.json` for current measurements; the historical audit table below is not the optimized hardware table.
+
 ## Checked entry points
 
 On December 5, 2026, the commands in README Steps 3 and 5 were rerun from this repository using the configured Ubuntu 22.04 WSL environment. This was not a fresh operating-system or toolchain installation.
@@ -39,3 +43,5 @@ Timing uses Nangate45 typical cells, a 2 ns clock, 0.1 ns input/output delays, a
 Power, energy, place and route, and SDF timing simulation have not been measured. Results from other teams or libraries are not part of this project's data.
 
 The project slides identify a four-entry SimX design as the default scope and RTL as a stretch goal. Their methodology also mentions equal-area comparisons and SimX/RTL agreement. Those broader methodology items remain unverified and should not be described as completed.
+
+December 10, third-round local snapshot: `experiments/post_presentation/performance_v3/` contains repeated supply/FCSR/OoO ablations, targeted integration checks, and a separate FCSR controller RTL cost study. Its full patch applies to pristine pinned source files and reconstructs the exported sources. This is not a new whole-GPU implementation or a clean OS/toolchain installation test. The earlier formal proof does not cover the new load/FP candidates, frontend, or concurrent flag tracking; see that directory's scope and audit before citing results.

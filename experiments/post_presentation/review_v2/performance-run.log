@@ -1,0 +1,36 @@
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 4, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w4--n16'} s3 55923 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 4, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w4--n16'} s4 55923 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 4, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w4--n32'} s3 365268 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 4, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w4--n32'} s4 365268 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 8, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w8--n16'} s3 36576 bypasses 211
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 8, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w8--n16'} s4 36643 bypasses 209
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 8, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w8--n32'} s3 228974 bypasses 676
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 8, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w8--n32'} s4 229904 bypasses 664
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 32, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w32--n16'} s3 18750 bypasses 380
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 32, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c1-w32--n16'} s4 18816 bypasses 474
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 32, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w32--n32'} s3 111882 bypasses 1019
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 1, 'warps': 32, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c1-w32--n32'} s4 110299 bypasses 1220
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 4, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w4--n16'} s3 17697 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 4, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w4--n16'} s4 17697 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 4, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w4--n32'} s3 96381 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 4, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w4--n32'} s4 96381 bypasses 0
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 8, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w8--n16'} s3 14231 bypasses 243
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 8, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w8--n16'} s4 14231 bypasses 243
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 8, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w8--n32'} s3 68511 bypasses 645
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 8, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w8--n32'} s4 68099 bypasses 664
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 32, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w32--n16'} s3 13199 bypasses 305
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 32, 'args': '-n16', 'log_directory': 'missing_dse-sgemm2-c4-w32--n16'} s4 12593 bypasses 308
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 32, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w32--n32'} s3 53153 bypasses 1320
+{'family': 'missing_dse', 'workload': 'sgemm2', 'cores': 4, 'warps': 32, 'args': '-n32', 'log_directory': 'missing_dse-sgemm2-c4-w32--n32'} s4 53021 bypasses 1522
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} i4 12851 bypasses 0
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} s1 12851 bypasses 0
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} s2 12851 bypasses 0
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} s3 12851 bypasses 0
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} s4 12851 bypasses 0
+{'family': 'applications', 'workload': 'sgemv', 'cores': 1, 'warps': 4, 'args': '-m64 -n64', 'log_directory': 'applications-sgemv-c1-w4--m64_-n64'} legacy5 12851 bypasses 0
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} i4 65206 bypasses 0
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} s1 65206 bypasses 0
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} s2 65204 bypasses 8
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} s3 65204 bypasses 8
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} s4 65204 bypasses 8
+{'family': 'applications', 'workload': 'stencil3d', 'cores': 1, 'warps': 4, 'args': '-n8', 'log_directory': 'applications-stencil3d-c1-w4--n8'} legacy5 65204 bypasses 8

@@ -1,0 +1,10 @@
+{'capacity': 5, 'design': 'inorder', 'metadata_bits': 35, 'area_um2': 1533.49, 'sequential_area_um2': 804.916, 'combinational_area_um2': 728.574, 'slack_ns': 1.3159, 'flops': 178, 'cell_area_sum_um2': 1533.4900000000002}
+{'capacity': 5, 'design': 'integer', 'metadata_bits': 35, 'area_um2': 2332.82, 'sequential_area_um2': 850.1360000000001, 'combinational_area_um2': 1482.684, 'slack_ns': 1.0, 'flops': 188, 'cell_area_sum_um2': 2332.82}
+{'capacity': 5, 'design': 'expanded', 'metadata_bits': 35, 'area_um2': 2332.82, 'sequential_area_um2': 850.1360000000001, 'combinational_area_um2': 1482.684, 'slack_ns': 0.9262, 'flops': 188, 'cell_area_sum_um2': 2332.82}
+{'capacity': 9, 'design': 'inorder', 'metadata_bits': 35, 'area_um2': 2743.524, 'sequential_area_um2': 1442.518, 'combinational_area_um2': 1301.006, 'slack_ns': 1.2427, 'flops': 319, 'cell_area_sum_um2': 2743.524}
+Traceback (most recent call last):
+  File "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/run_window_rtl.py", line 11, in <module>
+    directory=OUT/f'c{capacity}-{name}';directory.mkdir(exist_ok=True);rtl=directory/'issue_window.sv';rtl.write_bytes((HERE/'issue_window_expanded.sv').read_bytes())
+  File "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/rtl_cost.py", line 8, in run
+    if p.returncode:raise RuntimeError(str(log))
+RuntimeError: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c9-integer/build.log

@@ -1,0 +1,20 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/sgemm'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./sgemm -n16
+sgemm vortex2: 16x16
+Elapsed: 37 ms
+PERF: instrs=7504, cycles=13935, IPC=0.539
+WINDOW_STATS core=cluster0-socket0-core0 mode=o4 issued=7504 bypassed=101 blocked_no_candidate=21223 blocked_dependency=1320 blocked_fu=148 blocked_ready=140 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=9 head_first=0 cross_fp=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=7403 occupancy_1=10432 blocked_occupancy_1=5200 selected_1=54 occupancy_2=5454 blocked_occupancy_2=3666 selected_2=14 occupancy_3=5515 blocked_occupancy_3=4316 selected_3=0 occupancy_4=2829 blocked_occupancy_4=2049 selected_4=32 occupancy_5=10243 blocked_occupancy_5=7600 selected_5=1 boundary=14859 non_alu=7150 scoreboard=1017 queued=618 fu=148 offered=140 lost=39
+PROTO_STATS core=cluster0-socket0-core0 line_buffer=1 cross_store=0 load_priority=0 buffer_slots=8 scan_depth=9 line_hits=4824 fetch_requests=2680 load_bypass=0 load_bypasses=0 occupancy_0=0 selected_0=7403 occupancy_1=10432 selected_1=54 occupancy_2=5454 selected_2=14 occupancy_3=5515 selected_3=0 occupancy_4=2829 selected_4=32 occupancy_5=2728 selected_5=1 occupancy_6=2612 selected_6=0 occupancy_7=2151 selected_7=0 occupancy_8=1239 selected_8=0 occupancy_9=1513 selected_9=0 occupancy_10=0 selected_10=0 occupancy_11=0 selected_11=0 occupancy_12=0 selected_12=0 occupancy_13=0 selected_13=0 occupancy_14=0 selected_14=0 occupancy_15=0 selected_15=0 occupancy_16=0 selected_16=0 occupancy_17=0 selected_17=0
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/sgemm'

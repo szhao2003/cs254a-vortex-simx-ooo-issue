@@ -1,0 +1,9 @@
+{'threads': 4, 'warps': 1, 'gto': 0, 'policy': 'serial_i', 'status': 'passed', 'cycles': 15397, 'instrs': 2012, 'kernel_sha256': '8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235', 'overlap': 0, 'blocked_checks': 1390, 'shared_reservations': 0, 'peak_flag_writers': 0, 'log': 'results/fcsr_correctness/t4-w1-g0-serial_i.log'}
+Traceback (most recent call last):
+  File "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/check_flags.py", line 21, in <module>
+    with (OUT/'checks.csv').open('w',newline='') as out:w=csv.DictWriter(out,list(row));w.writeheader();w.writerows(rows)
+  File "/usr/lib/python3.10/csv.py", line 157, in writerows
+    return self.writer.writerows(map(self._dict_to_list, rowdicts))
+  File "/usr/lib/python3.10/csv.py", line 149, in _dict_to_list
+    raise ValueError("dict contains fields not in fieldnames: "
+ValueError: dict contains fields not in fieldnames: 'blocked_checks'

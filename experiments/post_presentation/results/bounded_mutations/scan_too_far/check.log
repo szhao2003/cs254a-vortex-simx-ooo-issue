@@ -1,0 +1,1 @@
+FAIL cycle=340 signal=selected_valid actual=1 expected=0

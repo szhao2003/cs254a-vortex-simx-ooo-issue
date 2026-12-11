@@ -1,0 +1,6 @@
+{
+  "rtl_sha256": "2215f286a6576b3b91d5d4ecbf0d80c37aa293119c5ffbe4d3cb1f951fd02c1b",
+  "functional_validation_reused": "../performance_v3/results/fcsr_rtl/checks.csv",
+  "mapping": "same constrained ABC mapping as v4 frontend/window",
+  "excluded": "packet-completion bookkeeping, return transport, register scoreboard and FPU"
+}

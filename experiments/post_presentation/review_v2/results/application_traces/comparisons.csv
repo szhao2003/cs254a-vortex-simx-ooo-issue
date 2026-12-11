@@ -1,0 +1,5 @@
+workload,other,matched_dynamic_identities,full_instructions,other_instructions,matched_loads,loads_with_changed_issue,loads_with_changed_release,interpretation
+sgemm3,i4,37888,37888,37888,5952,5946,5950,core/warp/CTA/PC/mask/occurrence alignment; later CTA assignment may differ. Matching is not a critical-path proof.
+sgemm3,s2,37888,37888,37888,5952,5697,5781,core/warp/CTA/PC/mask/occurrence alignment; later CTA assignment may differ. Matching is not a critical-path proof.
+sgemm2,head_first5,26688,26688,26688,5376,5339,5339,core/warp/CTA/PC/mask/occurrence alignment; later CTA assignment may differ. Matching is not a critical-path proof.
+sgemm2,fp5,26688,26688,26688,5376,3094,3112,core/warp/CTA/PC/mask/occurrence alignment; later CTA assignment may differ. Matching is not a critical-path proof.

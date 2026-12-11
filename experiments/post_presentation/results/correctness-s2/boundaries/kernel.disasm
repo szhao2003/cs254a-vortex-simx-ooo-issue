@@ -1,0 +1,68 @@
+
+tests/regression/b0_probe/kernel.elf:	file format elf32-littleriscv
+
+Disassembly of section .init:
+
+80000000 <_start>:
+80000000: fffc0137     	lui	sp, 0xfffc0
+80000004: f14022f3     	csrr	t0, mhartid
+80000008: 00d29313     	slli	t1, t0, 0xd
+8000000c: 40610133     	sub	sp, sp, t1
+80000010: ce102df3     	csrr	s11, 0xce1
+80000014: 34002573     	csrr	a0, mscratch
+80000018: 000d80e7     	jalr	s11
+8000001c: 0000700b     	<unknown>
+80000020: 0000000b     	vx_tmc	zero
+
+Disassembly of section .text:
+
+80000024 <kernel_main>:
+80000024: 01052603     	lw	a2, 0x10(a0)
+80000028: 01852683     	lw	a3, 0x18(a0)
+8000002c: 02052703     	lw	a4, 0x20(a0)
+80000030: cd6028f3     	csrr	a7, 0xcd6
+80000034: cd9022f3     	csrr	t0, 0xcd9
+80000038: cd302873     	csrr	a6, 0xcd3
+8000003c: 00452783     	lw	a5, 0x4(a0)
+80000040: 0a078263     	beqz	a5, 0x800000e4 <kernel_main+0xc0>
+80000044: 00000593     	li	a1, 0x0
+80000048: 00852303     	lw	t1, 0x8(a0)
+8000004c: 031288b3     	mul	a7, t0, a7
+80000050: 010888b3     	add	a7, a7, a6
+80000054: 0018f293     	andi	t0, a7, 0x1
+80000058: 00135313     	srli	t1, t1, 0x1
+8000005c: 0e5352b3     	czero.eqz	t0, t1, t0
+80000060: 00187813     	andi	a6, a6, 0x1
+80000064: 0018d893     	srli	a7, a7, 0x1
+80000068: 011288b3     	add	a7, t0, a7
+8000006c: 031787b3     	mul	a5, a5, a7
+80000070: 00279793     	slli	a5, a5, 0x2
+80000074: 00f60633     	add	a2, a2, a5
+80000078: 00f686b3     	add	a3, a3, a5
+8000007c: 00f70733     	add	a4, a4, a5
+80000080: 00183793     	seqz	a5, a6
+80000084: 03c0006f     	j	0x800000c0 <kernel_main+0x9c>
+80000088: 00062883     	lw	a7, 0x0(a2)
+8000008c: 0006a283     	lw	t0, 0x0(a3)
+80000090: 00588333     	add	t1, a7, t0
+80000094: 00672023     	sw	t1, 0x0(a4)
+80000098: 00e743b3     	xor	t2, a4, a4
+8000009c: 00736333     	or	t1, t1, t2
+800000a0: 00672023     	sw	t1, 0x0(a4)
+800000a4: 0008300b     	vx_join	a6
+800000a8: 00452803     	lw	a6, 0x4(a0)
+800000ac: 00158593     	addi	a1, a1, 0x1
+800000b0: 00460613     	addi	a2, a2, 0x4
+800000b4: 00468693     	addi	a3, a3, 0x4
+800000b8: 00470713     	addi	a4, a4, 0x4
+800000bc: 0305f463     	bgeu	a1, a6, 0x800000e4 <kernel_main+0xc0>
+800000c0: 0007a80b     	vx_split	a6, a5
+800000c4: fc0792e3     	bnez	a5, 0x80000088 <kernel_main+0x64>
+800000c8: 00062883     	lw	a7, 0x0(a2)
+800000cc: 0006a283     	lw	t0, 0x0(a3)
+800000d0: 00588333     	add	t1, a7, t0
+800000d4: 00e743b3     	xor	t2, a4, a4
+800000d8: 00736333     	or	t1, t1, t2
+800000dc: 00672023     	sw	t1, 0x0(a4)
+800000e0: fc5ff06f     	j	0x800000a4 <kernel_main+0x80>
+800000e4: 00008067     	ret

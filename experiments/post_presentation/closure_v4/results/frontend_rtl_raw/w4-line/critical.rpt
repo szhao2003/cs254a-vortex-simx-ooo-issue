@@ -1,0 +1,155 @@
+Startpoint: _09459_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _09426_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09459_/CK (DFF_X1)
+   0.0976    0.0976 ^ _09459_/Q (DFF_X1)
+   0.0165    0.1142 v _06649_/ZN (INV_X1)
+   3.9369    4.0511 ^ _06793_/ZN (OAI211_X1)
+  37.6827   41.7338 v _08656_/ZN (NOR2_X1)
+   4.0396   45.7734 v _08657_/Z (MUX2_X1)
+   0.0000   45.7734 v _09426_/D (DFF_X1)
+            45.7734   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _09426_/CK (DFF_X1)
+  -0.1945    1.8055   library setup time
+             1.8055   data required time
+-------------------------------------------------------------
+             1.8055   data required time
+           -45.7734   data arrival time
+-------------------------------------------------------------
+           -43.9679   slack (VIOLATED)
+
+
+Startpoint: _09459_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _09427_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09459_/CK (DFF_X1)
+   0.0976    0.0976 ^ _09459_/Q (DFF_X1)
+   0.0165    0.1142 v _06649_/ZN (INV_X1)
+   3.9369    4.0511 ^ _06793_/ZN (OAI211_X1)
+  37.6827   41.7338 v _08656_/ZN (NOR2_X1)
+   4.0396   45.7734 v _08658_/Z (MUX2_X1)
+   0.0000   45.7734 v _09427_/D (DFF_X1)
+            45.7734   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _09427_/CK (DFF_X1)
+  -0.1945    1.8055   library setup time
+             1.8055   data required time
+-------------------------------------------------------------
+             1.8055   data required time
+           -45.7734   data arrival time
+-------------------------------------------------------------
+           -43.9679   slack (VIOLATED)
+
+
+Startpoint: _09459_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _09428_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09459_/CK (DFF_X1)
+   0.0976    0.0976 ^ _09459_/Q (DFF_X1)
+   0.0165    0.1142 v _06649_/ZN (INV_X1)
+   3.9369    4.0511 ^ _06793_/ZN (OAI211_X1)
+  37.6827   41.7338 v _08656_/ZN (NOR2_X1)
+   4.0396   45.7734 v _08659_/Z (MUX2_X1)
+   0.0000   45.7734 v _09428_/D (DFF_X1)
+            45.7734   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _09428_/CK (DFF_X1)
+  -0.1945    1.8055   library setup time
+             1.8055   data required time
+-------------------------------------------------------------
+             1.8055   data required time
+           -45.7734   data arrival time
+-------------------------------------------------------------
+           -43.9679   slack (VIOLATED)
+
+
+Startpoint: _09459_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _09429_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09459_/CK (DFF_X1)
+   0.0976    0.0976 ^ _09459_/Q (DFF_X1)
+   0.0165    0.1142 v _06649_/ZN (INV_X1)
+   3.9369    4.0511 ^ _06793_/ZN (OAI211_X1)
+  37.6827   41.7338 v _08656_/ZN (NOR2_X1)
+   4.0396   45.7734 v _08660_/Z (MUX2_X1)
+   0.0000   45.7734 v _09429_/D (DFF_X1)
+            45.7734   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _09429_/CK (DFF_X1)
+  -0.1945    1.8055   library setup time
+             1.8055   data required time
+-------------------------------------------------------------
+             1.8055   data required time
+           -45.7734   data arrival time
+-------------------------------------------------------------
+           -43.9679   slack (VIOLATED)
+
+
+Startpoint: _09459_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _09430_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09459_/CK (DFF_X1)
+   0.0976    0.0976 ^ _09459_/Q (DFF_X1)
+   0.0165    0.1142 v _06649_/ZN (INV_X1)
+   3.9369    4.0511 ^ _06793_/ZN (OAI211_X1)
+  37.6827   41.7338 v _08656_/ZN (NOR2_X1)
+   4.0396   45.7734 v _08661_/Z (MUX2_X1)
+   0.0000   45.7734 v _09430_/D (DFF_X1)
+            45.7734   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _09430_/CK (DFF_X1)
+  -0.1945    1.8055   library setup time
+             1.8055   data required time
+-------------------------------------------------------------
+             1.8055   data required time
+           -45.7734   data arrival time
+-------------------------------------------------------------
+           -43.9679   slack (VIOLATED)
+
+

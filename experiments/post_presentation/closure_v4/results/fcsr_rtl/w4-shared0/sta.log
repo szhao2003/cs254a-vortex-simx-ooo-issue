@@ -1,0 +1,46 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: issue_wid[0] (input port clocked by clk)
+Endpoint: _1279_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.1000    0.1000 ^ input external delay
+   0.0000    0.1000 ^ issue_wid[0] (in)
+   0.0636    0.1636 ^ _0903_/Z (BUF_X1)
+   0.0376    0.2012 ^ _0925_/ZN (OR2_X1)
+   0.0135    0.2148 v _0928_/ZN (AOI21_X1)
+   0.0675    0.2823 ^ _0936_/ZN (NOR4_X1)
+   0.0684    0.3507 v _0953_/ZN (OAI222_X1)
+   0.2969    0.6476 ^ _1064_/ZN (NOR4_X1)
+   0.0954    0.7430 v _1068_/ZN (AOI21_X1)
+   0.0722    0.8152 v _1079_/ZN (XNOR2_X1)
+   0.1042    0.9194 ^ _1083_/ZN (NOR3_X1)
+   0.0217    0.9411 v _1094_/ZN (AOI21_X1)
+   0.0581    0.9991 ^ _1100_/ZN (AOI21_X1)
+   0.0193    1.0184 v _1101_/ZN (OAI21_X1)
+   0.0398    1.0582 ^ _1102_/ZN (AOI21_X1)
+   0.0000    1.0582 ^ _1279_/D (DFF_X1)
+             1.0582   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _1279_/CK (DFF_X1)
+  -0.0346    1.9654   library setup time
+             1.9654   data required time
+-------------------------------------------------------------
+             1.9654   data required time
+            -1.0582   data arrival time
+-------------------------------------------------------------
+             0.9072   slack (MET)
+
+

@@ -1,0 +1,6 @@
+{
+  "runs": 18,
+  "all_passed": false,
+  "outputs_per_run": 128,
+  "scope": "integration diagnostics; failures retained"
+}

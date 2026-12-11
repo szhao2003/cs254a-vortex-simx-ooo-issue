@@ -1,0 +1,1147 @@
+
+-- Executing script file `check.ys' --
+
+1. Executing Verilog-2005 frontend: direct.sv
+Parsing formal SystemVerilog input from `direct.sv' to AST representation.
+Generating RTLIL representation for module `\issue_direct'.
+Warning: Replacing memory \entries with list of registers. See direct.sv:81
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: cached.sv
+Parsing formal SystemVerilog input from `cached.sv' to AST representation.
+Generating RTLIL representation for module `\issue_cached'.
+Warning: Replacing memory \entries with list of registers. See cached.sv:112
+Warning: Replacing memory \dependency with list of registers. See cached.sv:59
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: miter.sv
+Parsing formal SystemVerilog input from `miter.sv' to AST representation.
+Generating RTLIL representation for module `\issue_window'.
+Successfully finished Verilog frontend.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \issue_window
+Used module:     \issue_cached
+Used module:     \issue_direct
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \issue_window
+Used module:     \issue_cached
+Used module:     \issue_direct
+Removed 0 unused modules.
+Module issue_window directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\issue_cached.$proc$cached.sv:71$558'.
+Found and cleaned up 5 empty switches in `\issue_direct.$proc$direct.sv:38$31'.
+Cleaned up 10 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$cached.sv:109$975 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:109$963 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:109$951 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:109$939 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:109$927 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$913 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$906 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$899 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$892 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$876 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$869 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$862 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$846 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$839 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:56$823 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$cached.sv:94$659 in module issue_cached.
+Marked 6 switch rules as full_case in process $proc$cached.sv:71$558 in module issue_cached.
+Marked 1 switch rules as full_case in process $proc$direct.sv:78$522 in module issue_direct.
+Marked 1 switch rules as full_case in process $proc$direct.sv:78$510 in module issue_direct.
+Marked 1 switch rules as full_case in process $proc$direct.sv:78$498 in module issue_direct.
+Marked 1 switch rules as full_case in process $proc$direct.sv:78$486 in module issue_direct.
+Marked 1 switch rules as full_case in process $proc$direct.sv:78$474 in module issue_direct.
+Marked 1 switch rules as full_case in process $proc$direct.sv:63$462 in module issue_direct.
+Marked 6 switch rules as full_case in process $proc$direct.sv:38$31 in module issue_direct.
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 420 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\issue_window.$proc$miter.sv:38$2145'.
+  Set init value: \past_valid = 1'0
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~77 debug messages>
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\issue_window.$proc$miter.sv:38$2145'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$2103'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$2061'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$2019'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1977'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1935'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1890'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1848'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1806'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1764'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1722'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1677'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1635'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1593'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1551'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1509'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1464'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1422'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1380'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1338'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1296'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1251'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1209'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1167'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1125'.
+Creating decoders for process `\issue_window.$proc$miter.sv:49$1083'.
+Creating decoders for process `\issue_window.$proc$miter.sv:56$1059'.
+     1/10: $assert$miter.sv:68$1078_EN
+     2/10: $assert$miter.sv:67$1076_EN
+     3/10: $assert$miter.sv:65$1074_EN
+     4/10: $assert$miter.sv:64$1072_EN
+     5/10: $assert$miter.sv:63$1070_EN
+     6/10: $assert$miter.sv:62$1068_EN
+     7/10: $assert$miter.sv:60$1066_EN
+     8/10: $assert$miter.sv:59$1064_EN
+     9/10: $assert$miter.sv:58$1062_EN
+    10/10: $assert$miter.sv:57$1060_EN
+Creating decoders for process `\issue_window.$proc$miter.sv:41$1033'.
+     1/1: $assume$miter.sv:41$1035_EN
+Creating decoders for process `\issue_window.$proc$miter.sv:39$1032'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:109$975'.
+     1/1: $0\entries[4][29:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:109$963'.
+     1/1: $0\entries[3][29:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:109$951'.
+     1/1: $0\entries[2][29:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:109$939'.
+     1/1: $0\entries[1][29:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:109$927'.
+     1/1: $0\entries[0][29:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$913'.
+     1/1: $0\dependency[23][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$906'.
+     1/1: $0\dependency[22][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$899'.
+     1/1: $0\dependency[21][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$892'.
+     1/1: $0\dependency[20][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$876'.
+     1/1: $0\dependency[17][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$869'.
+     1/1: $0\dependency[16][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$862'.
+     1/1: $0\dependency[15][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$846'.
+     1/1: $0\dependency[11][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$839'.
+     1/1: $0\dependency[10][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:56$823'.
+     1/1: $0\dependency[5][0:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:48$782'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:48$752'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:48$722'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:48$692'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:48$662'.
+Creating decoders for process `\issue_cached.$proc$cached.sv:94$659'.
+     1/1: $0\occupancy[2:0]
+Creating decoders for process `\issue_cached.$proc$cached.sv:71$558'.
+     1/6: $1$mem2reg_rd$\entries$cached.sv:87$557_DATA[29:0]$654
+     2/6: $5\selected_index[2:0]
+     3/6: $4\selected_index[2:0]
+     4/6: $3\selected_index[2:0]
+     5/6: $2\selected_index[2:0]
+     6/6: $1\selected_index[2:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:78$522'.
+     1/1: $0\entries[4][29:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:78$510'.
+     1/1: $0\entries[3][29:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:78$498'.
+     1/1: $0\entries[2][29:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:78$486'.
+     1/1: $0\entries[1][29:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:78$474'.
+     1/1: $0\entries[0][29:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:63$462'.
+     1/1: $0\occupancy[2:0]
+Creating decoders for process `\issue_direct.$proc$direct.sv:38$31'.
+     1/6: $1$mem2reg_rd$\entries$direct.sv:56$30_DATA[29:0]$457
+     2/6: $5\selected_index[2:0]
+     3/6: $4\selected_index[2:0]
+     4/6: $3\selected_index[2:0]
+     5/6: $2\selected_index[2:0]
+     6/6: $1\selected_index[2:0]
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1006.$result' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.$result' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.old' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.young' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.raw_h' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.war_h' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.waw_h' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1031.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$2103'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1005.$result' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.$result' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.old' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.young' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.raw_h' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.war_h' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.waw_h' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1030.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$2061'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1004.$result' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.$result' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.old' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.young' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.raw_h' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.war_h' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.waw_h' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1029.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$2019'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1003.$result' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.$result' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.old' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.young' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.raw_h' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.war_h' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.waw_h' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1028.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1977'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1002.$result' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.$result' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.old' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.young' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.raw_h' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.war_h' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.waw_h' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1027.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1935'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1001.$result' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.$result' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.old' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.young' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.raw_h' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.war_h' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.waw_h' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1026.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1890'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1000.$result' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.$result' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.old' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.young' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.raw_h' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.war_h' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.waw_h' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1025.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1848'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$999.$result' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.$result' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.old' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.young' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.raw_h' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.war_h' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.waw_h' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1024.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1806'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$998.$result' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.$result' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.old' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.young' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.raw_h' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.war_h' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.waw_h' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1023.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1764'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$997.$result' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.$result' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.old' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.young' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.raw_h' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.war_h' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.waw_h' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1022.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1722'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$996.$result' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.$result' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.old' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.young' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.raw_h' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.war_h' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.waw_h' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1021.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1677'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$995.$result' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.$result' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.old' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.young' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.raw_h' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.war_h' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.waw_h' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1020.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1635'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$994.$result' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.$result' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.old' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.young' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.raw_h' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.war_h' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.waw_h' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1019.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1593'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$993.$result' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.$result' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.old' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.young' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.raw_h' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.war_h' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.waw_h' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1018.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1551'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$992.$result' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.$result' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.old' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.young' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.raw_h' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.war_h' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.waw_h' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1017.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1509'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$991.$result' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.$result' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.old' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.young' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.raw_h' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.war_h' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.waw_h' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1016.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1464'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$990.$result' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.$result' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.old' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.young' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.raw_h' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.war_h' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.waw_h' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1015.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1422'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$989.$result' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.$result' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.old' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.young' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.raw_h' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.war_h' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.waw_h' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1014.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1380'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$988.$result' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.$result' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.old' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.young' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.raw_h' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.war_h' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.waw_h' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1013.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1338'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$987.$result' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.$result' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.old' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.young' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.raw_h' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.war_h' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.waw_h' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1012.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1296'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$986.$result' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.$result' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.old' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.young' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.raw_h' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.war_h' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.waw_h' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1011.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1251'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$985.$result' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.$result' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.old' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.young' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.raw_h' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.war_h' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.waw_h' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1010.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1209'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$984.$result' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.$result' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.old' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.young' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.raw_h' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.war_h' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.waw_h' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1009.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1167'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$983.$result' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.$result' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.old' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.young' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.raw_h' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.war_h' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.waw_h' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1008.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1125'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$982.$result' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.$result' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.old' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.young' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.raw_h' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.war_h' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.waw_h' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_window.\conflict$func$miter.sv:49$1007.$fordecl_block$978.s' from process `\issue_window.$proc$miter.sv:49$1083'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$541.$result' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$554.$result' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$554.older' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$554.younger' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$555.$result' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$555.sources' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$555.reg_id' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$556.$result' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$556.sources' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$556.reg_id' from process `\issue_cached.$proc$cached.sv:48$782'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$540.$result' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$551.$result' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$551.older' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$551.younger' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$552.$result' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$552.sources' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$552.reg_id' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$553.$result' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$553.sources' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$553.reg_id' from process `\issue_cached.$proc$cached.sv:48$752'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$539.$result' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$548.$result' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$548.older' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$548.younger' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$549.$result' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$549.sources' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$549.reg_id' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$550.$result' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$550.sources' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$550.reg_id' from process `\issue_cached.$proc$cached.sv:48$722'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$538.$result' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$545.$result' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$545.older' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$545.younger' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$546.$result' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$546.sources' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$546.reg_id' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$547.$result' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$547.sources' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$547.reg_id' from process `\issue_cached.$proc$cached.sv:48$692'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$537.$result' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$542.$result' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$542.older' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\conflict$func$cached.sv:48$542.younger' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$543.$result' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$543.sources' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:40$543.reg_id' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$544.$result' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$544.sources' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\reads_reg$func$cached.sv:41$544.reg_id' from process `\issue_cached.$proc$cached.sv:48$662'.
+No latch inferred for signal `\issue_cached.\selected_valid' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.\selected_index' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.\selected_regs' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.\selected_mask' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.\selected_kind' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.\eligible' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$528.i' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$528.$for_loop$529[1].$fordecl_block$530.j' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$528.$for_loop$529[2].$fordecl_block$530.j' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$528.$for_loop$529[3].$fordecl_block$530.j' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$528.$for_loop$529[4].$fordecl_block$530.j' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$fordecl_block$532.i' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$mem2reg_rd$\entries$cached.sv:87$557_ADDR' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_cached.$mem2reg_rd$\entries$cached.sv:87$557_DATA' from process `\issue_cached.$proc$cached.sv:71$558'.
+No latch inferred for signal `\issue_direct.\selected_valid' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\selected_index' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\selected_regs' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\selected_mask' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\selected_kind' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\eligible' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$1.i' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$1.$for_loop$2[1].$fordecl_block$3.j' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$10.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$10.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$10.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$11.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$11.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$11.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$1.$for_loop$2[2].$fordecl_block$3.j' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$12.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$12.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$12.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$13.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$13.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$13.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$14.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$14.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$14.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$15.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$15.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$15.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$1.$for_loop$2[3].$fordecl_block$3.j' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$16.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$16.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$16.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$17.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$17.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$17.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$18.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$18.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$18.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$19.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$19.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$19.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$20.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$20.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$20.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$21.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$21.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$21.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$1.$for_loop$2[4].$fordecl_block$3.j' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$22.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$22.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$22.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$23.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$23.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$23.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$24.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$24.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$24.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$25.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$25.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$25.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$26.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$26.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$26.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$27.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$27.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$27.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$28.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$28.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:46$28.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$29.$result' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$29.sources' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.\reads_reg$func$direct.sv:47$29.reg_id' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$fordecl_block$5.i' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$mem2reg_rd$\entries$direct.sv:56$30_ADDR' from process `\issue_direct.$proc$direct.sv:38$31'.
+No latch inferred for signal `\issue_direct.$mem2reg_rd$\entries$direct.sv:56$30_DATA' from process `\issue_direct.$proc$direct.sv:38$31'.
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\issue_window.\past_valid' using process `\issue_window.$proc$miter.sv:39$1032'.
+  created $dff cell `$procdff$2364' with positive edge clock.
+Creating register for signal `\issue_cached.\entries[4]' using process `\issue_cached.$proc$cached.sv:109$975'.
+  created $dff cell `$procdff$2365' with positive edge clock.
+Creating register for signal `\issue_cached.\entries[3]' using process `\issue_cached.$proc$cached.sv:109$963'.
+  created $dff cell `$procdff$2366' with positive edge clock.
+Creating register for signal `\issue_cached.\entries[2]' using process `\issue_cached.$proc$cached.sv:109$951'.
+  created $dff cell `$procdff$2367' with positive edge clock.
+Creating register for signal `\issue_cached.\entries[1]' using process `\issue_cached.$proc$cached.sv:109$939'.
+  created $dff cell `$procdff$2368' with positive edge clock.
+Creating register for signal `\issue_cached.\entries[0]' using process `\issue_cached.$proc$cached.sv:109$927'.
+  created $dff cell `$procdff$2369' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[23]' using process `\issue_cached.$proc$cached.sv:56$913'.
+  created $dff cell `$procdff$2370' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[22]' using process `\issue_cached.$proc$cached.sv:56$906'.
+  created $dff cell `$procdff$2371' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[21]' using process `\issue_cached.$proc$cached.sv:56$899'.
+  created $dff cell `$procdff$2372' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[20]' using process `\issue_cached.$proc$cached.sv:56$892'.
+  created $dff cell `$procdff$2373' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[17]' using process `\issue_cached.$proc$cached.sv:56$876'.
+  created $dff cell `$procdff$2374' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[16]' using process `\issue_cached.$proc$cached.sv:56$869'.
+  created $dff cell `$procdff$2375' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[15]' using process `\issue_cached.$proc$cached.sv:56$862'.
+  created $dff cell `$procdff$2376' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[11]' using process `\issue_cached.$proc$cached.sv:56$846'.
+  created $dff cell `$procdff$2377' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[10]' using process `\issue_cached.$proc$cached.sv:56$839'.
+  created $dff cell `$procdff$2378' with positive edge clock.
+Creating register for signal `\issue_cached.\dependency[5]' using process `\issue_cached.$proc$cached.sv:56$823'.
+  created $dff cell `$procdff$2379' with positive edge clock.
+Creating register for signal `\issue_cached.\occupancy' using process `\issue_cached.$proc$cached.sv:94$659'.
+  created $dff cell `$procdff$2380' with positive edge clock.
+Creating register for signal `\issue_direct.\entries[4]' using process `\issue_direct.$proc$direct.sv:78$522'.
+  created $dff cell `$procdff$2381' with positive edge clock.
+Creating register for signal `\issue_direct.\entries[3]' using process `\issue_direct.$proc$direct.sv:78$510'.
+  created $dff cell `$procdff$2382' with positive edge clock.
+Creating register for signal `\issue_direct.\entries[2]' using process `\issue_direct.$proc$direct.sv:78$498'.
+  created $dff cell `$procdff$2383' with positive edge clock.
+Creating register for signal `\issue_direct.\entries[1]' using process `\issue_direct.$proc$direct.sv:78$486'.
+  created $dff cell `$procdff$2384' with positive edge clock.
+Creating register for signal `\issue_direct.\entries[0]' using process `\issue_direct.$proc$direct.sv:78$474'.
+  created $dff cell `$procdff$2385' with positive edge clock.
+Creating register for signal `\issue_direct.\occupancy' using process `\issue_direct.$proc$direct.sv:63$462'.
+  created $dff cell `$procdff$2386' with positive edge clock.
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `issue_window.$proc$miter.sv:38$2145'.
+Removing empty process `issue_window.$proc$miter.sv:49$2103'.
+Removing empty process `issue_window.$proc$miter.sv:49$2061'.
+Removing empty process `issue_window.$proc$miter.sv:49$2019'.
+Removing empty process `issue_window.$proc$miter.sv:49$1977'.
+Removing empty process `issue_window.$proc$miter.sv:49$1935'.
+Removing empty process `issue_window.$proc$miter.sv:49$1890'.
+Removing empty process `issue_window.$proc$miter.sv:49$1848'.
+Removing empty process `issue_window.$proc$miter.sv:49$1806'.
+Removing empty process `issue_window.$proc$miter.sv:49$1764'.
+Removing empty process `issue_window.$proc$miter.sv:49$1722'.
+Removing empty process `issue_window.$proc$miter.sv:49$1677'.
+Removing empty process `issue_window.$proc$miter.sv:49$1635'.
+Removing empty process `issue_window.$proc$miter.sv:49$1593'.
+Removing empty process `issue_window.$proc$miter.sv:49$1551'.
+Removing empty process `issue_window.$proc$miter.sv:49$1509'.
+Removing empty process `issue_window.$proc$miter.sv:49$1464'.
+Removing empty process `issue_window.$proc$miter.sv:49$1422'.
+Removing empty process `issue_window.$proc$miter.sv:49$1380'.
+Removing empty process `issue_window.$proc$miter.sv:49$1338'.
+Removing empty process `issue_window.$proc$miter.sv:49$1296'.
+Removing empty process `issue_window.$proc$miter.sv:49$1251'.
+Removing empty process `issue_window.$proc$miter.sv:49$1209'.
+Removing empty process `issue_window.$proc$miter.sv:49$1167'.
+Removing empty process `issue_window.$proc$miter.sv:49$1125'.
+Removing empty process `issue_window.$proc$miter.sv:49$1083'.
+Found and cleaned up 2 empty switches in `\issue_window.$proc$miter.sv:56$1059'.
+Removing empty process `issue_window.$proc$miter.sv:56$1059'.
+Found and cleaned up 1 empty switch in `\issue_window.$proc$miter.sv:41$1033'.
+Removing empty process `issue_window.$proc$miter.sv:41$1033'.
+Removing empty process `issue_window.$proc$miter.sv:39$1032'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:109$975'.
+Removing empty process `issue_cached.$proc$cached.sv:109$975'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:109$963'.
+Removing empty process `issue_cached.$proc$cached.sv:109$963'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:109$951'.
+Removing empty process `issue_cached.$proc$cached.sv:109$951'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:109$939'.
+Removing empty process `issue_cached.$proc$cached.sv:109$939'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:109$927'.
+Removing empty process `issue_cached.$proc$cached.sv:109$927'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$913'.
+Removing empty process `issue_cached.$proc$cached.sv:56$913'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$906'.
+Removing empty process `issue_cached.$proc$cached.sv:56$906'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$899'.
+Removing empty process `issue_cached.$proc$cached.sv:56$899'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$892'.
+Removing empty process `issue_cached.$proc$cached.sv:56$892'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$876'.
+Removing empty process `issue_cached.$proc$cached.sv:56$876'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$869'.
+Removing empty process `issue_cached.$proc$cached.sv:56$869'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$862'.
+Removing empty process `issue_cached.$proc$cached.sv:56$862'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$846'.
+Removing empty process `issue_cached.$proc$cached.sv:56$846'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$839'.
+Removing empty process `issue_cached.$proc$cached.sv:56$839'.
+Found and cleaned up 3 empty switches in `\issue_cached.$proc$cached.sv:56$823'.
+Removing empty process `issue_cached.$proc$cached.sv:56$823'.
+Removing empty process `issue_cached.$proc$cached.sv:48$782'.
+Removing empty process `issue_cached.$proc$cached.sv:48$752'.
+Removing empty process `issue_cached.$proc$cached.sv:48$722'.
+Removing empty process `issue_cached.$proc$cached.sv:48$692'.
+Removing empty process `issue_cached.$proc$cached.sv:48$662'.
+Found and cleaned up 1 empty switch in `\issue_cached.$proc$cached.sv:94$659'.
+Removing empty process `issue_cached.$proc$cached.sv:94$659'.
+Found and cleaned up 6 empty switches in `\issue_cached.$proc$cached.sv:71$558'.
+Removing empty process `issue_cached.$proc$cached.sv:71$558'.
+Found and cleaned up 3 empty switches in `\issue_direct.$proc$direct.sv:78$522'.
+Removing empty process `issue_direct.$proc$direct.sv:78$522'.
+Found and cleaned up 3 empty switches in `\issue_direct.$proc$direct.sv:78$510'.
+Removing empty process `issue_direct.$proc$direct.sv:78$510'.
+Found and cleaned up 3 empty switches in `\issue_direct.$proc$direct.sv:78$498'.
+Removing empty process `issue_direct.$proc$direct.sv:78$498'.
+Found and cleaned up 3 empty switches in `\issue_direct.$proc$direct.sv:78$486'.
+Removing empty process `issue_direct.$proc$direct.sv:78$486'.
+Found and cleaned up 3 empty switches in `\issue_direct.$proc$direct.sv:78$474'.
+Removing empty process `issue_direct.$proc$direct.sv:78$474'.
+Found and cleaned up 1 empty switch in `\issue_direct.$proc$direct.sv:63$462'.
+Removing empty process `issue_direct.$proc$direct.sv:63$462'.
+Found and cleaned up 6 empty switches in `\issue_direct.$proc$direct.sv:38$31'.
+Removing empty process `issue_direct.$proc$direct.sv:38$31'.
+Cleaned up 77 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~276 debug messages>
+Optimizing module issue_cached.
+<suppressed ~85 debug messages>
+Optimizing module issue_direct.
+<suppressed ~62 debug messages>
+
+4.3. Executing FLATTEN pass (flatten design).
+Deleting now unused module issue_cached.
+Deleting now unused module issue_direct.
+<suppressed ~2 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~15 debug messages>
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 452 unused cells and 1370 unused wires.
+<suppressed ~471 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module issue_window...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~696 debug messages>
+Removed a total of 232 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~128 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+    New input vector for $reduce_and cell $reduce_and$miter.sv:54$1056: { \cache_equal [23:20] \cache_equal [17:15] \cache_equal [11:10] \cache_equal [5] }
+  Optimizing cells in module \issue_window.
+Performed a total of 1 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 232 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+4.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~115 debug messages>
+
+4.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+4.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+4.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+4.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+4.8.14. Finished fast OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 bits (of 32) from port B of cell issue_window.$le$miter.sv:52$1037 ($le).
+Removed top 31 bits (of 32) from port A of cell issue_window.$ge$miter.sv:46$1080 ($ge).
+Removed top 31 bits (of 32) from port A of cell issue_window.$ge$miter.sv:46$1293 ($ge).
+Removed top 30 bits (of 32) from port A of cell issue_window.$ge$miter.sv:46$1506 ($ge).
+Removed top 30 bits (of 32) from port A of cell issue_window.$ge$miter.sv:46$1719 ($ge).
+Removed top 29 bits (of 32) from port A of cell issue_window.$ge$miter.sv:46$1932 ($ge).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\direct.$procmux$2348_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\direct.$procmux$2347_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\direct.$procmux$2346_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:76$491 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:76$479 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:76$467 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\direct.$sub$direct.sv:67$464 ($sub).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\direct.$add$direct.sv:67$463 ($add).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:45$444 ($eq).
+Removed top 29 bits (of 32) from port A of cell issue_window.$flatten\direct.$lt$direct.sv:41$318 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\direct.$lt$direct.sv:41$318 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:45$306 ($eq).
+Removed top 30 bits (of 32) from port A of cell issue_window.$flatten\direct.$lt$direct.sv:41$213 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\direct.$lt$direct.sv:41$213 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:45$201 ($eq).
+Removed top 30 bits (of 32) from port A of cell issue_window.$flatten\direct.$lt$direct.sv:41$141 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\direct.$lt$direct.sv:41$141 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\direct.$eq$direct.sv:45$129 ($eq).
+Removed top 31 bits (of 32) from port A of cell issue_window.$flatten\direct.$lt$direct.sv:41$102 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\direct.$lt$direct.sv:41$102 ($lt).
+Removed top 31 bits (of 32) from port A of cell issue_window.$flatten\direct.$lt$direct.sv:41$100 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\direct.$lt$direct.sv:41$100 ($lt).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:107$944 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:107$932 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:107$920 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\cached.$procmux$2287_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$flatten\cached.$procmux$2288_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\cached.$procmux$2289_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\cached.$sub$cached.sv:98$661 ($sub).
+Removed top 2 bits (of 3) from port B of cell issue_window.$flatten\cached.$add$cached.sv:98$660 ($add).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:78$648 ($eq).
+Removed top 29 bits (of 32) from port A of cell issue_window.$flatten\cached.$lt$cached.sv:74$623 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\cached.$lt$cached.sv:74$623 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:78$618 ($eq).
+Removed top 30 bits (of 32) from port A of cell issue_window.$flatten\cached.$lt$cached.sv:74$599 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\cached.$lt$cached.sv:74$599 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:78$594 ($eq).
+Removed top 30 bits (of 32) from port A of cell issue_window.$flatten\cached.$lt$cached.sv:74$581 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\cached.$lt$cached.sv:74$581 ($lt).
+Removed top 1 bits (of 2) from port B of cell issue_window.$flatten\cached.$eq$cached.sv:78$576 ($eq).
+Removed top 31 bits (of 32) from port A of cell issue_window.$flatten\cached.$lt$cached.sv:74$569 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\cached.$lt$cached.sv:74$569 ($lt).
+Removed top 31 bits (of 32) from port A of cell issue_window.$flatten\cached.$lt$cached.sv:74$567 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$flatten\cached.$lt$cached.sv:74$567 ($lt).
+Removed top 1 bits (of 25) from wire issue_window.cache_equal.
+Removed top 1 bits (of 25) from wire issue_window.cd.
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Printing statistics.
+
+=== issue_window ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1074 wires
+     5187 wire bits
+      336 public wires
+     3613 public wire bits
+       16 ports
+       78 port bits
+      845 cells
+        2   $add
+       28   $and
+       11   $check
+       23   $dff
+      223   $eq
+        5   $ge
+        1   $le
+      216   $logic_and
+       58   $logic_not
+      167   $logic_or
+       12   $lt
+       72   $mux
+        2   $pmux
+        2   $reduce_and
+       11   $reduce_bool
+        8   $reduce_or
+        2   $scopeinfo
+        2   $sub
+
+4.14. Executing CHECK pass (checking for obvious problems).
+Checking module issue_window...
+Found and reported 0 problems.
+
+5. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~115 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $flatten\direct.$procdff$2386 ($dff) from module issue_window (D = $flatten\direct.$sub$direct.sv:67$464_Y, Q = \direct.occupancy, rval = 3'000).
+Adding EN signal on $flatten\direct.$procdff$2385 ($dff) from module issue_window (D = $flatten\direct.$procmux$2336_Y, Q = \direct.entries[0]).
+Adding EN signal on $flatten\direct.$procdff$2384 ($dff) from module issue_window (D = $flatten\direct.$procmux$2329_Y, Q = \direct.entries[1]).
+Adding EN signal on $flatten\direct.$procdff$2383 ($dff) from module issue_window (D = $flatten\direct.$procmux$2322_Y, Q = \direct.entries[2]).
+Adding EN signal on $flatten\direct.$procdff$2382 ($dff) from module issue_window (D = $flatten\direct.$procmux$2315_Y, Q = \direct.entries[3]).
+Adding EN signal on $flatten\direct.$procdff$2381 ($dff) from module issue_window (D = { \push_kind \push_mask \push_regs }, Q = \direct.entries[4]).
+Adding SRST signal on $flatten\cached.$procdff$2380 ($dff) from module issue_window (D = $flatten\cached.$sub$cached.sv:98$661_Y, Q = \cached.occupancy, rval = 3'000).
+Adding EN signal on $flatten\cached.$procdff$2379 ($dff) from module issue_window (D = $flatten\cached.$procmux$2277_Y, Q = \cached.dependency[5]).
+Adding EN signal on $flatten\cached.$procdff$2378 ($dff) from module issue_window (D = $flatten\cached.$procmux$2270_Y, Q = \cached.dependency[10]).
+Adding EN signal on $flatten\cached.$procdff$2377 ($dff) from module issue_window (D = $flatten\cached.$procmux$2263_Y, Q = \cached.dependency[11]).
+Adding EN signal on $flatten\cached.$procdff$2376 ($dff) from module issue_window (D = $flatten\cached.$procmux$2256_Y, Q = \cached.dependency[15]).
+Adding EN signal on $flatten\cached.$procdff$2375 ($dff) from module issue_window (D = $flatten\cached.$procmux$2249_Y, Q = \cached.dependency[16]).
+Adding EN signal on $flatten\cached.$procdff$2374 ($dff) from module issue_window (D = $flatten\cached.$procmux$2242_Y, Q = \cached.dependency[17]).
+Adding EN signal on $flatten\cached.$procdff$2373 ($dff) from module issue_window (D = $flatten\cached.$ternary$cached.sv:59$825_Y, Q = \cached.dependency[20]).
+Adding EN signal on $flatten\cached.$procdff$2372 ($dff) from module issue_window (D = $flatten\cached.$ternary$cached.sv:59$848_Y, Q = \cached.dependency[21]).
+Adding EN signal on $flatten\cached.$procdff$2371 ($dff) from module issue_window (D = $flatten\cached.$ternary$cached.sv:59$878_Y, Q = \cached.dependency[22]).
+Adding EN signal on $flatten\cached.$procdff$2370 ($dff) from module issue_window (D = $flatten\cached.$ternary$cached.sv:59$915_Y, Q = \cached.dependency[23]).
+Adding EN signal on $flatten\cached.$procdff$2369 ($dff) from module issue_window (D = $flatten\cached.$procmux$2207_Y, Q = \cached.entries[0]).
+Adding EN signal on $flatten\cached.$procdff$2368 ($dff) from module issue_window (D = $flatten\cached.$procmux$2200_Y, Q = \cached.entries[1]).
+Adding EN signal on $flatten\cached.$procdff$2367 ($dff) from module issue_window (D = $flatten\cached.$procmux$2193_Y, Q = \cached.entries[2]).
+Adding EN signal on $flatten\cached.$procdff$2366 ($dff) from module issue_window (D = $flatten\cached.$procmux$2186_Y, Q = \cached.entries[3]).
+Adding EN signal on $flatten\cached.$procdff$2365 ($dff) from module issue_window (D = { \push_kind \push_mask \push_regs }, Q = \cached.entries[4]).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 28 unused cells and 28 unused wires.
+<suppressed ~29 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~14 debug messages>
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~105 debug messages>
+Removed a total of 35 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 35 unused wires.
+<suppressed ~1 debug messages>
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+6.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~71 debug messages>
+
+6.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+6.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+6.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+6.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+6.23. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+8. Executing SAT pass (solving SAT problems in the circuit).
+
+Setting up time step 1:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import set-constraint from init attribute: \past_valid = 1'0
+Final init constraint equation: \past_valid = 1'0
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 2:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 3:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 4:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 5:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 6:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 7:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Setting up time step 8:
+Final constraint equation: { } = { }
+Imported 880 cells to SAT database.
+Import constraint from assume cell: \reset when $assume$miter.sv:41$1035_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1056_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $reduce_and$miter.sv:54$1054_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:53$1050_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1048_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1046_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:53$1045_Y when $assert$miter.sv:62$1068_EN.
+Import proof for assert: $eq$miter.sv:52$1042_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1040_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $eq$miter.sv:52$1038_Y when $assert$miter.sv:57$1060_EN.
+Import proof for assert: $le$miter.sv:52$1037_Y when $assert$miter.sv:57$1060_EN.
+
+Solving problem with 125183 variables and 350028 clauses..
+SAT proof finished - model found: FAIL!
+
+   ______                   ___       ___       _ _            _ _ 
+  (_____ \                 / __)     / __)     (_) |          | | |
+   _____) )___ ___   ___ _| |__    _| |__ _____ _| | _____  __| | |
+  |  ____/ ___) _ \ / _ (_   __)  (_   __|____ | | || ___ |/ _  |_|
+  | |   | |  | |_| | |_| || |       | |  / ___ | | || ____( (_| |_ 
+  |_|   |_|   \___/ \___/ |_|       |_|  \_____|_|\_)_____)\____|_|
+
+
+  Time Signal Name                         Dec       Hex                               Bin
+  ---- --------------------------- ----------- --------- ---------------------------------
+  init \cached.dependency[10]                0         0                                 0
+  init \cached.dependency[11]                1         1                                 1
+  init \cached.dependency[15]                1         1                                 1
+  init \cached.dependency[16]                1         1                                 1
+  init \cached.dependency[17]                1         1                                 1
+  init \cached.dependency[20]                0         0                                 0
+  init \cached.dependency[21]                1         1                                 1
+  init \cached.dependency[22]                1         1                                 1
+  init \cached.dependency[23]                0         0                                 0
+  init \cached.dependency[5]                 1         1                                 1
+  init \cached.entries[0]            281663260  10c9d71c    010000110010011101011100011100
+  init \cached.entries[1]            169331467   a17cb0b    001010000101111100101100001011
+  init \cached.entries[2]           1068332215  3fad74b7    111111101011010111010010110111
+  init \cached.entries[3]            169001990   a12c406    001010000100101100010000000110
+  init \cached.entries[4]            134790125   808bbed    001000000010001011101111101101
+  init \cached.occupancy                     3         3                               011
+  init \direct.entries[0]            433181204  19d1d214    011001110100011101001000010100
+  init \direct.entries[1]            725386128  2b3c8390    101011001111001000001110010000
+  init \direct.entries[2]            255964110   f41b3ce    001111010000011011001111001110
+  init \direct.entries[3]            185557538   b0f6222    001011000011110110001000100010
+  init \direct.entries[4]            134263361   800b241    001000000000001011001001000001
+  init \direct.oERROR: Called with -verify and proof did fail!

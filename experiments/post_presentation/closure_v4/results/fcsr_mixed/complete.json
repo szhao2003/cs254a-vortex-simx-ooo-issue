@@ -1,0 +1,6 @@
+{
+  "runs": 12,
+  "all_passed": true,
+  "checked_outputs": 2304,
+  "scope": "integration checks; failures retained; no formal proof"
+}

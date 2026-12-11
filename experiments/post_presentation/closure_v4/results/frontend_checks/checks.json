@@ -1,0 +1,74 @@
+[
+  {
+    "workload": "module_reload",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/module_reload-ooo0.log"
+  },
+  {
+    "workload": "module_reload",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/module_reload-ooo1.log"
+  },
+  {
+    "workload": "multikernel",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/multikernel-ooo0.log"
+  },
+  {
+    "workload": "multikernel",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/multikernel-ooo1.log"
+  },
+  {
+    "workload": "diverge_large",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/diverge_large-ooo0.log"
+  },
+  {
+    "workload": "diverge_large",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/diverge_large-ooo1.log"
+  },
+  {
+    "workload": "fence",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/fence-ooo0.log"
+  },
+  {
+    "workload": "fence",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/fence-ooo1.log"
+  },
+  {
+    "workload": "raw_order",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/raw_order-ooo0.log"
+  },
+  {
+    "workload": "raw_order",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/raw_order-ooo1.log"
+  },
+  {
+    "workload": "ldst_order",
+    "ooo": 0,
+    "status": "passed",
+    "log": "results/frontend_checks/ldst_order-ooo0.log"
+  },
+  {
+    "workload": "ldst_order",
+    "ooo": 1,
+    "status": "passed",
+    "log": "results/frontend_checks/ldst_order-ooo1.log"
+  }
+]

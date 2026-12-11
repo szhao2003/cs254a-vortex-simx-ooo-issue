@@ -1,0 +1,17 @@
+workload,other,core,sequence_rank,full_cycle,other_cycle,full_PC,other_PC,full_warp,other_warp,full_bypass,other_bypass
+sgemm3,i4,cluster0-socket0-core0,261,365,365,0x800002f0,0x800002ec,13,5,1,0
+sgemm3,i4,cluster0-socket1-core0,261,349,349,0x800002f0,0x800002ec,13,5,1,0
+sgemm3,i4,cluster0-socket2-core0,261,373,373,0x800002f0,0x800002ec,13,5,1,0
+sgemm3,i4,cluster0-socket3-core0,261,357,357,0x800002f0,0x800002ec,13,5,1,0
+sgemm3,s2,cluster0-socket0-core0,1233,2365,2365,0x8000031c,0x8000030c,11,9,3,0
+sgemm3,s2,cluster0-socket1-core0,1246,2357,2357,0x8000031c,0x8000030c,12,8,3,0
+sgemm3,s2,cluster0-socket2-core0,1271,2421,2421,0x8000031c,0x8000031c,12,4,2,0
+sgemm3,s2,cluster0-socket3-core0,1249,2367,2367,0x8000031c,0x80000310,2,10,2,0
+sgemm2,head_first5,cluster0-socket0-core0,432,1132,1131,0x8000036c,0x80000368,11,3,1,0
+sgemm2,head_first5,cluster0-socket1-core0,432,710,710,0x8000036c,0x80000368,11,3,1,0
+sgemm2,head_first5,cluster0-socket2-core0,432,1140,1139,0x8000036c,0x80000368,11,3,1,0
+sgemm2,head_first5,cluster0-socket3-core0,432,718,718,0x8000036c,0x80000368,11,3,1,0
+sgemm2,fp5,cluster0-socket0-core0,3758,9460,9464,0x800001dc,0x800001e8,0,9,0,2
+sgemm2,fp5,cluster0-socket1-core0,3748,8943,8941,0x800001cc,0x800001e8,3,5,0,2
+sgemm2,fp5,cluster0-socket2-core0,3756,9450,9455,0x800001d8,0x800001e8,12,5,0,2
+sgemm2,fp5,cluster0-socket3-core0,3737,8939,8937,0x800001dc,0x800001e8,8,9,0,2

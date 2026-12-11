@@ -1,0 +1,13 @@
+threads,warps,gto,policy,status,outputs,cycles,instrs,kernel_sha256,overlap,track_readers,blocked_checks,shared_reservations,peak_flag_writers,log
+4,1,0,serial_i,passed,128,17664,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,0,1,6944,0,1,results/fcsr_mixed/t4-w1-g0-serial_i.log
+4,1,0,overlap_i,passed,128,16192,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,5344,96,4,results/fcsr_mixed/t4-w1-g0-overlap_i.log
+4,1,0,overlap_o,passed,128,15841,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,6400,96,4,results/fcsr_mixed/t4-w1-g0-overlap_o.log
+4,1,1,serial_i,passed,128,17664,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,0,1,6944,0,1,results/fcsr_mixed/t4-w1-g1-serial_i.log
+4,1,1,overlap_i,passed,128,16192,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,5344,96,4,results/fcsr_mixed/t4-w1-g1-overlap_i.log
+4,1,1,overlap_o,passed,128,15841,2420,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,6400,96,4,results/fcsr_mixed/t4-w1-g1-overlap_o.log
+32,4,0,serial_i,passed,256,10174,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,0,1,17016,0,1,results/fcsr_mixed/t32-w4-g0-serial_i.log
+32,4,0,overlap_i,passed,256,10210,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,13445,22,4,results/fcsr_mixed/t32-w4-g0-overlap_i.log
+32,4,0,overlap_o,passed,256,10002,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,17586,23,4,results/fcsr_mixed/t32-w4-g0-overlap_o.log
+32,4,1,serial_i,passed,256,10371,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,0,1,16841,0,1,results/fcsr_mixed/t32-w4-g1-serial_i.log
+32,4,1,overlap_i,passed,256,10232,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,15101,21,4,results/fcsr_mixed/t32-w4-g1-overlap_i.log
+32,4,1,overlap_o,passed,256,10270,992,d316ebbadc844f2b068dd21459937140bbf9a73e476cfe9c48cf9aa88f0a5522,1,1,18104,21,4,results/fcsr_mixed/t32-w4-g1-overlap_o.log

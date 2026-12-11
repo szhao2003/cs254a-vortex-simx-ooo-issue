@@ -1,0 +1,162 @@
+[
+  {
+    "case": "quick",
+    "depth": 1,
+    "baseline": true,
+    "writeback_instructions": 144,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "hazards",
+    "depth": 1,
+    "baseline": true,
+    "writeback_instructions": 196,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "boundaries",
+    "depth": 1,
+    "baseline": true,
+    "writeback_instructions": 632,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "deep",
+    "depth": 1,
+    "baseline": true,
+    "writeback_instructions": 536,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "quick",
+    "depth": 2,
+    "baseline": false,
+    "writeback_instructions": 144,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "hazards",
+    "depth": 2,
+    "baseline": false,
+    "writeback_instructions": 196,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "boundaries",
+    "depth": 2,
+    "baseline": false,
+    "writeback_instructions": 632,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "deep",
+    "depth": 2,
+    "baseline": false,
+    "writeback_instructions": 536,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "quick",
+    "depth": 3,
+    "baseline": false,
+    "writeback_instructions": 144,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "hazards",
+    "depth": 3,
+    "baseline": false,
+    "writeback_instructions": 196,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "boundaries",
+    "depth": 3,
+    "baseline": false,
+    "writeback_instructions": 632,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "deep",
+    "depth": 3,
+    "baseline": false,
+    "writeback_instructions": 536,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "quick",
+    "depth": 4,
+    "baseline": false,
+    "writeback_instructions": 144,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "hazards",
+    "depth": 4,
+    "baseline": false,
+    "writeback_instructions": 196,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "boundaries",
+    "depth": 4,
+    "baseline": false,
+    "writeback_instructions": 632,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "deep",
+    "depth": 4,
+    "baseline": false,
+    "writeback_instructions": 536,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "quick",
+    "depth": 5,
+    "baseline": false,
+    "writeback_instructions": 144,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "hazards",
+    "depth": 5,
+    "baseline": false,
+    "writeback_instructions": 196,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "boundaries",
+    "depth": 5,
+    "baseline": false,
+    "writeback_instructions": 632,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  },
+  {
+    "case": "deep",
+    "depth": 5,
+    "baseline": false,
+    "writeback_instructions": 536,
+    "exactly_once_releases": true,
+    "no_release_before_last_writeback_packet": true
+  }
+]

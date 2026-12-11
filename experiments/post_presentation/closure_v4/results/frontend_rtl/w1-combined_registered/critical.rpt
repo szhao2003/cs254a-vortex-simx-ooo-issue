@@ -1,0 +1,217 @@
+Startpoint: _10544_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11116_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10544_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10544_/Q (DFF_X1)
+   0.0479    0.1323 ^ _07654_/Z (BUF_X1)
+   0.0186    0.1509 v _07688_/ZN (INV_X1)
+   0.0524    0.2033 ^ _07694_/ZN (OAI211_X1)
+   0.0811    0.2845 ^ _07695_/Z (BUF_X1)
+   0.0919    0.3764 v _07840_/Z (MUX2_X1)
+   0.1737    0.5500 ^ _10236_/ZN (NOR4_X1)
+   0.0618    0.6118 v _10250_/ZN (NAND4_X1)
+   0.1595    0.7713 ^ _10260_/ZN (NOR4_X1)
+   0.0598    0.8311 v _10272_/ZN (NAND4_X1)
+   0.1588    0.9900 ^ _10282_/ZN (NOR4_X1)
+   0.0598    1.0498 v _10295_/ZN (NAND4_X1)
+   0.1729    1.2226 ^ _10307_/ZN (NOR4_X1)
+   0.0768    1.2995 ^ _10318_/ZN (AND4_X1)
+   0.0528    1.3523 ^ _10321_/ZN (AND2_X1)
+   0.0364    1.3887 v _10330_/ZN (NAND4_X1)
+   0.0429    1.4316 v _10331_/ZN (XNOR2_X1)
+   0.0573    1.4889 v _10332_/Z (MUX2_X1)
+   0.0000    1.4889 v _11116_/D (DFF_X1)
+             1.4889   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _11116_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -1.4889   data arrival time
+-------------------------------------------------------------
+             0.4705   slack (MET)
+
+
+Startpoint: _10544_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11115_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10544_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10544_/Q (DFF_X1)
+   0.0479    0.1323 ^ _07654_/Z (BUF_X1)
+   0.0186    0.1509 v _07688_/ZN (INV_X1)
+   0.0524    0.2033 ^ _07694_/ZN (OAI211_X1)
+   0.0811    0.2845 ^ _07695_/Z (BUF_X1)
+   0.0919    0.3764 v _07840_/Z (MUX2_X1)
+   0.1737    0.5500 ^ _10236_/ZN (NOR4_X1)
+   0.0618    0.6118 v _10250_/ZN (NAND4_X1)
+   0.1595    0.7713 ^ _10260_/ZN (NOR4_X1)
+   0.0598    0.8311 v _10272_/ZN (NAND4_X1)
+   0.1588    0.9900 ^ _10282_/ZN (NOR4_X1)
+   0.0598    1.0498 v _10295_/ZN (NAND4_X1)
+   0.1729    1.2226 ^ _10307_/ZN (NOR4_X1)
+   0.0768    1.2995 ^ _10318_/ZN (AND4_X1)
+   0.0528    1.3523 ^ _10321_/ZN (AND2_X1)
+   0.0263    1.3785 v _10327_/ZN (NAND3_X1)
+   0.0405    1.4190 v _10328_/ZN (XNOR2_X1)
+   0.0572    1.4762 v _10329_/Z (MUX2_X1)
+   0.0000    1.4762 v _11115_/D (DFF_X1)
+             1.4762   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _11115_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -1.4762   data arrival time
+-------------------------------------------------------------
+             0.4832   slack (MET)
+
+
+Startpoint: _10544_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11114_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10544_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10544_/Q (DFF_X1)
+   0.0479    0.1323 ^ _07654_/Z (BUF_X1)
+   0.0186    0.1509 v _07688_/ZN (INV_X1)
+   0.0524    0.2033 ^ _07694_/ZN (OAI211_X1)
+   0.0811    0.2845 ^ _07695_/Z (BUF_X1)
+   0.0919    0.3764 v _07840_/Z (MUX2_X1)
+   0.1737    0.5500 ^ _10236_/ZN (NOR4_X1)
+   0.0618    0.6118 v _10250_/ZN (NAND4_X1)
+   0.1595    0.7713 ^ _10260_/ZN (NOR4_X1)
+   0.0598    0.8311 v _10272_/ZN (NAND4_X1)
+   0.1588    0.9900 ^ _10282_/ZN (NOR4_X1)
+   0.0598    1.0498 v _10295_/ZN (NAND4_X1)
+   0.1729    1.2226 ^ _10307_/ZN (NOR4_X1)
+   0.0768    1.2995 ^ _10318_/ZN (AND4_X1)
+   0.0528    1.3523 ^ _10321_/ZN (AND2_X1)
+   0.0192    1.3714 v _10324_/ZN (NAND2_X1)
+   0.0387    1.4101 v _10325_/ZN (XNOR2_X1)
+   0.0576    1.4677 v _10326_/Z (MUX2_X1)
+   0.0000    1.4677 v _11114_/D (DFF_X1)
+             1.4677   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _11114_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -1.4677   data arrival time
+-------------------------------------------------------------
+             0.4916   slack (MET)
+
+
+Startpoint: _10544_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11113_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10544_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10544_/Q (DFF_X1)
+   0.0479    0.1323 ^ _07654_/Z (BUF_X1)
+   0.0186    0.1509 v _07688_/ZN (INV_X1)
+   0.0524    0.2033 ^ _07694_/ZN (OAI211_X1)
+   0.0811    0.2845 ^ _07695_/Z (BUF_X1)
+   0.0919    0.3764 v _07840_/Z (MUX2_X1)
+   0.1737    0.5500 ^ _10236_/ZN (NOR4_X1)
+   0.0618    0.6118 v _10250_/ZN (NAND4_X1)
+   0.1595    0.7713 ^ _10260_/ZN (NOR4_X1)
+   0.0598    0.8311 v _10272_/ZN (NAND4_X1)
+   0.1588    0.9900 ^ _10282_/ZN (NOR4_X1)
+   0.0598    1.0498 v _10295_/ZN (NAND4_X1)
+   0.1729    1.2226 ^ _10307_/ZN (NOR4_X1)
+   0.0768    1.2995 ^ _10318_/ZN (AND4_X1)
+   0.0528    1.3523 ^ _10321_/ZN (AND2_X1)
+   0.0463    1.3986 ^ _10322_/Z (XOR2_X1)
+   0.0377    1.4363 ^ _10323_/Z (MUX2_X1)
+   0.0000    1.4363 ^ _11113_/D (DFF_X1)
+             1.4363   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _11113_/CK (DFF_X1)
+  -0.0318    1.9682   library setup time
+             1.9682   data required time
+-------------------------------------------------------------
+             1.9682   data required time
+            -1.4363   data arrival time
+-------------------------------------------------------------
+             0.5319   slack (MET)
+
+
+Startpoint: _10544_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _11112_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10544_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10544_/Q (DFF_X1)
+   0.0479    0.1323 ^ _07654_/Z (BUF_X1)
+   0.0186    0.1509 v _07688_/ZN (INV_X1)
+   0.0524    0.2033 ^ _07694_/ZN (OAI211_X1)
+   0.0811    0.2845 ^ _07695_/Z (BUF_X1)
+   0.0919    0.3764 v _07840_/Z (MUX2_X1)
+   0.1737    0.5500 ^ _10236_/ZN (NOR4_X1)
+   0.0618    0.6118 v _10250_/ZN (NAND4_X1)
+   0.1595    0.7713 ^ _10260_/ZN (NOR4_X1)
+   0.0598    0.8311 v _10272_/ZN (NAND4_X1)
+   0.1588    0.9900 ^ _10282_/ZN (NOR4_X1)
+   0.0598    1.0498 v _10295_/ZN (NAND4_X1)
+   0.1729    1.2226 ^ _10307_/ZN (NOR4_X1)
+   0.0768    1.2995 ^ _10318_/ZN (AND4_X1)
+   0.0449    1.3444 ^ _10319_/Z (XOR2_X1)
+   0.0377    1.3821 ^ _10320_/Z (MUX2_X1)
+   0.0000    1.3821 ^ _11112_/D (DFF_X1)
+             1.3821   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _11112_/CK (DFF_X1)
+  -0.0318    1.9682   library setup time
+             1.9682   data required time
+-------------------------------------------------------------
+             1.9682   data required time
+            -1.3821   data arrival time
+-------------------------------------------------------------
+             0.5861   slack (MET)
+
+

@@ -3,3 +3,12 @@
 # Preserve tool-generated report whitespace without treating it as source errors.
 results/rtl_timing/*.log -whitespace
 results/rtl_timing/*.rpt -whitespace
+# Research evidence contains recorded byte hashes; preserve original bytes.
+experiments/** -text -whitespace
+src/rtl/issue_window_bounded.sv -text
+src/rtl/issue_window_cached.sv -text
+patches/*.patch -text -whitespace
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README.md text eol=lf
+docs/VALIDATION.md text eol=lf

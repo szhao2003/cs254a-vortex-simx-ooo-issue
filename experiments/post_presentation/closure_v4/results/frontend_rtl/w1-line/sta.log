@@ -1,0 +1,50 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _09868_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[31] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _09868_/CK (DFF_X1)
+   0.0779    0.0779 v _09868_/Q (DFF_X1)
+   0.0429    0.1208 v _06931_/Z (BUF_X1)
+   0.0553    0.1761 ^ _06935_/ZN (INV_X1)
+   0.0541    0.2302 v _07081_/ZN (AOI21_X1)
+   0.0507    0.2810 ^ _07082_/ZN (INV_X1)
+   0.0405    0.3214 ^ _07087_/Z (MUX2_X1)
+   0.0479    0.3693 ^ _07088_/Z (BUF_X1)
+   0.0260    0.3954 v _07089_/ZN (INV_X1)
+   0.1389    0.5343 ^ _07198_/ZN (NOR4_X1)
+   0.0712    0.6055 v _07215_/ZN (NAND4_X1)
+   0.1299    0.7354 ^ _07226_/ZN (NOR4_X1)
+   0.0674    0.8029 v _07237_/ZN (NAND4_X1)
+   0.1569    0.9598 ^ _07248_/ZN (NOR4_X1)
+   0.0724    1.0321 v _07259_/ZN (NAND4_X1)
+   0.1593    1.1915 ^ _07271_/ZN (NOR4_X1)
+   0.0618    1.2533 v _07282_/ZN (NAND4_X1)
+   0.0747    1.3279 ^ _07287_/ZN (NOR2_X1)
+   0.0384    1.3663 v _07299_/ZN (NAND4_X1)
+   0.0411    1.4073 v _07301_/ZN (XNOR2_X1)
+   0.0000    1.4073 v handoff_pc[31] (out)
+             1.4073   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -1.4073   data arrival time
+-------------------------------------------------------------
+             0.4927   slack (MET)
+
+

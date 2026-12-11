@@ -1,0 +1,24 @@
+{'case': 'quick', 'depth': 1, 'baseline': True, 'issued': 168, 'counted_instructions': 168, 'commit_packet_beats': 194, 'bypasses': 0, 'max_index': 0, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'hazards', 'depth': 1, 'baseline': True, 'issued': 220, 'counted_instructions': 220, 'commit_packet_beats': 257, 'bypasses': 0, 'max_index': 0, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'boundaries', 'depth': 1, 'baseline': True, 'issued': 940, 'counted_instructions': 940, 'commit_packet_beats': 1113, 'bypasses': 0, 'max_index': 0, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'deep', 'depth': 1, 'baseline': True, 'issued': 616, 'counted_instructions': 616, 'commit_packet_beats': 836, 'bypasses': 0, 'max_index': 0, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'quick', 'depth': 2, 'baseline': False, 'issued': 168, 'counted_instructions': 168, 'commit_packet_beats': 194, 'bypasses': 4, 'max_index': 1, 'injected_retries': 1, 'debug_head_hold': False, 'passed': True}
+{'case': 'hazards', 'depth': 2, 'baseline': False, 'issued': 220, 'counted_instructions': 220, 'commit_packet_beats': 256, 'bypasses': 8, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+{'case': 'boundaries', 'depth': 2, 'baseline': False, 'issued': 940, 'counted_instructions': 940, 'commit_packet_beats': 1113, 'bypasses': 32, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'deep', 'depth': 2, 'baseline': False, 'issued': 616, 'counted_instructions': 616, 'commit_packet_beats': 846, 'bypasses': 32, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': True, 'passed': True}
+{'case': 'quick', 'depth': 3, 'baseline': False, 'issued': 168, 'counted_instructions': 168, 'commit_packet_beats': 194, 'bypasses': 4, 'max_index': 1, 'injected_retries': 1, 'debug_head_hold': False, 'passed': True}
+{'case': 'hazards', 'depth': 3, 'baseline': False, 'issued': 220, 'counted_instructions': 220, 'commit_packet_beats': 255, 'bypasses': 8, 'max_index': 2, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+{'case': 'boundaries', 'depth': 3, 'baseline': False, 'issued': 940, 'counted_instructions': 940, 'commit_packet_beats': 1113, 'bypasses': 32, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'deep', 'depth': 3, 'baseline': False, 'issued': 616, 'counted_instructions': 616, 'commit_packet_beats': 844, 'bypasses': 32, 'max_index': 2, 'injected_retries': 0, 'debug_head_hold': True, 'passed': True}
+{'case': 'quick', 'depth': 4, 'baseline': False, 'issued': 168, 'counted_instructions': 168, 'commit_packet_beats': 194, 'bypasses': 4, 'max_index': 1, 'injected_retries': 1, 'debug_head_hold': False, 'passed': True}
+{'case': 'hazards', 'depth': 4, 'baseline': False, 'issued': 220, 'counted_instructions': 220, 'commit_packet_beats': 255, 'bypasses': 8, 'max_index': 2, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+{'case': 'boundaries', 'depth': 4, 'baseline': False, 'issued': 940, 'counted_instructions': 940, 'commit_packet_beats': 1113, 'bypasses': 32, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'deep', 'depth': 4, 'baseline': False, 'issued': 616, 'counted_instructions': 616, 'commit_packet_beats': 848, 'bypasses': 32, 'max_index': 3, 'injected_retries': 0, 'debug_head_hold': True, 'passed': True}
+{'case': 'quick', 'depth': 5, 'baseline': False, 'issued': 168, 'counted_instructions': 168, 'commit_packet_beats': 194, 'bypasses': 4, 'max_index': 1, 'injected_retries': 1, 'debug_head_hold': False, 'passed': True}
+{'case': 'hazards', 'depth': 5, 'baseline': False, 'issued': 220, 'counted_instructions': 220, 'commit_packet_beats': 255, 'bypasses': 8, 'max_index': 2, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+{'case': 'boundaries', 'depth': 5, 'baseline': False, 'issued': 940, 'counted_instructions': 940, 'commit_packet_beats': 1113, 'bypasses': 32, 'max_index': 1, 'injected_retries': 0, 'debug_head_hold': False, 'passed': True}
+{'case': 'deep', 'depth': 5, 'baseline': False, 'issued': 616, 'counted_instructions': 616, 'commit_packet_beats': 847, 'bypasses': 32, 'max_index': 4, 'injected_retries': 0, 'debug_head_hold': True, 'passed': True}

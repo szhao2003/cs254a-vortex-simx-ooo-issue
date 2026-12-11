@@ -1,0 +1,71 @@
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:27:35: Logical operator COND expects 1 bit on the Conditional Test, but Conditional Test's VARREF 'SHARED' generates 32 bits.
+                                                                                                                                                                              : ... note: In instance 'fcsr_tracker'
+   27 |   localparam integer FWB = SHARED ? CB : 1;
+      |                                   ^
+                     ... For warning description see https://verilator.org/warn/WIDTHTRUNC?v=5.028
+                     ... Use "/* verilator lint_off WIDTHTRUNC */" and lint_on around source to disable this message.
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:35:82: Operator GTE expects 32 bits on the LHS, but LHS's ARRAYSEL generates 5 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   35 |       if (issue_reads[0] && (writers_ff[issue_wid] != 0 || readers_ff[issue_wid] >= LIMIT)) issue_ready=1'b0;
+      |                                                                                  ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:36:76: Operator GTE expects 32 bits on the LHS, but LHS's ARRAYSEL generates 5 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   36 |       if (issue_reads[1] && (writer_rm[issue_wid] || readers_rm[issue_wid] >= LIMIT)) issue_ready=1'b0;
+      |                                                                            ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:38:65: Operator GTE expects 32 bits on the LHS, but LHS's ARRAYSEL generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   38 |         if (readers_ff[issue_wid] != 0 || writers_ff[issue_wid] >= LIMIT) issue_ready=1'b0;
+      |                                                                 ^~
+%Warning-WIDTHTRUNC: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:39:52: Logical operator LOGAND expects 1 bit on the LHS, but LHS's VARREF 'SHARED' generates 32 bits.
+                                                                                                                                                                              : ... note: In instance 'fcsr_tracker'
+   39 |         if (writers_ff[issue_wid] != 0 && !(SHARED && issue_commutative && !exclusive_ff[issue_wid])) issue_ready=1'b0;
+      |                                                    ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:33:19: Operator LT expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   33 |     if (issue_wid < WARPS) begin
+      |                   ^
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:52:33: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   52 |         case ({take && issue_wid==w && issue_reads[0],release_valid && release_wid==w && release_reads[0]})
+      |                                 ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:52:83: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'release_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   52 |         case ({take && issue_wid==w && issue_reads[0],release_valid && release_wid==w && release_reads[0]})
+      |                                                                                   ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:57:33: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   57 |         case ({take && issue_wid==w && issue_reads[1],release_valid && release_wid==w && release_reads[1]})
+      |                                 ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:57:83: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'release_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   57 |         case ({take && issue_wid==w && issue_reads[1],release_valid && release_wid==w && release_reads[1]})
+      |                                                                                   ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:62:33: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   62 |         case ({take && issue_wid==w && issue_writes[0],release_valid && release_wid==w && release_writes[0]})
+      |                                 ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:62:84: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'release_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   62 |         case ({take && issue_wid==w && issue_writes[0],release_valid && release_wid==w && release_writes[0]})
+      |                                                                                    ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:67:41: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'release_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   67 |         if (release_valid && release_wid==w && release_writes[1]) writer_rm[w]<=1'b0;
+      |                                         ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:68:30: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   68 |         if (take && issue_wid==w && issue_writes[1]) writer_rm[w]<=1'b1;
+      |                              ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:69:41: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'release_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   69 |         if (release_valid && release_wid==w && release_writes[0] && !release_commutative) exclusive_ff[w]<=1'b0;
+      |                                         ^~
+%Warning-WIDTHEXPAND: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv:70:30: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'issue_wid' generates 1 bits.
+                                                                                                                                                                               : ... note: In instance 'fcsr_tracker'
+   70 |         if (take && issue_wid==w && issue_writes[0] && !issue_commutative) exclusive_ff[w]<=1'b1;
+      |                              ^~
+make: Entering directory '/tmp/fcsr-ref-uw_mfk9_/obj'
+make: *** No rule to make target 'Course', needed by 'fcsr_reference.o'.  Stop.
+make: Leaving directory '/tmp/fcsr-ref-uw_mfk9_/obj'
+%Error: make -C /tmp/fcsr-ref-uw_mfk9_/obj -f Vfcsr_tracker.mk -j 4 exited with 2
+%Error: Command Failed ulimit -s unlimited 2>/dev/null; exec /home/zhao2003/tools/verilator/share/verilator/bin/verilator_bin --cc --exe --build --assert -Wno-fatal -j 4 --top-module fcsr_tracker -GWARPS=1 -GSHARED=0 -CFLAGS -DTEST_WARPS=1\ -DTEST_SHARED=0 --Mdir /tmp/fcsr-ref-uw_mfk9_/obj /mnt/d/A\ Course\ UCLA/CS\ 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/results/fcsr_rtl/w1-shared0/fcsr_tracker.sv /mnt/d/A\ Course\ UCLA/CS\ 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/fcsr_reference.cpp

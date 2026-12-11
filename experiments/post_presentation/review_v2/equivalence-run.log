@@ -1,0 +1,19 @@
+PASS direct/cached c4 depth1 mode0
+PASS direct/cached c4 depth1 mode1
+PASS direct/cached c4 depth2 mode0
+PASS direct/cached c4 depth2 mode1
+PASS direct/cached c4 depth3 mode0
+PASS direct/cached c4 depth3 mode1
+PASS direct/cached c4 depth4 mode0
+PASS direct/cached c4 depth4 mode1
+PASS direct/cached c5 depth1 mode0
+PASS direct/cached c5 depth1 mode1
+PASS direct/cached c5 depth2 mode0
+PASS direct/cached c5 depth2 mode1
+PASS direct/cached c5 depth3 mode0
+PASS direct/cached c5 depth3 mode1
+PASS direct/cached c5 depth4 mode0
+PASS direct/cached c5 depth4 mode1
+PASS direct/cached c5 depth5 mode0
+PASS direct/cached c5 depth5 mode1
+{'scope': 'capacity5 depth5 OoO; reset on first edge; arbitrary subsequent inputs; valid queue and dependency invariants', 'status': 'not_proven', 'timeout_seconds': 120, 'reason': '/home/zhao2003/tools/yosys/bin/yosys failed; /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/equivalence/c5-d5-m1/formal.log', 'direct_source_sha256': '663cd812b0f496be77fef4f7e11a8c6dbcddab874c01847e49c77dc97fe3919e', 'cached_source_sha256': 'e59e0b3b283086b2e67434b151a0a2c62eb9054e01bf1f65a7d97901e747f6cf'}

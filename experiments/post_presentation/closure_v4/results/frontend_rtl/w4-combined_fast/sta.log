@@ -1,0 +1,49 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _10299_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: handoff_pc[31] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _10299_/CK (DFF_X1)
+   0.0844    0.0844 ^ _10299_/Q (DFF_X1)
+   0.0536    0.1380 ^ _07365_/Z (BUF_X1)
+   0.0154    0.1533 v _07366_/ZN (INV_X1)
+   0.1156    0.2689 ^ _07367_/ZN (OAI211_X1)
+   0.0476    0.3165 ^ _07368_/Z (MUX2_X1)
+   0.0559    0.3724 ^ _07369_/Z (BUF_X1)
+   0.0294    0.4019 v _07370_/ZN (INV_X1)
+   0.1098    0.5117 ^ _08757_/ZN (NOR4_X1)
+   0.0966    0.6083 ^ _08768_/ZN (AND4_X1)
+   0.0463    0.6546 v _08779_/ZN (NAND4_X1)
+   0.1221    0.7767 ^ _08790_/ZN (NOR4_X1)
+   0.0674    0.8441 v _08801_/ZN (NAND4_X1)
+   0.1280    0.9721 ^ _08813_/ZN (NOR4_X1)
+   0.0674    1.0396 v _08824_/ZN (NAND4_X1)
+   0.1280    1.1676 ^ _08836_/ZN (NOR4_X1)
+   0.0578    1.2254 v _08850_/ZN (NAND4_X1)
+   0.0417    1.2670 ^ _08854_/ZN (NOR2_X1)
+   0.0427    1.3097 ^ _08856_/Z (XOR2_X1)
+   0.0000    1.3097 ^ handoff_pc[31] (out)
+             1.3097   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+  -0.1000    1.9000   output external delay
+             1.9000   data required time
+-------------------------------------------------------------
+             1.9000   data required time
+            -1.3097   data arrival time
+-------------------------------------------------------------
+             0.5903   slack (MET)
+
+

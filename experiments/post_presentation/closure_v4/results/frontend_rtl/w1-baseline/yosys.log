@@ -1,0 +1,1802 @@
+
+-- Running command `read_verilog -sv "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv"; chparam -set WARPS 1 -set LINE_REUSE 0 -set EARLY 0 -set REGISTER_FEEDBACK 0 frontend_slice; synth -top frontend_slice -flatten; dfflibmap -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib"; abc -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib" -constr "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/abc.constr" -D 2000; stat -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib"; write_verilog -noattr "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/mapped.v"; write_json "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/mapped.json"' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv
+Parsing SystemVerilog input from `/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv' to AST representation.
+Generating RTLIL representation for module `\frontend_slice'.
+Successfully finished Verilog frontend.
+Parameter \WARPS = 1
+Parameter \LINE_REUSE = 0
+Parameter \EARLY = 0
+Parameter \REGISTER_FEEDBACK = 0
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\frontend_slice'.
+Parameter \WARPS = 1
+Parameter \LINE_REUSE = 0
+Parameter \EARLY = 0
+Parameter \REGISTER_FEEDBACK = 0
+Generating RTLIL representation for module `$paramod$3f7511a6d05f52c489504002e9e06b7aac00623c\frontend_slice'.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \frontend_slice
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \frontend_slice
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 3 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211 in module frontend_slice.
+Marked 2 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278 in module frontend_slice.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 27 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~12 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+     1/48: $2$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_EN[0:0]$272
+     2/48: $2$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_DATA[0:0]$271
+     3/48: $2$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_ADDR[0:0]$270
+     4/48: $2$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_EN[0:0]$269
+     5/48: $2$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_DATA[0:0]$268
+     6/48: $2$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_ADDR[0:0]$267
+     7/48: $2$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$266
+     8/48: $2$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_DATA[31:0]$265
+     9/48: $2$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_ADDR[0:0]$264
+    10/48: $2$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$263
+    11/48: $2$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_DATA[31:0]$262
+    12/48: $2$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_ADDR[0:0]$261
+    13/48: $2$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_EN[0:0]$256
+    14/48: $2$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_DATA[0:0]$255
+    15/48: $2$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_ADDR[0:0]$254
+    16/48: $2$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$253
+    17/48: $2$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_DATA[31:0]$252
+    18/48: $2$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_ADDR[0:0]$251
+    19/48: $0\hvalid[0:0]
+    20/48: $1$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_EN[0:0]$247
+    21/48: $1$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_DATA[0:0]$246
+    22/48: $1$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_ADDR[0:0]$245
+    23/48: $1$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_EN[0:0]$244
+    24/48: $1$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_DATA[0:0]$243
+    25/48: $1$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_ADDR[0:0]$242
+    26/48: $1$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$241
+    27/48: $1$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_DATA[31:0]$240
+    28/48: $1$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_ADDR[0:0]$239
+    29/48: $1$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$238
+    30/48: $1$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_DATA[31:0]$237
+    31/48: $1$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_ADDR[0:0]$236
+    32/48: $1$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_EN[0:0]$235
+    33/48: $1$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_DATA[0:0]$234
+    34/48: $1$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_ADDR[0:0]$233
+    35/48: $1$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$232
+    36/48: $1$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_DATA[31:0]$231
+    37/48: $1$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_ADDR[0:0]$230
+    38/48: $0\hwid[0:0]
+    39/48: $0\hpc[31:0]
+    40/48: $0\line_valid[0:0]
+    41/48: $0\line_tag[25:0]
+    42/48: $0\line_data[511:0]
+    43/48: $0\dc[1:0]
+    44/48: $0\dt[0:0]
+    45/48: $0\dh[0:0]
+    46/48: $0\fc[1:0]
+    47/48: $0\ft[0:0]
+    48/48: $0\fh[0:0]
+Creating decoders for process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+     1/2: $2\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.$result[0:0]$294
+     2/2: $1\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.$result[0:0]$285
+Creating decoders for process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:43$296'.
+Creating decoders for process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:45$299'.
+Creating decoders for process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$302'.
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$152.$result' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.$result' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.code' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.op' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.f7' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.\sequential$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$153.f3' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+No latch inferred for signal `\frontend_slice.$mem2bits$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:43$154' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:43$296'.
+No latch inferred for signal `\frontend_slice.$mem2bits$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:45$155' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:45$299'.
+No latch inferred for signal `\frontend_slice.$mem2bits$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$156' from process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$302'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\frontend_slice.\fh' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$546' with positive edge clock.
+Creating register for signal `\frontend_slice.\ft' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$547' with positive edge clock.
+Creating register for signal `\frontend_slice.\fc' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$548' with positive edge clock.
+Creating register for signal `\frontend_slice.\dh' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$549' with positive edge clock.
+Creating register for signal `\frontend_slice.\dt' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$550' with positive edge clock.
+Creating register for signal `\frontend_slice.\dc' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$551' with positive edge clock.
+Creating register for signal `\frontend_slice.\line_data' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$552' with positive edge clock.
+Creating register for signal `\frontend_slice.\line_tag' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$553' with positive edge clock.
+Creating register for signal `\frontend_slice.\line_valid' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$554' with positive edge clock.
+Creating register for signal `\frontend_slice.\hvalid' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$555' with positive edge clock.
+Creating register for signal `\frontend_slice.\hpc' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$556' with positive edge clock.
+Creating register for signal `\frontend_slice.\hwid' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$557' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$558' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$559' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$560' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$561' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$562' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\fq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$158_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$563' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$564' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$565' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$566' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$567' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$568' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$569' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$570' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$571' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_wid$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$161_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$572' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_ADDR' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$573' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_DATA' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$574' with positive edge clock.
+Creating register for signal `\frontend_slice.$memwr$\dq_early$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$162_EN' using process `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+  created $dff cell `$procdff$575' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 10 empty switches in `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+Removing empty process `frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:83$211'.
+Found and cleaned up 2 empty switches in `\frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+Removing empty process `frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:76$278'.
+Removing empty process `frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:43$296'.
+Removing empty process `frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:45$299'.
+Removing empty process `frontend_slice.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$302'.
+Cleaned up 12 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~5 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~4 debug messages>
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 29 unused cells and 214 unused wires.
+<suppressed ~33 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module frontend_slice...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$309.
+    dead port 1/2 on $mux $procmux$315.
+    dead port 1/2 on $mux $procmux$321.
+    dead port 1/2 on $mux $procmux$327.
+    dead port 1/2 on $mux $procmux$333.
+    dead port 1/2 on $mux $procmux$339.
+    dead port 1/2 on $mux $procmux$345.
+    dead port 1/2 on $mux $procmux$351.
+    dead port 1/2 on $mux $procmux$357.
+    dead port 1/2 on $mux $procmux$363.
+    dead port 1/2 on $mux $procmux$369.
+    dead port 1/2 on $mux $procmux$375.
+    dead port 1/2 on $mux $procmux$381.
+    dead port 1/2 on $mux $procmux$387.
+    dead port 1/2 on $mux $procmux$393.
+    dead port 1/2 on $mux $procmux$399.
+    dead port 1/2 on $mux $procmux$405.
+    dead port 1/2 on $mux $procmux$411.
+    dead port 2/2 on $mux $procmux$536.
+Removed 19 multiplexer ports.
+<suppressed ~110 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+    Consolidated identical input bits for $mux cell $procmux$342:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$342_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$342_Y [0]
+      New connections: $procmux$342_Y [31:1] = { $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] $procmux$342_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$360:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$360_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$360_Y [0]
+      New connections: $procmux$360_Y [31:1] = { $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] $procmux$360_Y [0] }
+    Consolidated identical input bits for $mux cell $procmux$396:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$396_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$396_Y [0]
+      New connections: $procmux$396_Y [31:1] = { $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] }
+  Optimizing cells in module \frontend_slice.
+    Consolidated identical input bits for $mux cell $procmux$435:
+      Old ports: A=$2$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$266, B=0, Y=$0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223
+      New ports: A=$procmux$342_Y [0], B=1'0, Y=$0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0]
+      New connections: $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [31:1] = { $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] $0$memwr$\dq_word$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$160_EN[31:0]$223 [0] }
+    Consolidated identical input bits for $mux cell $procmux$444:
+      Old ports: A=$2$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$263, B=0, Y=$0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220
+      New ports: A=$procmux$360_Y [0], B=1'0, Y=$0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0]
+      New connections: $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [31:1] = { $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] $0$memwr$\dq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$159_EN[31:0]$220 [0] }
+    Consolidated identical input bits for $mux cell $procmux$462:
+      Old ports: A=$2$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$253, B=0, Y=$0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214
+      New ports: A=$procmux$396_Y [0], B=1'0, Y=$0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0]
+      New connections: $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [31:1] = { $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] $0$memwr$\fq_pc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$157_EN[31:0]$214 [0] }
+  Optimizing cells in module \frontend_slice.
+Performed a total of 6 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~67 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~67 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$554 ($dff) from module frontend_slice (D = $procmux$482_Y, Q = \line_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$582 ($sdff) from module frontend_slice (D = $procmux$482_Y, Q = \line_valid).
+Adding EN signal on $procdff$553 ($dff) from module frontend_slice (D = \rsp_pc [31:6], Q = \line_tag).
+Adding EN signal on $procdff$552 ($dff) from module frontend_slice (D = \rsp_line, Q = \line_data).
+Adding SRST signal on $procdff$551 ($dff) from module frontend_slice (D = $procmux$497_Y, Q = \dc, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$596 ($sdff) from module frontend_slice (D = $procmux$497_Y, Q = \dc).
+Adding SRST signal on $procdff$550 ($dff) from module frontend_slice (D = $procmux$504_Y, Q = \dt, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$600 ($sdff) from module frontend_slice (D = $logic_not$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:91$273_Y, Q = \dt).
+Adding SRST signal on $procdff$549 ($dff) from module frontend_slice (D = $procmux$509_Y, Q = \dh, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$602 ($sdff) from module frontend_slice (D = $logic_not$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:90$260_Y, Q = \dh).
+Adding SRST signal on $procdff$548 ($dff) from module frontend_slice (D = $procmux$514_Y, Q = \fc, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$604 ($sdff) from module frontend_slice (D = $procmux$514_Y, Q = \fc).
+Adding SRST signal on $procdff$547 ($dff) from module frontend_slice (D = $procmux$521_Y, Q = \ft, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$608 ($sdff) from module frontend_slice (D = $logic_not$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:88$257_Y, Q = \ft).
+Adding SRST signal on $procdff$546 ($dff) from module frontend_slice (D = $procmux$526_Y, Q = \fh, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$610 ($sdff) from module frontend_slice (D = $logic_not$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:87$250_Y, Q = \fh).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 15 unused cells and 15 unused wires.
+<suppressed ~16 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~3 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~46 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell frontend_slice.$procmux$515_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell frontend_slice.$procmux$498_CMP0 ($eq).
+Removed top 30 bits (of 32) from port B of cell frontend_slice.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:40$164 ($lt).
+Removed top 30 bits (of 32) from port B of cell frontend_slice.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:51$190 ($lt).
+Removed top 23 bits (of 32) from port B of cell frontend_slice.$shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199 ($shr).
+Removed top 23 bits (of 32) from port B of cell frontend_slice.$shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201 ($shr).
+Removed top 480 bits (of 512) from mux cell frontend_slice.$ternary$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$202 ($mux).
+Removed top 29 bits (of 32) from port B of cell frontend_slice.$add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:79$205 ($add).
+Removed top 30 bits (of 32) from port B of cell frontend_slice.$le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:63$286 ($le).
+Removed top 1 bits (of 3) from port B of cell frontend_slice.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:65$292 ($eq).
+Removed top 31 bits (of 32) from port B of cell frontend_slice.$le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:69$295 ($le).
+Removed top 4 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP1 ($eq).
+Removed top 3 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP2 ($eq).
+Removed top 3 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP3 ($eq).
+Removed top 2 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP4 ($eq).
+Removed top 2 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP5 ($eq).
+Removed top 1 bits (of 7) from port B of cell frontend_slice.$procmux$535_CMP6 ($eq).
+Removed top 4 bits (of 7) from port B of cell frontend_slice.$procmux$542_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell frontend_slice.$procmux$542_CMP1 ($eq).
+Removed top 1 bits (of 7) from port B of cell frontend_slice.$procmux$543_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell frontend_slice.$procmux$544_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell frontend_slice.$procmux$545_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell frontend_slice.$procmux$545_CMP1 ($eq).
+Removed top 1 bits (of 7) from port B of cell frontend_slice.$procmux$545_CMP2 ($eq).
+Removed top 2 bits (of 7) from port B of cell frontend_slice.$procmux$545_CMP3 ($eq).
+Removed top 480 bits (of 512) from port Y of cell frontend_slice.$shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199 ($shr).
+Removed top 480 bits (of 512) from port Y of cell frontend_slice.$shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201 ($shr).
+Removed top 480 bits (of 512) from wire frontend_slice.$shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199_Y.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module frontend_slice:
+  creating $macc model for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:79$205 ($add).
+  creating $macc model for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$248 ($add).
+  creating $macc model for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$258 ($add).
+  creating $macc model for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$249 ($sub).
+  creating $macc model for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$259 ($sub).
+  creating $alu model for $macc $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$259.
+  creating $alu model for $macc $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$249.
+  creating $alu model for $macc $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$258.
+  creating $alu model for $macc $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$248.
+  creating $alu model for $macc $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:79$205.
+  creating $alu model for $le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:63$286 ($le): new $alu
+  creating $alu model for $le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:69$295 ($le): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:40$164 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:51$190 ($lt): new $alu
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:65$292 ($eq): merged with $le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:63$286.
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:51$190: $auto$alumacc.cc:495:replace_alu$617
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:40$164: $auto$alumacc.cc:495:replace_alu$622
+  creating $alu cell for $le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:69$295: $auto$alumacc.cc:495:replace_alu$627
+  creating $alu cell for $le$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:63$286, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:65$292: $auto$alumacc.cc:495:replace_alu$636
+  creating $alu cell for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:79$205: $auto$alumacc.cc:495:replace_alu$645
+  creating $alu cell for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$248: $auto$alumacc.cc:495:replace_alu$648
+  creating $alu cell for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$258: $auto$alumacc.cc:495:replace_alu$651
+  creating $alu cell for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:86$249: $auto$alumacc.cc:495:replace_alu$654
+  creating $alu cell for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:89$259: $auto$alumacc.cc:495:replace_alu$657
+  created 9 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module frontend_slice that may be considered for resource sharing.
+  Analyzing resource sharing options for $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201 ($shr):
+    Found 1 activation_patterns using ctrl signal \rfire.
+    Found 1 candidates: $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199
+    Analyzing resource sharing with $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199 ($shr):
+      Found 1 activation_patterns using ctrl signal \rfire.
+      Forbidden control signals for this pair of cells: { $procmux$545_CTRL $procmux$544_CMP $procmux$543_CMP $procmux$542_CTRL $procmux$541_CTRL $procmux$537_CMP $procmux$535_CTRL $procmux$534_CTRL }
+      Activation pattern for cell $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201: \rfire = 1'0
+      Activation pattern for cell $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199: \rfire = 1'1
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Activation signal for $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201: $auto$share.cc:1068:make_cell_activation_logic$660
+      New cell: $auto$share.cc:669:make_supercell$667 ($shr)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$667 ($shr):
+    Cell is always active. Therefore no sharing is possible.
+Removing 2 cells in module frontend_slice:
+  Removing cell $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$199 ($shr).
+  Removing cell $shr$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/w1-baseline/frontend_slice.sv:56$201 ($shr).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~3 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~50 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+  Optimizing cells in module \frontend_slice.
+Performed a total of 1 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 1 unused cells and 9 unused wires.
+<suppressed ~3 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~48 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing frontend_slice.dq_early write port 0.
+  Analyzing frontend_slice.dq_pc write port 0.
+  Analyzing frontend_slice.dq_wid write port 0.
+  Analyzing frontend_slice.dq_word write port 0.
+  Analyzing frontend_slice.fq_pc write port 0.
+  Analyzing frontend_slice.fq_wid write port 0.
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\dq_early'[0] in module `\frontend_slice': no output FF found.
+Checking read port `\dq_pc'[0] in module `\frontend_slice': no output FF found.
+Checking read port `\dq_wid'[0] in module `\frontend_slice': no output FF found.
+Checking read port `\dq_word'[0] in module `\frontend_slice': no output FF found.
+Checking read port `\fq_pc'[0] in module `\frontend_slice': no output FF found.
+Checking read port `\fq_wid'[0] in module `\frontend_slice': no output FF found.
+Checking read port address `\dq_early'[0] in module `\frontend_slice': merged address FF to cell.
+Checking read port address `\dq_pc'[0] in module `\frontend_slice': merged address FF to cell.
+Checking read port address `\dq_wid'[0] in module `\frontend_slice': merged address FF to cell.
+Checking read port address `\dq_word'[0] in module `\frontend_slice': merged address FF to cell.
+Checking read port address `\fq_pc'[0] in module `\frontend_slice': merged address FF to cell.
+Checking read port address `\fq_wid'[0] in module `\frontend_slice': merged address FF to cell.
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~30 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 2 unused cells and 31 unused wires.
+<suppressed ~3 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \dq_early in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 1.
+Extracted addr FF from read port 0 of frontend_slice.dq_early: $\dq_early$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \dq_pc in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 32.
+Extracted addr FF from read port 0 of frontend_slice.dq_pc: $\dq_pc$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \dq_wid in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 1.
+Extracted addr FF from read port 0 of frontend_slice.dq_wid: $\dq_wid$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \dq_word in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 32.
+Extracted addr FF from read port 0 of frontend_slice.dq_word: $\dq_word$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \fq_pc in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 32.
+Extracted addr FF from read port 0 of frontend_slice.fq_pc: $\fq_pc$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+Mapping memory \fq_wid in module \frontend_slice:
+  created 2 $dff cells and 0 static cells of width 1.
+Extracted addr FF from read port 0 of frontend_slice.fq_wid: $\fq_wid$rdreg[0]
+  read interface: 1 $dff and 1 $mux cells.
+  write interface: 2 write mux blocks.
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~4 debug messages>
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~61 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+    Consolidated identical input bits for $mux cell $auto$share.cc:663:make_supercell$665:
+      Old ports: A={ \miss_pc [5:2] 5'00000 }, B={ \rsp_pc [5:2] 5'00000 }, Y=$auto$share.cc:660:make_supercell$663
+      New ports: A=\miss_pc [5:2], B=\rsp_pc [5:2], Y=$auto$share.cc:660:make_supercell$663 [8:5]
+      New connections: $auto$share.cc:660:make_supercell$663 [4:0] = 5'00000
+  Optimizing cells in module \frontend_slice.
+Performed a total of 1 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $procmux$497 in front of them:
+        $auto$alumacc.cc:495:replace_alu$657
+        $auto$alumacc.cc:495:replace_alu$651
+
+    Found cells that share an operand and can be merged by moving the $mux $procmux$514 in front of them:
+        $auto$alumacc.cc:495:replace_alu$654
+        $auto$alumacc.cc:495:replace_alu$648
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $\fq_wid$rdreg[0] ($dff) from module frontend_slice (D = $auto$rtlil.cc:3263:Mux$698, Q = $\fq_wid$rdreg[0]$q, rval = 1'0).
+Adding SRST signal on $\dq_word$rdreg[0] ($dff) from module frontend_slice (D = $auto$rtlil.cc:3263:Mux$678, Q = $\dq_word$rdreg[0]$q, rval = 1'0).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 2 unused cells and 52 unused wires.
+<suppressed ~3 debug messages>
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~4 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~59 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$813:
+      Old ports: A=2'11, B=2'01, Y=$auto$rtlil.cc:3263:Mux$814
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3263:Mux$814 [1]
+      New connections: $auto$rtlil.cc:3263:Mux$814 [0] = 1'1
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$820:
+      Old ports: A=2'11, B=2'01, Y=$auto$rtlil.cc:3263:Mux$821
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3263:Mux$821 [1]
+      New connections: $auto$rtlil.cc:3263:Mux$821 [0] = 1'1
+  Optimizing cells in module \frontend_slice.
+Performed a total of 2 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $memory\fq_wid[1]$797 ($dff) from module frontend_slice (D = \fetch_wid, Q = \fq_wid[1]).
+Adding EN signal on $memory\fq_wid[0]$795 ($dff) from module frontend_slice (D = \fetch_wid, Q = \fq_wid[0]).
+Adding EN signal on $memory\fq_pc[1]$778 ($dff) from module frontend_slice (D = \fetch_pc, Q = \fq_pc[1]).
+Adding EN signal on $memory\fq_pc[0]$776 ($dff) from module frontend_slice (D = \fetch_pc, Q = \fq_pc[0]).
+Adding EN signal on $memory\dq_word[1]$763 ($dff) from module frontend_slice (D = \emit_word, Q = \dq_word[1]).
+Adding EN signal on $memory\dq_word[0]$761 ($dff) from module frontend_slice (D = \emit_word, Q = \dq_word[0]).
+Adding EN signal on $memory\dq_wid[1]$748 ($dff) from module frontend_slice (D = \handoff_wid, Q = \dq_wid[1]).
+Adding EN signal on $memory\dq_wid[0]$746 ($dff) from module frontend_slice (D = \handoff_wid, Q = \dq_wid[0]).
+Adding EN signal on $memory\dq_pc[1]$733 ($dff) from module frontend_slice (D = \emit_pc, Q = \dq_pc[1]).
+Adding EN signal on $memory\dq_pc[0]$731 ($dff) from module frontend_slice (D = \emit_pc, Q = \dq_pc[0]).
+Adding EN signal on $memory\dq_early[1]$714 ($dff) from module frontend_slice (D = \seq, Q = \dq_early[1]).
+Adding EN signal on $memory\dq_early[0]$712 ($dff) from module frontend_slice (D = \seq, Q = \dq_early[0]).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 12 unused cells and 16 unused wires.
+<suppressed ~13 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~2 debug messages>
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \frontend_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \frontend_slice.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+
+3.20.26. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /home/zhao2003/tools/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/home/zhao2003/tools/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `\$connect'.
+Generating RTLIL representation for module `\$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$constmap:e3cf90f2bc29cc5acc46767d2575c876479f6c41$paramod$41e5031637af4ba94f20c0b3a3e7c2ba3b665b71\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using template $paramod$dc04b7d98e503a7bab16fce2df70e6e2c5ca34d6\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$44a13d10af618e7fbe7b9aad2f6151ffcee1e2fa\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$eaeb96106163dbf82031649d189817109fe07c69\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~12971 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~441 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+<suppressed ~495 debug messages>
+Removed a total of 165 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+Handling never-active EN on $auto$ff.cc:266:slice$16960 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16961 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16962 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16963 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16964 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16965 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16966 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17056 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15953 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16967 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16968 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16969 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16970 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16971 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16972 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16973 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16974 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16975 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16976 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15928 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15929 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15930 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15931 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15932 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15933 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15934 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15935 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15936 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15937 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15938 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15939 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15940 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15941 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15942 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15943 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15944 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15945 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15946 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15947 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15948 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15949 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15950 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15951 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$15952 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16977 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16978 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16979 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16980 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16920 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16921 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16901 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16981 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16982 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16983 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16984 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16922 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16923 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16902 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16985 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16986 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16987 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16924 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16925 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16988 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16989 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16926 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16990 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16903 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16927 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16991 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16992 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16928 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16993 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16904 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16929 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16994 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16995 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16996 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16930 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16905 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16997 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16998 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16999 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16931 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16932 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16906 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17000 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17001 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17002 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16933 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17003 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17004 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17005 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17006 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17007 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17008 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17009 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16934 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17010 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17011 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17012 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17013 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16935 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16907 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17014 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17015 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17016 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17017 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16936 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17018 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16937 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16908 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17019 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17020 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17021 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16938 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17022 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17023 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16909 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16939 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17024 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17025 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17026 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17027 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17028 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16940 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16941 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17029 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16910 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16942 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17030 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17031 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17032 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17033 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16943 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17034 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16944 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17035 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17036 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17037 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16945 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17038 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17039 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17040 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17041 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16946 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16947 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17042 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16911 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16948 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17043 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17044 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17045 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17046 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16949 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16950 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16951 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16912 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16913 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17047 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17048 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17049 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16952 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17050 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16914 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17051 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17052 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16953 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17053 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16915 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17054 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$17055 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16954 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16955 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16916 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16917 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16956 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16957 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16918 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16958 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16959 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16919 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16545 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16546 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16547 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16548 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16549 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16550 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16551 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16552 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16553 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16554 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16555 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16556 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16557 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16558 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16559 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16560 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16561 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16562 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16563 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16564 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16565 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16566 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16567 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16568 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16569 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16570 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16571 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16572 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16573 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16574 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16575 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16576 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16577 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16578 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16579 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16580 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16581 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16582 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16583 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16584 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16585 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16586 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16587 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16588 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16589 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16590 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16591 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16592 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16593 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16594 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16595 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16596 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16597 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16598 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16599 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16600 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16601 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16602 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16603 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16604 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16605 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16606 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16607 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16608 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16609 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16610 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16611 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16612 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16613 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16614 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16615 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16616 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16617 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16618 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16619 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16620 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16621 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16622 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16623 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16624 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16625 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16626 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16627 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16628 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16629 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16630 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16631 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16632 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16633 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16634 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16635 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16636 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16637 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16638 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16639 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16640 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16641 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16642 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16643 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16644 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16645 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16646 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16647 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16648 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16649 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16650 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16651 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16652 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16653 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16654 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16655 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16656 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16657 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16658 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16659 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16660 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16661 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16662 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16663 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16664 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16665 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16666 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16667 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16668 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16669 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16670 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16671 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16672 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16673 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16674 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16675 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16676 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16677 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16678 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16679 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16680 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16681 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16682 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16683 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16684 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16685 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16686 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16687 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16688 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16689 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16690 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16691 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16692 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16693 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16694 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16695 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16696 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16697 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16698 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16699 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16700 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16701 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16702 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16703 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16704 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16705 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16706 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16707 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16708 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16709 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16710 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16711 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16712 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16713 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16714 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16715 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16716 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16717 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16718 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16719 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16720 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16721 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16722 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16723 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16724 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16725 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16726 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16727 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16728 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16729 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16730 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16731 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16732 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16733 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16734 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16735 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16736 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16737 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16738 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16739 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16740 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16741 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16742 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16743 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16744 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16745 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16746 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16747 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16748 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16749 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16750 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16751 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16752 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16753 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16754 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16755 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16756 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16757 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16758 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16759 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16760 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16761 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16762 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16763 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16764 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16765 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16766 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16767 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16768 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16769 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16770 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16771 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16772 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16773 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16774 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16775 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16776 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16777 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16778 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16779 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16780 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16781 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16782 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16783 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16784 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16785 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16786 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16787 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16788 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16789 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16790 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16791 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16792 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16793 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16794 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16795 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16796 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16797 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16798 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16799 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16800 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16801 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16802 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16803 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16804 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16805 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16806 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16807 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16808 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16809 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16810 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16811 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16812 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16813 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16814 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16815 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16816 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16817 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16818 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16819 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16820 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16821 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16822 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16823 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16824 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16825 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16826 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16827 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16828 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16829 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16830 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16831 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16832 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16833 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16834 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16835 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16836 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16837 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16838 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16839 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16840 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16841 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16842 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16843 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16844 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16845 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16846 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16847 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16848 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16849 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16850 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16851 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16852 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16853 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16854 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16855 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16856 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16857 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16858 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16859 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16860 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16861 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16862 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16863 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16864 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16865 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16866 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16867 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16868 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16869 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16870 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16871 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16872 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16873 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16874 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16875 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16876 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16877 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16878 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16879 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16880 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16881 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16882 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16883 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16884 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16885 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16886 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16887 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16888 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16889 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16890 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16891 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16892 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16893 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16894 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16895 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16896 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16897 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16898 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16899 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Handling never-active EN on $auto$ff.cc:266:slice$16900 ($_DFFE_PP_) from module frontend_slice (removing D path).
+Setting constant 0-bit at position 0 on $auto$ff.cc:266:slice$17057 ($_SDFFE_PP0P_) from module frontend_slice.
+Setting constant 0-bit at position 0 on $auto$ff.cc:266:slice$1209 ($_DFFE_PP_) from module frontend_slice.
+Setting constant 0-bit at position 0 on $auto$ff.cc:266:slice$15358 ($_DFFE_PP_) from module frontend_slice.
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 323 unused cells and 631 unused wires.
+<suppressed ~324 debug messages>
+
+3.22.5. Rerunning OPT passes. (Removed registers in this run.)
+
+3.22.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~1 debug messages>
+
+3.22.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.22.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+
+3.22.10. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\frontend_slice' to `<abc-temp-dir>/input.blif'..
+Replacing 512 occurrences of constant undef bits with constant zero bits
+
+3.23.1.1. Executed ABC.
+Extracted 1245 gates and 2004 wires to a netlist network with 757 inputs and 217 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 21 2025 19:05:45)
+ABC: abc 01> set abcout /dev/stdout
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-KCMlgu/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: abc 04> echo "ABC_DONE"
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:      535
+ABC RESULTS:               MUX cells:      611
+ABC RESULTS:              NAND cells:       13
+ABC RESULTS:               NOR cells:        2
+ABC RESULTS:               NOT cells:       30
+ABC RESULTS:                OR cells:       24
+ABC RESULTS:             ORNOT cells:        4
+ABC RESULTS:              XNOR cells:       14
+ABC RESULTS:               XOR cells:       23
+ABC RESULTS:        internal signals:     1030
+ABC RESULTS:           input signals:      757
+ABC RESULTS:          output signals:      217
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module frontend_slice.
+<suppressed ~4 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\frontend_slice'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \frontend_slice..
+Removed 2 unused cells and 1022 unused wires.
+<suppressed ~6 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `frontend_slice'. Setting top module to frontend_slice.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \frontend_slice
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \frontend_slice
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== frontend_slice ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1117 wires
+     2647 wire bits
+       63 public wires
+     1591 public wire bits
+       27 ports
+      724 port bits
+     1460 cells
+      535   $_ANDNOT_
+      196   $_DFFE_PP_
+      611   $_MUX_
+       13   $_NAND_
+        2   $_NOR_
+       28   $_NOT_
+        4   $_ORNOT_
+       24   $_OR_
+        1   $_SDFFE_PP0N_
+        7   $_SDFFE_PP0P_
+        2   $_SDFF_PP0_
+       14   $_XNOR_
+       23   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module frontend_slice...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\frontend_slice':
+  mapped 206 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\frontend_slice' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 1468 gates and 2271 wires to a netlist network with 802 inputs and 341 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 21 2025 19:05:45)
+ABC: abc 01> set abcout /dev/stdout
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib 
+ABC: + read_constr -v /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/frontend_rtl/abc.constr 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 2000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 2000 
+ABC: + &put 
+ABC: + buffer 
+ABC: + upsize -D 2000 
+ABC: + dnsize -D 2000 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.05 sec
+ABC: Memory =   11.38 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: Setting driving cell to be "BUF_X1".
+ABC: Setting output load to be 5.000000.
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: Current delay (933.72 ps) does not exceed the target delay (2000.00 ps). Upsizing is not performed.
+ABC:    10 : Try =    38  Over =    32  Fail =     1  Win =     5  A: 1665.69 ( -8.9 %)  D: 2000.00 ps ( +0.0 %)      0.01 sec   + stime -p 
+ABC: WireLoad = "none"  Gates =   1187 ( 12.9 %)   Cap =  3.1 ff (  1.7 %)   Area =     1656.38 ( 89.3 %)   Delay =  1001.51 ps  (  1.9 %)               
+ABC: Path  0 --       1 : 0    4 pi        A =   0.00  Df =  17.0   -6.2 ps  S =  17.9 ps  Cin =  0.0 ff  Cout =   6.6 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --    1147 : 1    2 INV_X1    A =   0.53  Df =  28.8   -1.2 ps  S =  10.3 ps  Cin =  1.6 ff  Cout =   3.2 ff  Cmax =  60.7 ff  G =  189  
+ABC: Path  2 --    1148 : 4   10 OAI211_X1 A =   1.33  Df = 141.8  -49.6 ps  S =  97.2 ps  Cin =  1.6 ff  Cout =  18.3 ff  Cmax =  25.6 ff  G = 1139  
+ABC: Path  3 --    1282 : 3    1 MUX2_X1   A =   1.86  Df = 218.5  -43.6 ps  S =  10.7 ps  Cin =  1.2 ff  Cout =   1.0 ff  Cmax =  60.5 ff  G =   74  
+ABC: Path  4 --    1283 : 1   10 BUF_X1    A =   0.80  Df = 272.6  -53.7 ps  S =  36.1 ps  Cin =  0.9 ff  Cout =  14.6 ff  Cmax =  60.7 ff  G = 1493  
+ABC: Path  5 --    1303 : 4    3 AND4_X1   A =   1.60  Df = 345.1  -79.6 ps  S =  18.7 ps  Cin =  0.9 ff  Cout =   4.7 ff  Cmax =  60.3 ff  G =  521  
+ABC: Path  6 --    1312 : 4    3 NAND4_X1  A =   1.33  Df = 384.0  -90.7 ps  S =  26.5 ps  Cin =  1.6 ff  Cout =   5.7 ff  Cmax =  56.0 ff  G =  338  
+ABC: Path  7 --    1322 : 4    4 NOR4_X1   A =   1.33  Df = 479.8 -167.2 ps  S =  80.7 ps  Cin =  1.6 ff  Cout =   5.7 ff  Cmax =  10.5 ff  G =  353  
+ABC: Path  8 --    1333 : 4    4 AND4_X1   A =   1.60  Df = 565.9 -212.6 ps  S =  21.5 ps  Cin =  0.9 ff  Cout =   5.6 ff  Cmax =  60.3 ff  G =  619  
+ABC: Path  9 --    1342 : 4    3 AND4_X1   A =   1.60  Df = 630.3 -237.8 ps  S =  18.7 ps  Cin =  0.9 ff  Cout =   4.7 ff  Cmax =  60.3 ff  G =  521  
+ABC: Path 10 --    1351 : 4    3 NAND4_X1  A =   1.33  Df = 669.1 -248.8 ps  S =  26.5 ps  Cin =  1.6 ff  Cout =   5.7 ff  Cmax =  56.0 ff  G =  338  
+ABC: Path 1+ write_blif <abc-temp-dir>/output.blif 
+ABC: 1 --    1361 : 4    5 NOR4_X1   A =   1.33  Df = 796.2 -352.4 ps  S = 108.6 ps  Cin =  1.6 ff  Cout =   8.7 ff  Cmax =  10.5 ff  G =  540  
+ABC: Path 12 --    1372 : 4    2 NAND4_X1  A =   1.33  Df = 851.1 -381.9 ps  S =  38.7 ps  Cin =  1.6 ff  Cout =   3.9 ff  Cmax =  56.0 ff  G =  239  
+ABC: Path 13 --    1376 : 2    4 NOR2_X1   A =   0.80  Df = 914.8 -426.2 ps  S =  40.2 ps  Cin =  1.6 ff  Cout =   6.9 ff  Cmax =  26.7 ff  G =  433  
+ABC: Path 14 --    1385 : 4    1 NAND4_X1  A =   1.33  Df = 950.0 -441.7 ps  S =  21.4 ps  Cin =  1.6 ff  Cout =   2.2 ff  Cmax =  56.0 ff  G =  139  
+ABC: Path 15 --    1387 : 2    1 XNOR2_X1  A =   1.60  Df =1001.5 -445.4 ps  S =  34.2 ps  Cin =  2.3 ff  Cout =   5.0 ff  Cmax =  26.0 ff  G =  215  
+ABC: Start-point = pi0 (\dc [1]).  End-point = po134 (\handoff_pc [31]).
+ABC: abc 08> echo "ABC_DONE"
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       29
+ABC RESULTS:           AND3_X1 cells:        4
+ABC RESULTS:           AND4_X1 cells:        3
+ABC RESULTS:         AOI211_X1 cells:       35
+ABC RESULTS:          AOI21_X1 cells:       89
+ABC RESULTS:         AOI221_X1 cells:       26
+ABC RESULTS:          AOI22_X1 cells:       30
+ABC RESULTS:            BUF_X1 cells:      101
+ABC RESULTS:         CLKBUF_X1 cells:       20
+ABC RESULTS:            INV_X1 cells:       32
+ABC RESULTS:           MUX2_X1 cells:      502
+ABC RESULTS:          NAND2_X1 cells:       78
+ABC RESULTS:          NAND3_X1 cells:        9
+ABC RESULTS:          NAND4_X1 cells:        4
+ABC RESULTS:           NOR2_X1 cells:       47
+ABC RESULTS:           NOR3_X1 cells:        5
+ABC RESULTS:           NOR4_X1 cells:        2
+ABC RESULTS:         OAI211_X1 cells:       25
+ABC RESULTS:          OAI21_X1 cells:       68
+ABC RESULTS:         OAI221_X1 cells:       12
+ABC RESULTS:          OAI22_X1 cells:       18
+ABC RESULTS:          OAI33_X1 cells:        7
+ABC RESULTS:            OR2_X1 cells:        9
+ABC RESULTS:            OR3_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:       17
+ABC RESULTS:           XOR2_X1 cells:       13
+ABC RESULTS:        internal signals:     1128
+ABC RESULTS:           input signals:      802
+ABC RESULTS:          output signals:      341
+Removing temp directory.
+Removing global temp directory.
+
+6. Printing statistics.
+
+=== frontend_slice ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3538        - wires
+     5068        - wire bits
+       63        - public wires
+     1591        - public wire bits
+       27        - ports
+      724        - port bits
+     1393 2.59E+03 cells
+       29   30.856   AND2_X1
+        4     5.32   AND3_X1
+        3    4.788   AND4_X1
+       35    46.55   AOI211_X1
+       89   94.696   AOI21_X1
+       26   41.496   AOI221_X1
+       30     39.9   AOI22_X1
+      101   80.598   BUF_X1
+       20    15.96   CLKBUF_X1
+      206  931.532   DFF_X1
+       32   17.024   INV_X1
+      502  934.724   MUX2_X1
+       78   62.244   NAND2_X1
+        9    9.576   NAND3_X1
+        4     5.32   NAND4_X1
+       47   37.506   NOR2_X1
+        5     5.32   NOR3_X1
+        2     2.66   NOR4_X1
+       25    33.25   OAI211_X1
+       68   72.352   OAI21_X1
+       12   19.152   OAI221_X1
+       18    23.94   OAI22_X1
+        7   13.034   OAI33_X1
+        9    9.576   OR2_X1
+        2     2.66   OR3_X1
+       17   27.132   XNOR2_X1
+       13   20.748   XOR2_X1
+
+   Chip area for module '\frontend_slice': 2587.914000
+     of which used for sequential elements: 931.532000 (36.00%)
+
+7. Executing Verilog backend.
+
+7.1. Executing BMUXMAP pass.
+
+7.2. Executing DEMUXMAP pass.
+Dumping module `\frontend_slice'.
+
+8. Executing JSON backend.
+
+End of script. Logfile hash: 3c476e0304, CPU: user 0.52s system 0.03s, MEM: 65.25 MB peak
+Yosys 0.57+157 (git sha1 b9dc57841, g++ 11.4.0-1ubuntu1~22.04.2 -fPIC -O3)
+Time spent: 38% 2x abc (0 sec), 10% 30x opt_expr (0 sec), ...

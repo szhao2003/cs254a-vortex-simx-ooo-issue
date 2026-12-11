@@ -1,0 +1,375 @@
+workload,cores,warps,input,issue_width,fetch_width,depth,cycles,instrs,source,variant,kind,capacity,area_um2,slack_ns,meets_2ns,source_csv,cycle_reduction_pct,replicated_window_area_per_core_um2,pareto_feasible_2ns
+memory_probe,1,4,2048,1,1,2,27395,11456,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.5228948037328879,5732.832,True
+memory_probe,1,4,2048,1,1,1,27539,11456,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+memory_probe,1,4,2048,1,1,5,27395,11456,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.5228948037328879,9064.216,False
+memory_probe,1,4,2048,1,1,3,27395,11456,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.5228948037328879,6532.96,False
+memory_probe,1,4,2048,1,1,4,27395,11456,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.5228948037328879,7704.424,False
+memory_probe,1,4,2048,1,1,5,27395,11456,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.5228948037328879,7736.344,False
+memory_probe,1,4,2048,1,1,2,27395,11456,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.5228948037328879,7496.944,False
+memory_probe,1,4,2048,1,1,3,27395,11456,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.5228948037328879,7650.16,False
+memory_probe,1,4,2048,1,1,4,27395,11456,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.5228948037328879,7819.336,False
+memory_probe,1,4,2048,1,1,1,27539,11456,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+memory_probe,1,4,2048,1,1,5,27395,11456,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.5228948037328879,8971.648,False
+memory_probe,4,4,2048,1,1,2,13933,11472,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.7338273012254204,5732.832,True
+memory_probe,4,4,2048,1,1,1,14036,11472,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+memory_probe,4,4,2048,1,1,5,13933,11472,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.7338273012254204,9064.216,False
+memory_probe,4,4,2048,1,1,3,13933,11472,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.7338273012254204,6532.96,False
+memory_probe,4,4,2048,1,1,4,13933,11472,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.7338273012254204,7704.424,False
+memory_probe,4,4,2048,1,1,5,13933,11472,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.7338273012254204,7736.344,False
+memory_probe,4,4,2048,1,1,2,13933,11472,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.7338273012254204,7496.944,False
+memory_probe,4,4,2048,1,1,3,13933,11472,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.7338273012254204,7650.16,False
+memory_probe,4,4,2048,1,1,4,13933,11472,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.7338273012254204,7819.336,False
+memory_probe,4,4,2048,1,1,1,14036,11472,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+memory_probe,4,4,2048,1,1,5,13933,11472,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.7338273012254204,8971.648,False
+multikernel,1,4,256,1,1,2,44510,15968,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.1906043278394439,5732.832,True
+multikernel,1,4,256,1,1,1,44595,15968,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+multikernel,1,4,256,1,1,5,44510,15968,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.1906043278394439,9064.216,False
+multikernel,1,4,256,1,1,3,44510,15968,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.1906043278394439,6532.96,False
+multikernel,1,4,256,1,1,4,44510,15968,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.1906043278394439,7704.424,False
+multikernel,1,4,256,1,1,5,44510,15968,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.1906043278394439,7736.344,False
+multikernel,1,4,256,1,1,2,44510,15968,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.1906043278394439,7496.944,False
+multikernel,1,4,256,1,1,3,44510,15968,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.1906043278394439,7650.16,False
+multikernel,1,4,256,1,1,4,44510,15968,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.1906043278394439,7819.336,False
+multikernel,1,4,256,1,1,1,44595,15968,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+multikernel,1,4,256,1,1,5,44510,15968,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.1906043278394439,8971.648,False
+multikernel,4,4,256,1,1,2,19741,20864,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.19212295869356388,5732.832,True
+multikernel,4,4,256,1,1,1,19779,20864,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+multikernel,4,4,256,1,1,5,19741,20864,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.19212295869356388,9064.216,False
+multikernel,4,4,256,1,1,3,19741,20864,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.19212295869356388,6532.96,False
+multikernel,4,4,256,1,1,4,19741,20864,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.19212295869356388,7704.424,False
+multikernel,4,4,256,1,1,5,19741,20864,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.19212295869356388,7736.344,False
+multikernel,4,4,256,1,1,2,19741,20864,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.19212295869356388,7496.944,False
+multikernel,4,4,256,1,1,3,19741,20864,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.19212295869356388,7650.16,False
+multikernel,4,4,256,1,1,4,19741,20864,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.19212295869356388,7819.336,False
+multikernel,4,4,256,1,1,1,19779,20864,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+multikernel,4,4,256,1,1,5,19741,20864,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.19212295869356388,8971.648,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,2,12960,341,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.06939625260235947,5732.832,True
+native_chase,1,4,-b65536 -i256 -w0,1,1,1,12969,341,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,5,12960,341,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.06939625260235947,9064.216,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,3,12960,341,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.06939625260235947,6532.96,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,4,12960,341,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.06939625260235947,7704.424,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,5,12960,341,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.06939625260235947,7736.344,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,2,12960,341,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06939625260235947,7496.944,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,3,12960,341,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06939625260235947,7650.16,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,4,12960,341,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06939625260235947,7819.336,False
+native_chase,1,4,-b65536 -i256 -w0,1,1,1,12969,341,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_chase,1,4,-b65536 -i256 -w0,1,1,5,12960,341,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.06939625260235947,8971.648,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,2,13480,341,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.06672103195196086,5732.832,True
+native_chase,4,4,-b65536 -i256 -w0,1,1,1,13489,341,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,5,13480,341,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.06672103195196086,9064.216,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,3,13480,341,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.06672103195196086,6532.96,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,4,13480,341,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.06672103195196086,7704.424,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,5,13480,341,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.06672103195196086,7736.344,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,2,13480,341,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06672103195196086,7496.944,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,3,13480,341,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06672103195196086,7650.16,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,4,13480,341,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.06672103195196086,7819.336,False
+native_chase,4,4,-b65536 -i256 -w0,1,1,1,13489,341,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_chase,4,4,-b65536 -i256 -w0,1,1,5,13480,341,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.06672103195196086,8971.648,False
+native_sgemv,1,4,-m64 -n64,1,1,2,12851,4688,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+native_sgemv,1,4,-m64 -n64,1,1,1,12851,4688,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_sgemv,1,4,-m64 -n64,1,1,5,12851,4688,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+native_sgemv,1,4,-m64 -n64,1,1,3,12851,4688,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+native_sgemv,1,4,-m64 -n64,1,1,4,12851,4688,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+native_sgemv,1,4,-m64 -n64,1,1,5,12851,4688,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+native_sgemv,1,4,-m64 -n64,1,1,2,12851,4688,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+native_sgemv,1,4,-m64 -n64,1,1,3,12851,4688,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+native_sgemv,1,4,-m64 -n64,1,1,4,12851,4688,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+native_sgemv,1,4,-m64 -n64,1,1,1,12851,4688,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_sgemv,1,4,-m64 -n64,1,1,5,12851,4688,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+native_sgemv,4,4,-m64 -n64,1,1,2,3683,4736,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+native_sgemv,4,4,-m64 -n64,1,1,1,3683,4736,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_sgemv,4,4,-m64 -n64,1,1,5,3683,4736,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+native_sgemv,4,4,-m64 -n64,1,1,3,3683,4736,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+native_sgemv,4,4,-m64 -n64,1,1,4,3683,4736,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+native_sgemv,4,4,-m64 -n64,1,1,5,3683,4736,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+native_sgemv,4,4,-m64 -n64,1,1,2,3683,4736,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+native_sgemv,4,4,-m64 -n64,1,1,3,3683,4736,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+native_sgemv,4,4,-m64 -n64,1,1,4,3683,4736,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+native_sgemv,4,4,-m64 -n64,1,1,1,3683,4736,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_sgemv,4,4,-m64 -n64,1,1,5,3683,4736,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+native_sort,1,4,256 total elements,1,1,2,446973,181776,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+native_sort,1,4,256 total elements,1,1,1,446973,181776,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_sort,1,4,256 total elements,1,1,5,446976,181776,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.0006711814807605829,9064.216,False
+native_sort,1,4,256 total elements,1,1,3,446980,181776,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.0015660901217746934,6532.96,False
+native_sort,1,4,256 total elements,1,1,4,446976,181776,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-0.0006711814807605829,7704.424,False
+native_sort,1,4,256 total elements,1,1,5,446976,181776,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.0006711814807605829,7736.344,False
+native_sort,1,4,256 total elements,1,1,2,446973,181776,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+native_sort,1,4,256 total elements,1,1,3,446980,181776,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.0015660901217746934,7650.16,False
+native_sort,1,4,256 total elements,1,1,4,446976,181776,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.0006711814807605829,7819.336,False
+native_sort,1,4,256 total elements,1,1,1,446973,181776,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_sort,1,4,256 total elements,1,1,5,446976,181776,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.0006711814807605829,8971.648,False
+native_sort,4,4,256 total elements,1,1,2,112152,181824,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+native_sort,4,4,256 total elements,1,1,1,112152,181824,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_sort,4,4,256 total elements,1,1,5,112168,181824,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.014266352806904914,9064.216,False
+native_sort,4,4,256 total elements,1,1,3,112157,181824,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.004458235252157786,6532.96,False
+native_sort,4,4,256 total elements,1,1,4,112168,181824,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-0.014266352806904914,7704.424,False
+native_sort,4,4,256 total elements,1,1,5,112168,181824,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.014266352806904914,7736.344,False
+native_sort,4,4,256 total elements,1,1,2,112152,181824,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+native_sort,4,4,256 total elements,1,1,3,112157,181824,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.004458235252157786,7650.16,False
+native_sort,4,4,256 total elements,1,1,4,112168,181824,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.014266352806904914,7819.336,False
+native_sort,4,4,256 total elements,1,1,1,112152,181824,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_sort,4,4,256 total elements,1,1,5,112168,181824,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.014266352806904914,8971.648,False
+native_stencil3d,1,4,-n8,1,1,2,65204,27792,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0030672024046866854,5732.832,True
+native_stencil3d,1,4,-n8,1,1,1,65206,27792,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_stencil3d,1,4,-n8,1,1,5,65204,27792,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0030672024046866854,9064.216,False
+native_stencil3d,1,4,-n8,1,1,3,65204,27792,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0030672024046866854,6532.96,False
+native_stencil3d,1,4,-n8,1,1,4,65204,27792,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0030672024046866854,7704.424,False
+native_stencil3d,1,4,-n8,1,1,5,65204,27792,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0030672024046866854,7736.344,False
+native_stencil3d,1,4,-n8,1,1,2,65204,27792,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0030672024046866854,7496.944,False
+native_stencil3d,1,4,-n8,1,1,3,65204,27792,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0030672024046866854,7650.16,False
+native_stencil3d,1,4,-n8,1,1,4,65204,27792,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0030672024046866854,7819.336,False
+native_stencil3d,1,4,-n8,1,1,1,65206,27792,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_stencil3d,1,4,-n8,1,1,5,65204,27792,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0030672024046866854,8971.648,False
+native_stencil3d,4,4,-n8,1,1,2,16842,27840,round2 measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+native_stencil3d,4,4,-n8,1,1,1,16842,27840,round2 measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+native_stencil3d,4,4,-n8,1,1,5,16842,27840,round2 measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+native_stencil3d,4,4,-n8,1,1,3,16842,27840,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+native_stencil3d,4,4,-n8,1,1,4,16842,27840,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+native_stencil3d,4,4,-n8,1,1,5,16842,27840,round2 measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+native_stencil3d,4,4,-n8,1,1,2,16842,27840,round2 measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+native_stencil3d,4,4,-n8,1,1,3,16842,27840,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+native_stencil3d,4,4,-n8,1,1,4,16842,27840,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+native_stencil3d,4,4,-n8,1,1,1,16842,27840,round2 measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+native_stencil3d,4,4,-n8,1,1,5,16842,27840,round2 measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+opencl_sgemm,1,32,32,2,2,2,209863,300640,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-0.07963909659697849,45862.656,False
+opencl_sgemm,1,32,32,2,2,1,209696,300640,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm,1,32,32,2,2,5,209904,300640,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.09919121013276362,72513.728,False
+opencl_sgemm,1,32,32,2,2,3,209785,300640,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.04244239279719213,52263.68,False
+opencl_sgemm,1,32,32,2,2,4,209687,300640,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.00429192736151381,61635.392,True
+opencl_sgemm,1,32,32,2,2,5,209904,300640,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.09919121013276362,61890.752,False
+opencl_sgemm,1,32,32,2,2,2,209863,300640,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.07963909659697849,59975.552,False
+opencl_sgemm,1,32,32,2,2,3,209785,300640,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.04244239279719213,61201.28,False
+opencl_sgemm,1,32,32,2,2,4,209687,300640,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.00429192736151381,62554.688,False
+opencl_sgemm,1,32,32,2,2,1,209696,300640,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm,1,32,32,2,2,5,209904,300640,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.09919121013276362,71773.184,False
+opencl_sgemm,4,32,32,2,2,2,76136,311680,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-0.7169881207503241,45862.656,False
+opencl_sgemm,4,32,32,2,2,1,75594,311680,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm,4,32,32,2,2,5,72760,311680,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,3.7489747863587057,72513.728,False
+opencl_sgemm,4,32,32,2,2,3,80061,311680,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-5.90919914278911,52263.68,False
+opencl_sgemm,4,32,32,2,2,4,78219,311680,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-3.472497817287086,61635.392,False
+opencl_sgemm,4,32,32,2,2,5,72760,311680,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,3.7489747863587057,61890.752,True
+opencl_sgemm,4,32,32,2,2,2,76136,311680,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.7169881207503241,59975.552,False
+opencl_sgemm,4,32,32,2,2,3,80061,311680,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-5.90919914278911,61201.28,False
+opencl_sgemm,4,32,32,2,2,4,78219,311680,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-3.472497817287086,62554.688,False
+opencl_sgemm,4,32,32,2,2,1,75594,311680,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm,4,32,32,2,2,5,72760,311680,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,3.7489747863587057,71773.184,False
+opencl_sgemm2,1,4,16,1,1,2,55923,19788,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+opencl_sgemm2,1,4,16,1,1,1,55923,19788,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+opencl_sgemm2,1,4,16,1,1,5,55923,19788,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+opencl_sgemm2,1,4,16,1,1,3,55923,19788,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+opencl_sgemm2,1,4,16,1,1,4,55923,19788,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+opencl_sgemm2,1,4,16,1,1,5,55923,19788,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+opencl_sgemm2,1,4,16,1,1,2,55923,19788,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+opencl_sgemm2,1,4,16,1,1,3,55923,19788,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+opencl_sgemm2,1,4,16,1,1,4,55923,19788,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+opencl_sgemm2,1,4,16,1,1,1,55923,19788,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+opencl_sgemm2,1,4,16,1,1,5,55923,19788,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+opencl_sgemm2,1,4,32,1,1,2,365268,128972,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+opencl_sgemm2,1,4,32,1,1,1,365268,128972,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+opencl_sgemm2,1,4,32,1,1,5,365268,128972,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+opencl_sgemm2,1,4,32,1,1,3,365268,128972,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+opencl_sgemm2,1,4,32,1,1,4,365268,128972,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+opencl_sgemm2,1,4,32,1,1,5,365268,128972,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+opencl_sgemm2,1,4,32,1,1,2,365268,128972,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+opencl_sgemm2,1,4,32,1,1,3,365268,128972,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+opencl_sgemm2,1,4,32,1,1,4,365268,128972,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+opencl_sgemm2,1,4,32,1,1,1,365268,128972,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+opencl_sgemm2,1,4,32,1,1,5,365268,128972,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+opencl_sgemm2,1,8,16,1,1,2,36472,20248,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-0.6818495514147688,11465.664,False
+opencl_sgemm2,1,8,16,1,1,1,36225,20248,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,10408.048,False
+opencl_sgemm2,1,8,16,1,1,5,36643,20248,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-1.1538992408557627,18128.432,False
+opencl_sgemm2,1,8,16,1,1,3,36576,20248,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.968944099378882,13065.92,False
+opencl_sgemm2,1,8,16,1,1,4,36643,20248,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-1.1538992408557627,15408.848,False
+opencl_sgemm2,1,8,16,1,1,5,36643,20248,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-1.1538992408557627,15472.688,False
+opencl_sgemm2,1,8,16,1,1,2,36472,20248,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.6818495514147688,14993.888,False
+opencl_sgemm2,1,8,16,1,1,3,36576,20248,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.968944099378882,15300.32,False
+opencl_sgemm2,1,8,16,1,1,4,36643,20248,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-1.1538992408557627,15638.672,False
+opencl_sgemm2,1,8,16,1,1,1,36225,20248,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,10346.336,True
+opencl_sgemm2,1,8,16,1,1,5,36643,20248,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-1.1538992408557627,17943.296,False
+opencl_sgemm2,1,8,32,1,1,2,230290,129432,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.11277380177835611,11465.664,True
+opencl_sgemm2,1,8,32,1,1,1,230550,129432,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,10408.048,False
+opencl_sgemm2,1,8,32,1,1,5,229904,129432,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.2801995228800694,18128.432,False
+opencl_sgemm2,1,8,32,1,1,3,228974,129432,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.6835827369334201,13065.92,False
+opencl_sgemm2,1,8,32,1,1,4,229904,129432,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.2801995228800694,15408.848,False
+opencl_sgemm2,1,8,32,1,1,5,229904,129432,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.2801995228800694,15472.688,False
+opencl_sgemm2,1,8,32,1,1,2,230290,129432,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.11277380177835611,14993.888,False
+opencl_sgemm2,1,8,32,1,1,3,228974,129432,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.6835827369334201,15300.32,True
+opencl_sgemm2,1,8,32,1,1,4,229904,129432,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.2801995228800694,15638.672,False
+opencl_sgemm2,1,8,32,1,1,1,230550,129432,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,10346.336,True
+opencl_sgemm2,1,8,32,1,1,5,229904,129432,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.2801995228800694,17943.296,False
+opencl_sgemm2,1,32,16,1,1,2,30719,23008,round2 fixed-width measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.9416013672567799,45862.656,True
+opencl_sgemm2,1,32,16,1,1,1,31011,23008,round2 fixed-width measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,1,32,16,1,1,5,31005,23008,round2 fixed-width measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.019347973299796845,72513.728,False
+opencl_sgemm2,1,32,16,1,1,3,30598,23008,round2 fixed-width measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,1.3317854954693495,52263.68,False
+opencl_sgemm2,1,32,16,1,1,4,31005,23008,round2 fixed-width measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.019347973299796845,61635.392,False
+opencl_sgemm2,1,32,16,1,1,5,31005,23008,round2 fixed-width measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.019347973299796845,61890.752,False
+opencl_sgemm2,1,32,16,1,1,2,30719,23008,round2 fixed-width measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.9416013672567799,59975.552,False
+opencl_sgemm2,1,32,16,1,1,3,30598,23008,round2 fixed-width measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,1.3317854954693495,61201.28,True
+opencl_sgemm2,1,32,16,1,1,4,31005,23008,round2 fixed-width measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.019347973299796845,62554.688,False
+opencl_sgemm2,1,32,16,1,1,1,31011,23008,round2 fixed-width measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,1,32,16,1,1,5,31005,23008,round2 fixed-width measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.019347973299796845,71773.184,False
+opencl_sgemm2,1,32,16,2,2,2,18318,23008,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,1.8117495711835334,45862.656,True
+opencl_sgemm2,1,32,16,2,2,1,18656,23008,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,1,32,16,2,2,5,18816,23008,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.8576329331046312,72513.728,False
+opencl_sgemm2,1,32,16,2,2,3,18750,23008,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.5038593481989708,52263.68,False
+opencl_sgemm2,1,32,16,2,2,4,18816,23008,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-0.8576329331046312,61635.392,False
+opencl_sgemm2,1,32,16,2,2,5,18816,23008,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.8576329331046312,61890.752,False
+opencl_sgemm2,1,32,16,2,2,2,18318,23008,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,1.8117495711835334,59975.552,False
+opencl_sgemm2,1,32,16,2,2,3,18750,23008,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.5038593481989708,61201.28,False
+opencl_sgemm2,1,32,16,2,2,4,18816,23008,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.8576329331046312,62554.688,False
+opencl_sgemm2,1,32,16,2,2,1,18656,23008,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,1,32,16,2,2,5,18816,23008,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.8576329331046312,71773.184,False
+opencl_sgemm2,1,32,32,1,1,2,165765,132192,round2 fixed-width measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-0.38211391960468466,45862.656,False
+opencl_sgemm2,1,32,32,1,1,1,165134,132192,round2 fixed-width measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,1,32,32,1,1,5,166085,132192,round2 fixed-width measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.5758959390555549,72513.728,False
+opencl_sgemm2,1,32,32,1,1,3,165451,132192,round2 fixed-width measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.1919653130185183,52263.68,False
+opencl_sgemm2,1,32,32,1,1,4,166085,132192,round2 fixed-width measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-0.5758959390555549,61635.392,False
+opencl_sgemm2,1,32,32,1,1,5,166085,132192,round2 fixed-width measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.5758959390555549,61890.752,False
+opencl_sgemm2,1,32,32,1,1,2,165765,132192,round2 fixed-width measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.38211391960468466,59975.552,False
+opencl_sgemm2,1,32,32,1,1,3,165451,132192,round2 fixed-width measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.1919653130185183,61201.28,False
+opencl_sgemm2,1,32,32,1,1,4,166085,132192,round2 fixed-width measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.5758959390555549,62554.688,False
+opencl_sgemm2,1,32,32,1,1,1,165134,132192,round2 fixed-width measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,1,32,32,1,1,5,166085,132192,round2 fixed-width measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.5758959390555549,71773.184,False
+opencl_sgemm2,1,32,32,2,2,2,112123,132192,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,1.673229209600898,45862.656,True
+opencl_sgemm2,1,32,32,2,2,1,114031,132192,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,1,32,32,2,2,5,110299,132192,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,3.2727942401627628,72513.728,False
+opencl_sgemm2,1,32,32,2,2,3,111882,132192,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,1.884575247081934,52263.68,False
+opencl_sgemm2,1,32,32,2,2,4,110299,132192,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,3.2727942401627628,61635.392,True
+opencl_sgemm2,1,32,32,2,2,5,110299,132192,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,3.2727942401627628,61890.752,False
+opencl_sgemm2,1,32,32,2,2,2,112123,132192,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,1.673229209600898,59975.552,False
+opencl_sgemm2,1,32,32,2,2,3,111882,132192,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,1.884575247081934,61201.28,True
+opencl_sgemm2,1,32,32,2,2,4,110299,132192,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,3.2727942401627628,62554.688,False
+opencl_sgemm2,1,32,32,2,2,1,114031,132192,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,1,32,32,2,2,5,110299,132192,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,3.2727942401627628,71773.184,False
+opencl_sgemm2,4,4,16,1,1,2,17697,21168,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+opencl_sgemm2,4,4,16,1,1,1,17697,21168,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+opencl_sgemm2,4,4,16,1,1,5,17697,21168,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+opencl_sgemm2,4,4,16,1,1,3,17697,21168,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+opencl_sgemm2,4,4,16,1,1,4,17697,21168,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+opencl_sgemm2,4,4,16,1,1,5,17697,21168,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+opencl_sgemm2,4,4,16,1,1,2,17697,21168,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+opencl_sgemm2,4,4,16,1,1,3,17697,21168,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+opencl_sgemm2,4,4,16,1,1,4,17697,21168,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+opencl_sgemm2,4,4,16,1,1,1,17697,21168,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+opencl_sgemm2,4,4,16,1,1,5,17697,21168,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+opencl_sgemm2,4,4,32,1,1,2,96381,130352,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+opencl_sgemm2,4,4,32,1,1,1,96381,130352,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+opencl_sgemm2,4,4,32,1,1,5,96381,130352,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+opencl_sgemm2,4,4,32,1,1,3,96381,130352,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+opencl_sgemm2,4,4,32,1,1,4,96381,130352,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+opencl_sgemm2,4,4,32,1,1,5,96381,130352,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+opencl_sgemm2,4,4,32,1,1,2,96381,130352,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+opencl_sgemm2,4,4,32,1,1,3,96381,130352,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+opencl_sgemm2,4,4,32,1,1,4,96381,130352,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+opencl_sgemm2,4,4,32,1,1,1,96381,130352,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+opencl_sgemm2,4,4,32,1,1,5,96381,130352,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+opencl_sgemm2,4,8,16,1,1,2,14128,23008,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-3.981747258408773,11465.664,False
+opencl_sgemm2,4,8,16,1,1,1,13587,23008,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,10408.048,False
+opencl_sgemm2,4,8,16,1,1,5,14231,23008,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-4.739824832560536,18128.432,False
+opencl_sgemm2,4,8,16,1,1,3,14231,23008,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-4.739824832560536,13065.92,False
+opencl_sgemm2,4,8,16,1,1,4,14231,23008,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-4.739824832560536,15408.848,False
+opencl_sgemm2,4,8,16,1,1,5,14231,23008,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-4.739824832560536,15472.688,False
+opencl_sgemm2,4,8,16,1,1,2,14128,23008,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-3.981747258408773,14993.888,False
+opencl_sgemm2,4,8,16,1,1,3,14231,23008,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-4.739824832560536,15300.32,False
+opencl_sgemm2,4,8,16,1,1,4,14231,23008,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-4.739824832560536,15638.672,False
+opencl_sgemm2,4,8,16,1,1,1,13587,23008,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,10346.336,True
+opencl_sgemm2,4,8,16,1,1,5,14231,23008,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-4.739824832560536,17943.296,False
+opencl_sgemm2,4,8,32,1,1,2,69816,132192,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,3.5916980819420856,11465.664,True
+opencl_sgemm2,4,8,32,1,1,1,72417,132192,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,10408.048,False
+opencl_sgemm2,4,8,32,1,1,5,68099,132192,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,5.962688319041109,18128.432,False
+opencl_sgemm2,4,8,32,1,1,3,68511,132192,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,5.393761133435519,13065.92,False
+opencl_sgemm2,4,8,32,1,1,4,68099,132192,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,5.962688319041109,15408.848,True
+opencl_sgemm2,4,8,32,1,1,5,68099,132192,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,5.962688319041109,15472.688,False
+opencl_sgemm2,4,8,32,1,1,2,69816,132192,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,3.5916980819420856,14993.888,False
+opencl_sgemm2,4,8,32,1,1,3,68511,132192,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,5.393761133435519,15300.32,True
+opencl_sgemm2,4,8,32,1,1,4,68099,132192,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,5.962688319041109,15638.672,False
+opencl_sgemm2,4,8,32,1,1,1,72417,132192,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,10346.336,True
+opencl_sgemm2,4,8,32,1,1,5,68099,132192,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,5.962688319041109,17943.296,False
+opencl_sgemm2,4,32,16,1,1,2,15798,26688,round2 fixed-width measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-0.630613414867189,45862.656,False
+opencl_sgemm2,4,32,16,1,1,1,15699,26688,round2 fixed-width measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,4,32,16,1,1,5,15786,26688,round2 fixed-width measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,-0.5541754251863176,72513.728,False
+opencl_sgemm2,4,32,16,1,1,3,15932,26688,round2 fixed-width measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-1.4841709663035862,52263.68,False
+opencl_sgemm2,4,32,16,1,1,4,15786,26688,round2 fixed-width measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,-0.5541754251863176,61635.392,False
+opencl_sgemm2,4,32,16,1,1,5,15786,26688,round2 fixed-width measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,-0.5541754251863176,61890.752,False
+opencl_sgemm2,4,32,16,1,1,2,15798,26688,round2 fixed-width measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.630613414867189,59975.552,False
+opencl_sgemm2,4,32,16,1,1,3,15932,26688,round2 fixed-width measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-1.4841709663035862,61201.28,False
+opencl_sgemm2,4,32,16,1,1,4,15786,26688,round2 fixed-width measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.5541754251863176,62554.688,False
+opencl_sgemm2,4,32,16,1,1,1,15699,26688,round2 fixed-width measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,4,32,16,1,1,5,15786,26688,round2 fixed-width measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,-0.5541754251863176,71773.184,False
+opencl_sgemm2,4,32,16,2,2,2,13079,26688,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,1.4467636199231406,45862.656,True
+opencl_sgemm2,4,32,16,2,2,1,13271,26688,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,4,32,16,2,2,5,12593,26688,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,5.108884032853591,72513.728,False
+opencl_sgemm2,4,32,16,2,2,3,13199,26688,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.5425363574711778,52263.68,False
+opencl_sgemm2,4,32,16,2,2,4,12593,26688,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,5.108884032853591,61635.392,True
+opencl_sgemm2,4,32,16,2,2,5,12593,26688,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,5.108884032853591,61890.752,False
+opencl_sgemm2,4,32,16,2,2,2,13079,26688,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,1.4467636199231406,59975.552,False
+opencl_sgemm2,4,32,16,2,2,3,13199,26688,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.5425363574711778,61201.28,False
+opencl_sgemm2,4,32,16,2,2,4,12593,26688,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,5.108884032853591,62554.688,False
+opencl_sgemm2,4,32,16,2,2,1,13271,26688,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,4,32,16,2,2,5,12593,26688,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,5.108884032853591,71773.184,False
+opencl_sgemm2,4,32,32,1,1,2,65360,143232,round2 fixed-width measured,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,1.7024604463694881,45862.656,True
+opencl_sgemm2,4,32,32,1,1,1,66492,143232,round2 fixed-width measured,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,4,32,32,1,1,5,65924,143232,round2 fixed-width measured,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.8542381038320399,72513.728,False
+opencl_sgemm2,4,32,32,1,1,3,67156,143232,round2 fixed-width measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,-0.9986163749022439,52263.68,False
+opencl_sgemm2,4,32,32,1,1,4,65924,143232,round2 fixed-width measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.8542381038320399,61635.392,False
+opencl_sgemm2,4,32,32,1,1,5,65924,143232,round2 fixed-width measured,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.8542381038320399,61890.752,False
+opencl_sgemm2,4,32,32,1,1,2,65360,143232,round2 fixed-width measured,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,1.7024604463694881,59975.552,False
+opencl_sgemm2,4,32,32,1,1,3,67156,143232,round2 fixed-width measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,-0.9986163749022439,61201.28,False
+opencl_sgemm2,4,32,32,1,1,4,65924,143232,round2 fixed-width measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.8542381038320399,62554.688,False
+opencl_sgemm2,4,32,32,1,1,1,66492,143232,round2 fixed-width measured,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,4,32,32,1,1,5,65924,143232,round2 fixed-width measured,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.8542381038320399,71773.184,False
+opencl_sgemm2,4,32,32,2,2,2,52773,143232,round1 SGEMM2 factorial,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,2.181649675625579,45862.656,True
+opencl_sgemm2,4,32,32,2,2,1,53950,143232,round1 SGEMM2 factorial,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm2,4,32,32,2,2,5,52155,143232,round1 SGEMM2 factorial,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,3.3271547729379054,72513.728,False
+opencl_sgemm2,4,32,32,2,2,3,53153,143232,round2 measured,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,1.4772937905468027,52263.68,False
+opencl_sgemm2,4,32,32,2,2,4,53021,143232,round2 measured,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,1.721964782205746,61635.392,False
+opencl_sgemm2,4,32,32,2,2,5,52155,143232,round1 SGEMM2 factorial,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,3.3271547729379054,61890.752,True
+opencl_sgemm2,4,32,32,2,2,2,52773,143232,round1 SGEMM2 factorial,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,2.181649675625579,59975.552,False
+opencl_sgemm2,4,32,32,2,2,3,53153,143232,round2 measured,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,1.4772937905468027,61201.28,False
+opencl_sgemm2,4,32,32,2,2,4,53021,143232,round2 measured,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,1.721964782205746,62554.688,False
+opencl_sgemm2,4,32,32,2,2,1,53950,143232,round1 SGEMM2 factorial,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm2,4,32,32,2,2,5,52155,143232,round1 SGEMM2 factorial,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,3.3271547729379054,71773.184,False
+opencl_sgemm3,1,32,16,2,2,2,25981,34208,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,1.100114198705748,45862.656,True
+opencl_sgemm3,1,32,16,2,2,1,26270,34208,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm3,1,32,16,2,2,5,26130,34208,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.5329272934906738,72513.728,False
+opencl_sgemm3,1,32,16,2,2,3,26220,34208,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.1903311762466692,52263.68,False
+opencl_sgemm3,1,32,16,2,2,4,26130,34208,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.5329272934906738,61635.392,False
+opencl_sgemm3,1,32,16,2,2,5,26130,34208,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.5329272934906738,61890.752,False
+opencl_sgemm3,1,32,16,2,2,2,25981,34208,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,1.100114198705748,59975.552,False
+opencl_sgemm3,1,32,16,2,2,3,26220,34208,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.1903311762466692,61201.28,False
+opencl_sgemm3,1,32,16,2,2,4,26130,34208,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.5329272934906738,62554.688,False
+opencl_sgemm3,1,32,16,2,2,1,26270,34208,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm3,1,32,16,2,2,5,26130,34208,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.5329272934906738,71773.184,False
+opencl_sgemm3,4,32,16,2,2,2,16259,37888,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,-3.087750443824499,45862.656,False
+opencl_sgemm3,4,32,16,2,2,1,15772,37888,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,41632.192,False
+opencl_sgemm3,4,32,16,2,2,5,15674,37888,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.6213542987572914,72513.728,False
+opencl_sgemm3,4,32,16,2,2,3,15739,37888,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.2092315495815369,52263.68,False
+opencl_sgemm3,4,32,16,2,2,4,15761,37888,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0697438498605123,61635.392,False
+opencl_sgemm3,4,32,16,2,2,5,15674,37888,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.6213542987572914,61890.752,True
+opencl_sgemm3,4,32,16,2,2,2,16259,37888,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,-3.087750443824499,59975.552,False
+opencl_sgemm3,4,32,16,2,2,3,15739,37888,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.2092315495815369,61201.28,True
+opencl_sgemm3,4,32,16,2,2,4,15761,37888,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0697438498605123,62554.688,False
+opencl_sgemm3,4,32,16,2,2,1,15772,37888,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,41385.344,True
+opencl_sgemm3,4,32,16,2,2,5,15674,37888,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.6213542987572914,71773.184,False
+regression_sgemm,1,4,16,1,1,2,18358,7504,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.0,5732.832,False
+regression_sgemm,1,4,16,1,1,1,18358,7504,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+regression_sgemm,1,4,16,1,1,5,18358,7504,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.0,9064.216,False
+regression_sgemm,1,4,16,1,1,3,18358,7504,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.0,6532.96,False
+regression_sgemm,1,4,16,1,1,4,18358,7504,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.0,7704.424,False
+regression_sgemm,1,4,16,1,1,5,18358,7504,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.0,7736.344,False
+regression_sgemm,1,4,16,1,1,2,18358,7504,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7496.944,False
+regression_sgemm,1,4,16,1,1,3,18358,7504,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7650.16,False
+regression_sgemm,1,4,16,1,1,4,18358,7504,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.0,7819.336,False
+regression_sgemm,1,4,16,1,1,1,18358,7504,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+regression_sgemm,1,4,16,1,1,5,18358,7504,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.0,8971.648,False
+regression_sgemm,4,4,16,1,1,2,4891,7552,round1 applications,direct_d2,direct,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv,0.16329863237395387,5732.832,True
+regression_sgemm,4,4,16,1,1,1,4899,7552,round1 applications,direct_inorder,direct,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv,0.0,5204.024,False
+regression_sgemm,4,4,16,1,1,5,4890,7552,round1 applications,direct_d5,direct,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv,0.1837109614206981,9064.216,False
+regression_sgemm,4,4,16,1,1,3,4889,7552,round1 applications,direct_d3,direct,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv,0.20412329046744235,6532.96,False
+regression_sgemm,4,4,16,1,1,4,4889,7552,round1 applications,direct_d4,direct,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv,0.20412329046744235,7704.424,False
+regression_sgemm,4,4,16,1,1,5,4890,7552,round1 applications,cached_d5,cached,5,1934.086,0.4233,True,results/rtl_cached/costs.csv,0.1837109614206981,7736.344,False
+regression_sgemm,4,4,16,1,1,2,4891,7552,round1 applications,cached_d2,cached,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv,0.16329863237395387,7496.944,False
+regression_sgemm,4,4,16,1,1,3,4889,7552,round1 applications,cached_d3,cached,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv,0.20412329046744235,7650.16,True
+regression_sgemm,4,4,16,1,1,4,4889,7552,round1 applications,cached_d4,cached,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv,0.20412329046744235,7819.336,False
+regression_sgemm,4,4,16,1,1,1,4899,7552,round1 applications,initial_style_inorder,initial_style,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv,0.0,5173.168,True
+regression_sgemm,4,4,16,1,1,5,4890,7552,round1 applications,initial_style_d5,initial_style,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv,0.1837109614206981,8971.648,False

@@ -1,0 +1,49 @@
+workload,args,cores,warps,buffer_slots,scan_depth,data_link_latency,policy,ooo,line_buffer,load_bypass,cross_fp,cycles,instrs,bypasses,load_bypasses,line_hits,log,kernel_sha256
+conv3,-n16,1,1,8,9,0,line_i,0,1,0,0,31368,5060,0,0,4675,results/focus/conv3-link0/line_i.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,0,line_alu,1,1,0,0,31368,5060,0,0,4675,results/focus/conv3-link0/line_alu.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,0,line_load,1,1,1,0,31368,5060,0,0,4675,results/focus/conv3-link0/line_load.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,0,line_load_fp,1,1,1,1,30001,5060,320,256,4675,results/focus/conv3-link0/line_load_fp.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+mstress,-n32,1,1,8,9,0,line_i,0,1,0,0,9975,1881,0,0,1719,results/focus/mstress-link0/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,0,line_alu,1,1,0,0,10004,1881,191,0,1719,results/focus/mstress-link0/line_alu.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,0,line_load,1,1,1,0,9597,1881,329,128,1719,results/focus/mstress-link0/line_load.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,0,line_load_fp,1,1,1,1,9597,1881,329,128,1719,results/focus/mstress-link0/line_load_fp.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled8,-n4 -x4 -y1,1,1,8,9,0,line_i,0,1,0,0,8343,1140,0,0,1035,results/focus/controlled8-link0/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,0,line_alu,1,1,0,0,8031,1140,208,0,1035,results/focus/controlled8-link0/line_alu.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,0,line_load,1,1,1,0,8031,1140,208,0,1035,results/focus/controlled8-link0/line_load.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,0,line_load_fp,1,1,1,1,8031,1140,208,0,1035,results/focus/controlled8-link0/line_load_fp.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled12,-n4 -x4 -y1,1,1,8,9,0,line_i,0,1,0,0,9847,1396,0,0,1291,results/focus/controlled12-link0/line_i.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,0,line_alu,1,1,0,0,9455,1396,240,0,1291,results/focus/controlled12-link0/line_alu.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,0,line_load,1,1,1,0,9455,1396,240,0,1291,results/focus/controlled12-link0/line_load.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,0,line_load_fp,1,1,1,1,9455,1396,240,0,1291,results/focus/controlled12-link0/line_load_fp.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+conv3,-n16,1,1,8,9,8,line_i,0,1,0,0,35336,5060,0,0,4675,results/focus/conv3-link8/line_i.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,8,line_alu,1,1,0,0,35336,5060,0,0,4675,results/focus/conv3-link8/line_alu.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,8,line_load,1,1,1,0,35336,5060,0,0,4675,results/focus/conv3-link8/line_load.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,8,line_load_fp,1,1,1,1,32715,5060,320,256,4675,results/focus/conv3-link8/line_load_fp.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+mstress,-n32,1,1,8,9,8,line_i,0,1,0,0,12039,1881,0,0,1719,results/focus/mstress-link8/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,8,line_alu,1,1,0,0,12069,1881,192,0,1719,results/focus/mstress-link8/line_alu.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,8,line_load,1,1,1,0,11631,1881,324,128,1719,results/focus/mstress-link8/line_load.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,8,line_load_fp,1,1,1,1,11631,1881,324,128,1719,results/focus/mstress-link8/line_load_fp.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled8,-n4 -x4 -y1,1,1,8,9,8,line_i,0,1,0,0,9495,1140,0,0,1035,results/focus/controlled8-link8/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,8,line_alu,1,1,0,0,9183,1140,256,0,1035,results/focus/controlled8-link8/line_alu.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,8,line_load,1,1,1,0,9183,1140,256,0,1035,results/focus/controlled8-link8/line_load.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,8,line_load_fp,1,1,1,1,9183,1140,256,0,1035,results/focus/controlled8-link8/line_load_fp.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled12,-n4 -x4 -y1,1,1,8,9,8,line_i,0,1,0,0,10999,1396,0,0,1291,results/focus/controlled12-link8/line_i.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,8,line_alu,1,1,0,0,10367,1396,360,0,1291,results/focus/controlled12-link8/line_alu.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,8,line_load,1,1,1,0,10367,1396,360,0,1291,results/focus/controlled12-link8/line_load.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,8,line_load_fp,1,1,1,1,10367,1396,360,0,1291,results/focus/controlled12-link8/line_load_fp.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+conv3,-n16,1,1,8,9,24,line_i,0,1,0,0,43528,5060,0,0,4675,results/focus/conv3-link24/line_i.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,24,line_alu,1,1,0,0,43528,5060,0,0,4675,results/focus/conv3-link24/line_alu.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,24,line_load,1,1,1,0,43528,5060,0,0,4675,results/focus/conv3-link24/line_load.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+conv3,-n16,1,1,8,9,24,line_load_fp,1,1,1,1,39795,5060,378,256,4675,results/focus/conv3-link24/line_load_fp.log,d217d4ad3e4c0885144fd18e98e1cd0b54884705579655fabba46976cf10f34d
+mstress,-n32,1,1,8,9,24,line_i,0,1,0,0,16180,1881,0,0,1719,results/focus/mstress-link24/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,24,line_alu,1,1,0,0,16210,1881,192,0,1719,results/focus/mstress-link24/line_alu.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,24,line_load,1,1,1,0,15765,1881,320,128,1719,results/focus/mstress-link24/line_load.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,24,line_load_fp,1,1,1,1,15765,1881,320,128,1719,results/focus/mstress-link24/line_load_fp.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled8,-n4 -x4 -y1,1,1,8,9,24,line_i,0,1,0,0,11799,1140,0,0,1035,results/focus/controlled8-link24/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,24,line_alu,1,1,0,0,11415,1140,256,0,1035,results/focus/controlled8-link24/line_alu.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,24,line_load,1,1,1,0,11415,1140,256,0,1035,results/focus/controlled8-link24/line_load.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled8,-n4 -x4 -y1,1,1,8,9,24,line_load_fp,1,1,1,1,11415,1140,256,0,1035,results/focus/controlled8-link24/line_load_fp.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled12,-n4 -x4 -y1,1,1,8,9,24,line_i,0,1,0,0,13303,1396,0,0,1291,results/focus/controlled12-link24/line_i.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,24,line_alu,1,1,0,0,12599,1396,384,0,1291,results/focus/controlled12-link24/line_alu.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,24,line_load,1,1,1,0,12599,1396,384,0,1291,results/focus/controlled12-link24/line_load.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890
+controlled12,-n4 -x4 -y1,1,1,8,9,24,line_load_fp,1,1,1,1,12599,1396,384,0,1291,results/focus/controlled12-link24/line_load_fp.log,c044646204bc90fcad3852240d10ac20f8508bcc83e5e604057281aa86c75890

@@ -1,0 +1,2 @@
+{'capacity': 9, 'design': 'integer', 'metadata_bits': 35, 'area_um2': 4463.214, 'sequential_area_um2': 1605.3100000000002, 'combinational_area_um2': 2857.904, 'slack_ns': 0.8146, 'flops': 355, 'cell_area_sum_um2': 4463.214000000001}
+{'capacity': 9, 'design': 'expanded', 'metadata_bits': 35, 'area_um2': 4481.834, 'sequential_area_um2': 1605.3100000000002, 'combinational_area_um2': 2876.524, 'slack_ns': 0.8702, 'flops': 355, 'cell_area_sum_um2': 4481.834}

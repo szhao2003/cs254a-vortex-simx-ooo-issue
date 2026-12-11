@@ -1,0 +1,7 @@
+threads,warps,gto,policy,status,cycles,instrs,kernel_sha256,overlap,blocked_checks,shared_reservations,peak_flag_writers,log
+4,1,0,serial_i,passed,15397,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,0,5008,0,0,results/fcsr_correctness/t4-w1-g0-serial_i.log
+4,1,0,overlap_i,passed,14405,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,1,3904,96,4,results/fcsr_correctness/t4-w1-g0-overlap_i.log
+4,1,0,overlap_o,passed,14117,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,1,4992,96,4,results/fcsr_correctness/t4-w1-g0-overlap_o.log
+4,1,1,serial_i,passed,15397,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,0,5008,0,0,results/fcsr_correctness/t4-w1-g1-serial_i.log
+4,1,1,overlap_i,passed,14405,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,1,3904,96,4,results/fcsr_correctness/t4-w1-g1-overlap_i.log
+4,1,1,overlap_o,passed,14117,2012,8b91b7e31fe1a3524fe04a924c7ade0cd2f2a87a2d9e08e0dc7cf7bea789c235,1,4992,96,4,results/fcsr_correctness/t4-w1-g1-overlap_o.log

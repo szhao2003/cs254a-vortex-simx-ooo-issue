@@ -1,0 +1,12 @@
+variant,kind,depth,capacity,area_um2,slack_ns,meets_2ns,source_csv
+direct_d2,direct,2,5,1433.208,0.2912,True,results/rtl_capacity/costs.csv
+direct_inorder,direct,1,5,1301.006,0.8153,True,results/rtl_capacity/costs.csv
+direct_d5,direct,5,5,2266.054,-0.8408,False,results/rtl_capacity/costs.csv
+direct_d3,direct,3,5,1633.24,-0.138,False,review_v2/results/rtl_direct_missing/costs.csv
+direct_d4,direct,4,5,1926.106,0.3323,True,review_v2/results/rtl_direct_missing/costs.csv
+cached_d5,cached,5,5,1934.086,0.4233,True,results/rtl_cached/costs.csv
+cached_d2,cached,2,5,1874.236,0.1348,True,review_v2/results/rtl_cached_bounded/costs.csv
+cached_d3,cached,3,5,1912.54,0.3291,True,review_v2/results/rtl_cached_bounded/costs.csv
+cached_d4,cached,4,5,1954.834,0.3413,True,review_v2/results/rtl_cached_bounded/costs.csv
+initial_style_inorder,initial_style,1,5,1293.292,0.5632,True,review_v2/results/rtl_initial_style/costs.csv
+initial_style_d5,initial_style,5,5,2242.912,-0.3635,False,review_v2/results/rtl_initial_style/costs.csv

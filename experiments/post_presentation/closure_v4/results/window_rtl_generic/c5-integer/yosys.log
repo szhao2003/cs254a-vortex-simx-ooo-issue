@@ -1,0 +1,1142 @@
+
+-- Running command `read_verilog -sv "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv"; chparam -set CAPACITY 5 -set SCAN_DEPTH 5 -set OOO 1 -set LOAD_BYPASS 0 -set FP_BYPASS 0 issue_window; synth -top issue_window -flatten; dfflibmap -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib"; abc -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib" -constr "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/abc.constr" -D 2000; stat -liberty "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib"; write_verilog -noattr "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/mapped.v"; write_json "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/mapped.json"' --
+
+1. Executing Verilog-2005 frontend: /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv
+Parsing SystemVerilog input from `/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv' to AST representation.
+Generating RTLIL representation for module `\issue_window'.
+Warning: Replacing memory \entries with list of registers. See /mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:121
+Warning: Replacing memory \dependency with list of registers. See /mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68
+Successfully finished Verilog frontend.
+Parameter \OOO = 1
+Parameter \CAPACITY = 5
+Parameter \LOAD_BYPASS = 0
+Parameter \FP_BYPASS = 0
+Parameter \SCAN_DEPTH = 5
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\issue_window'.
+Parameter \OOO = 1
+Parameter \CAPACITY = 5
+Parameter \LOAD_BYPASS = 0
+Parameter \FP_BYPASS = 0
+Parameter \SCAN_DEPTH = 5
+Generating RTLIL representation for module `$paramod$5d6808316d092ad444621563a5c361382734876e\issue_window'.
+Warning: Replacing memory \entries with list of registers. See /mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:121
+Warning: Replacing memory \dependency with list of registers. See /mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \issue_window
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \issue_window
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+Cleaned up 5 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 6 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:103$782 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1046 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1062 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1069 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1085 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1092 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1099 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1115 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1122 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1129 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1136 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1150 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1162 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1174 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1186 in module issue_window.
+Marked 1 switch rules as full_case in process $proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1198 in module issue_window.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 74 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~52 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+     1/6: $1$mem2reg_rd$\entries$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:96$626_DATA[34:0]$777
+     2/6: $5\selected_index[2:0]
+     3/6: $4\selected_index[2:0]
+     4/6: $3\selected_index[2:0]
+     5/6: $2\selected_index[2:0]
+     6/6: $1\selected_index[2:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:103$782'.
+     1/1: $0\occupancy[2:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1046'.
+     1/1: $0\dependency[5][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1062'.
+     1/1: $0\dependency[10][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1069'.
+     1/1: $0\dependency[11][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1085'.
+     1/1: $0\dependency[15][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1092'.
+     1/1: $0\dependency[16][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1099'.
+     1/1: $0\dependency[17][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1115'.
+     1/1: $0\dependency[20][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1122'.
+     1/1: $0\dependency[21][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1129'.
+     1/1: $0\dependency[22][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1136'.
+     1/1: $0\dependency[23][0:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1150'.
+     1/1: $0\entries[0][34:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1162'.
+     1/1: $0\entries[1][34:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1174'.
+     1/1: $0\entries[2][34:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1186'.
+     1/1: $0\entries[3][34:0]
+Creating decoders for process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1198'.
+     1/1: $0\entries[4][34:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\issue_window.\selected_valid' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_index' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_regs' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_mask' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_kind' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_fcsr_reads' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\selected_fcsr_writes' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\eligible' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$4.i' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$4.$for_loop$5[1].$fordecl_block$6.j' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$4.$for_loop$5[2].$fordecl_block$6.j' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$4.$for_loop$5[3].$fordecl_block$6.j' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$4.$for_loop$5[4].$fordecl_block$6.j' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$fordecl_block$8.i' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$mem2reg_rd$\entries$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:96$626_ADDR' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.$mem2reg_rd$\entries$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:96$626_DATA' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$611.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$606.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$611.older' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$611.younger' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$612.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$612.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$612.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$613.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$613.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$613.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$607.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$614.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$614.older' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$614.younger' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$615.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$615.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$615.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$616.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$616.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$616.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$608.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$617.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$617.older' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$617.younger' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$618.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$618.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$618.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$619.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$619.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$619.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$609.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$620.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$620.older' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$620.younger' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$621.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$621.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$621.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$622.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$622.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$622.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$610.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$623.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$623.older' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\conflict$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$623.younger' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$624.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$624.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:43$624.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$625.$result' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$625.sources' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+No latch inferred for signal `\issue_window.\reads_reg$func$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:44$625.reg_id' from process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\issue_window.\occupancy' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:103$782'.
+  created $dff cell `$procdff$1330' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[5]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1046'.
+  created $dff cell `$procdff$1331' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[10]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1062'.
+  created $dff cell `$procdff$1332' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[11]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1069'.
+  created $dff cell `$procdff$1333' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[15]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1085'.
+  created $dff cell `$procdff$1334' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[16]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1092'.
+  created $dff cell `$procdff$1335' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[17]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1099'.
+  created $dff cell `$procdff$1336' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[20]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1115'.
+  created $dff cell `$procdff$1337' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[21]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1122'.
+  created $dff cell `$procdff$1338' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[22]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1129'.
+  created $dff cell `$procdff$1339' with positive edge clock.
+Creating register for signal `\issue_window.\dependency[23]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1136'.
+  created $dff cell `$procdff$1340' with positive edge clock.
+Creating register for signal `\issue_window.\entries[0]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1150'.
+  created $dff cell `$procdff$1341' with positive edge clock.
+Creating register for signal `\issue_window.\entries[1]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1162'.
+  created $dff cell `$procdff$1342' with positive edge clock.
+Creating register for signal `\issue_window.\entries[2]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1174'.
+  created $dff cell `$procdff$1343' with positive edge clock.
+Creating register for signal `\issue_window.\entries[3]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1186'.
+  created $dff cell `$procdff$1344' with positive edge clock.
+Creating register for signal `\issue_window.\entries[4]' using process `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1198'.
+  created $dff cell `$procdff$1345' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 6 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:80$627'.
+Found and cleaned up 1 empty switch in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:103$782'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:103$782'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$803'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$853'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$903'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$953'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:57$1003'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1046'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1046'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1062'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1062'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1069'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1069'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1085'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1085'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1092'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1092'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1099'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1099'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1115'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1115'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1122'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1122'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1129'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1129'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1136'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:65$1136'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1150'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1150'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1162'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1162'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1174'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1174'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1186'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1186'.
+Found and cleaned up 3 empty switches in `\issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1198'.
+Removing empty process `issue_window.$proc$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:118$1198'.
+Cleaned up 52 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~111 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 41 unused cells and 354 unused wires.
+<suppressed ~59 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module issue_window...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~300 debug messages>
+Removed a total of 100 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~80 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 89 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1345 ($dff) from module issue_window (D = { \push_fcsr_writes \push_fcsr_reads \push_kind \push_mask \push_regs }, Q = \entries[4]).
+Adding EN signal on $procdff$1344 ($dff) from module issue_window (D = $procmux$1319_Y, Q = \entries[3]).
+Adding EN signal on $procdff$1343 ($dff) from module issue_window (D = $procmux$1312_Y, Q = \entries[2]).
+Adding EN signal on $procdff$1342 ($dff) from module issue_window (D = $procmux$1305_Y, Q = \entries[1]).
+Adding EN signal on $procdff$1341 ($dff) from module issue_window (D = $procmux$1298_Y, Q = \entries[0]).
+Adding EN signal on $procdff$1340 ($dff) from module issue_window (D = $ternary$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68$1138_Y, Q = \dependency[23]).
+Adding EN signal on $procdff$1339 ($dff) from module issue_window (D = $ternary$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68$1101_Y, Q = \dependency[22]).
+Adding EN signal on $procdff$1338 ($dff) from module issue_window (D = $ternary$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68$1071_Y, Q = \dependency[21]).
+Adding EN signal on $procdff$1337 ($dff) from module issue_window (D = $ternary$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:68$1048_Y, Q = \dependency[20]).
+Adding EN signal on $procdff$1336 ($dff) from module issue_window (D = $procmux$1263_Y, Q = \dependency[17]).
+Adding EN signal on $procdff$1335 ($dff) from module issue_window (D = $procmux$1256_Y, Q = \dependency[16]).
+Adding EN signal on $procdff$1334 ($dff) from module issue_window (D = $procmux$1249_Y, Q = \dependency[15]).
+Adding EN signal on $procdff$1333 ($dff) from module issue_window (D = $procmux$1242_Y, Q = \dependency[11]).
+Adding EN signal on $procdff$1332 ($dff) from module issue_window (D = $procmux$1235_Y, Q = \dependency[10]).
+Adding EN signal on $procdff$1331 ($dff) from module issue_window (D = $procmux$1228_Y, Q = \dependency[5]).
+Adding SRST signal on $procdff$1330 ($dff) from module issue_window (D = $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$784_Y, Q = \occupancy, rval = 3'000).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 21 unused cells and 21 unused wires.
+<suppressed ~22 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~10 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~90 debug messages>
+Removed a total of 30 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 3) from port B of cell issue_window.$procmux$1206_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$procmux$1205_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$procmux$1204_CMP0 ($eq).
+Removed top 31 bits (of 32) from port A of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$636 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$636 ($lt).
+Removed top 31 bits (of 32) from port A of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$638 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$638 ($lt).
+Removed top 30 bits (of 32) from port A of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$659 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$659 ($lt).
+Removed top 30 bits (of 32) from port A of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$689 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$689 ($lt).
+Removed top 29 bits (of 32) from port A of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$728 ($lt).
+Removed top 29 bits (of 32) from port B of cell issue_window.$lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$728 ($lt).
+Removed top 2 bits (of 3) from port B of cell issue_window.$add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$783 ($add).
+Removed top 2 bits (of 3) from port B of cell issue_window.$sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$784 ($sub).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$785 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$786 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:55$798 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$799 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$800 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$835 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$849 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$850 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$885 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$899 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$900 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$935 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$949 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$950 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:52$985 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$999 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:56$1000 ($eq).
+Removed top 2 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1143 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1155 ($eq).
+Removed top 1 bits (of 3) from port B of cell issue_window.$eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1167 ($eq).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module issue_window:
+  creating $macc model for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$783 ($add).
+  creating $macc model for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$784 ($sub).
+  merging $macc model for $add$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$783 into $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$784.
+  creating $macc cell for $sub$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:107$784: $auto$alumacc.cc:365:replace_macc$1442
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:100$779 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$636 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$638 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$659 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$689 ($lt): new $alu
+  creating $alu model for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$728 ($lt): new $alu
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1143 ($eq): merged with $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$638.
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1155 ($eq): merged with $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$659.
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1167 ($eq): merged with $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$689.
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1179 ($eq): merged with $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$728.
+  creating $alu model for $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1191 ($eq): merged with $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:100$779.
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$728, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1179: $auto$alumacc.cc:495:replace_alu$1449
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$689, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1167: $auto$alumacc.cc:495:replace_alu$1456
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$659, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1155: $auto$alumacc.cc:495:replace_alu$1463
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$638, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1143: $auto$alumacc.cc:495:replace_alu$1470
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:83$636: $auto$alumacc.cc:495:replace_alu$1477
+  creating $alu cell for $lt$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:100$779, $eq$/mnt/d/A$20Course$20UCLA/CS$20254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/issue_window.sv:116$1191: $auto$alumacc.cc:495:replace_alu$1482
+  created 6 $alu and 1 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 1 unused cells and 12 unused wires.
+<suppressed ~2 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~51 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~13 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 3 unused cells and 14 unused wires.
+<suppressed ~4 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~41 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+    Consolidated identical input bits for $mux cell $procmux$1218:
+      Old ports: A=3'100, B=3'011, Y=$2\selected_index[2:0]
+      New ports: A=2'10, B=2'01, Y={ $2\selected_index[2:0] [2] $2\selected_index[2:0] [0] }
+      New connections: $2\selected_index[2:0] [1] = $2\selected_index[2:0] [0]
+  Optimizing cells in module \issue_window.
+Performed a total of 1 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \issue_window..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~41 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \issue_window.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /home/zhao2003/tools/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/home/zhao2003/tools/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `\$connect'.
+Generating RTLIL representation for module `\$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$72b968ed6b17ef8a7cf0df9d34b0e808c4135266\_90_pmux for cells of type $pmux.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \occupancy (3 bits, unsigned)
+  sub \pop (1 bits, unsigned)
+  add \push (1 bits, unsigned)
+  packed 1 (1) bits / 1 words into adder tree
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$d1615bf4e5e328245ffd1550e5fe105901cda77b\_90_alu for cells of type $alu.
+Using template $paramod$79fc7abbb3333dbd5736999d565fd903198fb1eb\_90_alu for cells of type $alu.
+Using template $paramod$adbaf76fa5a3091a329503792521395f8ff4d1a4\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~990 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+<suppressed ~171 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~120 debug messages>
+Removed a total of 40 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 13 unused cells and 480 unused wires.
+<suppressed ~14 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\issue_window' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 1252 gates and 1485 wires to a netlist network with 231 inputs and 198 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 21 2025 19:05:45)
+ABC: abc 01> set abcout /dev/stdout
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-o9uqzl/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: abc 04> echo "ABC_DONE"
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       35
+ABC RESULTS:            ANDNOT cells:      301
+ABC RESULTS:               MUX cells:      197
+ABC RESULTS:              NAND cells:       10
+ABC RESULTS:               NOR cells:       13
+ABC RESULTS:               NOT cells:        7
+ABC RESULTS:                OR cells:      344
+ABC RESULTS:             ORNOT cells:       19
+ABC RESULTS:              XNOR cells:       21
+ABC RESULTS:               XOR cells:      195
+ABC RESULTS:        internal signals:     1056
+ABC RESULTS:           input signals:      231
+ABC RESULTS:          output signals:      198
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module issue_window.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\issue_window'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \issue_window..
+Removed 0 unused cells and 861 unused wires.
+<suppressed ~46 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `issue_window'. Setting top module to issue_window.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \issue_window
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \issue_window
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== issue_window ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1174 wires
+     1876 wire bits
+       74 public wires
+      772 public wire bits
+       19 ports
+       87 port bits
+     1329 cells
+      301   $_ANDNOT_
+       35   $_AND_
+      185   $_DFFE_PP_
+      197   $_MUX_
+       10   $_NAND_
+       12   $_NOR_
+        7   $_NOT_
+       19   $_ORNOT_
+      344   $_OR_
+        3   $_SDFF_PP0_
+       21   $_XNOR_
+      195   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module issue_window...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\issue_window':
+  mapped 188 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\issue_window' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 1329 gates and 1563 wires to a netlist network with 233 inputs and 228 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Sep 21 2025 19:05:45)
+ABC: abc 01> set abcout /dev/stdout
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib 
+ABC: + read_constr -v /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/closure_v4/results/window_rtl/c5-integer/abc.constr 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -o -D 2000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 2000 
+ABC: + &put 
+ABC: + buffer 
+ABC: + upsize -D 2000 
+ABC: + dnsize -D 2000 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.04 sec
+ABC: Memory =   11.38 MB. Time =     0.04 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: Setting driving cell to be "BUF_X1".
+ABC: Setting output load to be 5.000000.
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: Current delay (723.70 ps) does not exceed the target delay (2000.00 ps). Upsizing is not performed.
+ABC:     2 : Try =   581  Over =   412  Fail =   153  Win =    16+ stime -p 
+ABC: WireLoad = "none"  Gates =   1098 ( 19.0 %)   Cap =  4.2 ff (  2.3 %)   Area =     1482.68 ( 86.2 %)   Delay =   817.12 ps  ( 10.5 %)               
+ABC: Path  0 --      12 : 0    6 pi      + write_blif <abc-temp-dir>/output.blif 
+ABC:   A =   0.00  Df =  19.8   -7.0 ps  S =  20.5 ps  Cin =  0.0 ff  Cout =   7.8 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     475 : 4    3 OR4_X1    A =   1.60  Df = 138.1  -76.5 ps  S =  20.9 ps  Cin =  0.9 ff  Cout =   4.9 ff  Cmax =  60.6 ff  G =  536  
+ABC: Path  2 --     478 : 4    4 AOI211_X1 A =   1.33  Df = 242.6 -159.8 ps  S =  70.0 ps  Cin =  1.6 ff  Cout =   6.3 ff  Cmax =  14.5 ff  G =  399  
+ABC: Path  3 --     515 : 4    1 NAND4_X1  A =   1.33  Df = 276.3 -115.4 ps  S =  23.6 ps  Cin =  1.6 ff  Cout =   1.0 ff  Cmax =  56.0 ff  G =   59  
+ABC: Path  4 --     516 : 3    4 AND3_X1   A =   1.33  Df = 326.8 -107.5 ps  S =  20.5 ps  Cin =  0.9 ff  Cout =   6.6 ff  Cmax =  60.4 ff  G =  698  
+ABC: Path  5 --     520 : 4    3 OAI211_X1 A =   1.33  Df = 387.0 -128.1 ps  S =  47.8 ps  Cin =  1.6 ff  Cout =   7.6 ff  Cmax =  25.6 ff  G =  483  
+ABC: Path  6 --     824 : 2    1 AND2_X1   A =   1.06  Df = 424.9 -127.2 ps  S =   7.7 ps  Cin =  0.9 ff  Cout =   1.0 ff  Cmax =  60.6 ff  G =  101  
+ABC: Path  7 --     825 : 1    8 BUF_X1    A =   0.80  Df = 468.6 -132.7 ps  S =  27.4 ps  Cin =  0.9 ff  Cout =  10.8 ff  Cmax =  60.7 ff  G = 1136  
+ABC: Path  8 --     911 : 4   10 NAND4_X1  A =   1.33  Df = 553.5 -158.5 ps  S =  59.4 ps  Cin =  1.6 ff  Cout =  16.1 ff  Cmax =  56.0 ff  G =  992  
+ABC: Path  9 --     915 : 3    9 AOI21_X1  A =   1.06  Df = 666.9 -218.4 ps  S =  81.0 ps  Cin =  1.6 ff  Cout =  14.4 ff  Cmax =  25.3 ff  G =  896  
+ABC: Path 10 --     916 : 1   10 BUF_X1    A =   0.80  Df = 742.8 -233.2 ps  S =  46.8 ps  Cin =  0.9 ff  Cout =  19.2 ff  Cmax =  60.7 ff  G = 2013  
+ABC: Path 11 --     917 : 3    1 MUX2_X1   A =   1.86  Df = 817.1  -67.4 ps  S =  16.5 ps  Cin =  1.2 ff  Cout =   5.0 ff  Cmax =  60.5 ff  G =  404  
+ABC: Start-point = pi11 (\entries[1] [30]).  End-point = po110 ($auto$rtlil.cc:3374:MuxGate$5228).
+ABC: abc 08> echo "ABC_DONE"
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        3
+ABC RESULTS:           AND3_X1 cells:        7
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:        8
+ABC RESULTS:          AOI21_X1 cells:       18
+ABC RESULTS:         AOI221_X1 cells:       36
+ABC RESULTS:         AOI222_X1 cells:        2
+ABC RESULTS:          AOI22_X1 cells:      107
+ABC RESULTS:            BUF_X1 cells:      115
+ABC RESULTS:         CLKBUF_X1 cells:        9
+ABC RESULTS:            INV_X1 cells:       85
+ABC RESULTS:           MUX2_X1 cells:      336
+ABC RESULTS:          NAND2_X1 cells:       51
+ABC RESULTS:          NAND3_X1 cells:       53
+ABC RESULTS:          NAND4_X1 cells:       19
+ABC RESULTS:           NOR2_X1 cells:       18
+ABC RESULTS:           NOR3_X1 cells:       24
+ABC RESULTS:           NOR4_X1 cells:       15
+ABC RESULTS:         OAI211_X1 cells:        9
+ABC RESULTS:          OAI21_X1 cells:       21
+ABC RESULTS:         OAI221_X1 cells:       25
+ABC RESULTS:          OAI22_X1 cells:       26
+ABC RESULTS:          OAI33_X1 cells:        4
+ABC RESULTS:            OR2_X1 cells:        4
+ABC RESULTS:            OR3_X1 cells:        2
+ABC RESULTS:            OR4_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:       56
+ABC RESULTS:           XOR2_X1 cells:       42
+ABC RESULTS:        internal signals:     1102
+ABC RESULTS:           input signals:      233
+ABC RESULTS:          output signals:      228
+Removing temp directory.
+Removing global temp directory.
+
+6. Printing statistics.
+
+=== issue_window ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2883        - wires
+     3585        - wire bits
+       74        - public wires
+      772        - public wire bits
+       19        - ports
+       87        - port bits
+     1286  2332.82 cells
+        3    3.192   AND2_X1
+        7     9.31   AND3_X1
+        1    1.596   AND4_X1
+        8    10.64   AOI211_X1
+       18   19.152   AOI21_X1
+       36   57.456   AOI221_X1
+        2    4.256   AOI222_X1
+      107   142.31   AOI22_X1
+      115    91.77   BUF_X1
+        9    7.182   CLKBUF_X1
+      188  850.136   DFF_X1
+       85    45.22   INV_X1
+      336  625.632   MUX2_X1
+       51   40.698   NAND2_X1
+       53   56.392   NAND3_X1
+       19    25.27   NAND4_X1
+       18   14.364   NOR2_X1
+       24   25.536   NOR3_X1
+       15    19.95   NOR4_X1
+        9    11.97   OAI211_X1
+       21   22.344   OAI21_X1
+       25     39.9   OAI221_X1
+       26    34.58   OAI22_X1
+        4    7.448   OAI33_X1
+        4    4.256   OR2_X1
+        2     2.66   OR3_X1
+        2    3.192   OR4_X1
+       56   89.376   XNOR2_X1
+       42   67.032   XOR2_X1
+
+   Chip area for module '\issue_window': 2332.820000
+     of which used for sequential elements: 850.136000 (36.44%)
+
+7. Executing Verilog backend.
+
+7.1. Executing BMUXMAP pass.
+
+7.2. Executing DEMUXMAP pass.
+Dumping module `\issue_window'.
+
+8. Executing JSON backend.
+
+Warnings: 2 unique messages, 4 total
+End of script. Logfile hash: 5dc4a564b4, CPU: user 0.28s system 0.02s, MEM: 39.75 MB peak
+Yosys 0.57+157 (git sha1 b9dc57841, g++ 11.4.0-1ubuntu1~22.04.2 -fPIC -O3)
+Time spent: 50% 2x abc (0 sec), 7% 21x opt_clean (0 sec), ...

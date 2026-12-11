@@ -1,0 +1,4 @@
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/deep-d2/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/deep-d2/trace.log:PERF: instrs=616, cycles=1761, IPC=0.350
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/deep-d2/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/gto_correctness/deep-d2/o4_release.log:PERF: instrs=616, cycles=1710, IPC=0.360

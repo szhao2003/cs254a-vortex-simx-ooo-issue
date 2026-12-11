@@ -1,0 +1,82 @@
+[
+  {
+    "gto": 0,
+    "fast_frontend": 0,
+    "reader_tracking": 0,
+    "status": "failed",
+    "error_deltas": [
+      4
+    ],
+    "errors": 8,
+    "log": "results/writer_only_diagnosis/g0-stream0-readers0.log"
+  },
+  {
+    "gto": 0,
+    "fast_frontend": 0,
+    "reader_tracking": 1,
+    "status": "passed",
+    "error_deltas": [],
+    "errors": 0,
+    "log": "results/writer_only_diagnosis/g0-stream0-readers1.log"
+  },
+  {
+    "gto": 0,
+    "fast_frontend": 1,
+    "reader_tracking": 0,
+    "status": "failed",
+    "error_deltas": [
+      4
+    ],
+    "errors": 8,
+    "log": "results/writer_only_diagnosis/g0-stream1-readers0.log"
+  },
+  {
+    "gto": 0,
+    "fast_frontend": 1,
+    "reader_tracking": 1,
+    "status": "passed",
+    "error_deltas": [],
+    "errors": 0,
+    "log": "results/writer_only_diagnosis/g0-stream1-readers1.log"
+  },
+  {
+    "gto": 1,
+    "fast_frontend": 0,
+    "reader_tracking": 0,
+    "status": "failed",
+    "error_deltas": [
+      4
+    ],
+    "errors": 16,
+    "log": "results/writer_only_diagnosis/g1-stream0-readers0.log"
+  },
+  {
+    "gto": 1,
+    "fast_frontend": 0,
+    "reader_tracking": 1,
+    "status": "passed",
+    "error_deltas": [],
+    "errors": 0,
+    "log": "results/writer_only_diagnosis/g1-stream0-readers1.log"
+  },
+  {
+    "gto": 1,
+    "fast_frontend": 1,
+    "reader_tracking": 0,
+    "status": "failed",
+    "error_deltas": [
+      4
+    ],
+    "errors": 12,
+    "log": "results/writer_only_diagnosis/g1-stream1-readers0.log"
+  },
+  {
+    "gto": 1,
+    "fast_frontend": 1,
+    "reader_tracking": 1,
+    "status": "passed",
+    "error_deltas": [],
+    "errors": 0,
+    "log": "results/writer_only_diagnosis/g1-stream1-readers1.log"
+  }
+]

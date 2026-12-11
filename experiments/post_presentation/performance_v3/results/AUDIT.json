@@ -1,0 +1,31 @@
+{
+  "performance_tables": {
+    "apps": 50,
+    "flags": 30,
+    "focus": 48,
+    "fp_issue": 30,
+    "handoff": 84,
+    "load_screen": 48,
+    "mix": 63,
+    "screen": 96,
+    "selected": 192
+  },
+  "performance_logs_reparsed": 641,
+  "screening_failures_retained": [],
+  "selected_runs": 192,
+  "selected_groups": 12,
+  "repeat_pairs_checked": 96,
+  "matched_kernel_and_instruction_counts": true,
+  "fcsr_integration_runs": 24,
+  "fcsr_checked_outputs": 4096,
+  "frontend_integration_runs": 8,
+  "local_rtl_checks": 111895,
+  "local_rtl_configurations": 4,
+  "writer_only_diagnostic_failures_retained": 4,
+  "source_snapshot_checked": true,
+  "measurement_scope": "SimX performance plus separate local controller cost, not whole-GPU PPA",
+  "screening_uses_evolving_source": true,
+  "quick_entrypoint_reproduced_runs": 32,
+  "writer_only_isolation_runs": 8,
+  "writer_only_isolation_failures": 4
+}

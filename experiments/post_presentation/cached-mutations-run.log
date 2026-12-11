@@ -1,0 +1,14 @@
+Generated mode=1 seed=11: 20386 cycles
+{'case': 'control', 'passed': 1, 'cycle': '', 'signal': ''}
+{'case': 'missing_raw', 'passed': 1, 'cycle': '3', 'signal': 'selected_valid'}
+{'case': 'missing_war', 'passed': 1, 'cycle': '7', 'signal': 'selected_valid'}
+{'case': 'missing_waw', 'passed': 1, 'cycle': '99', 'signal': 'selected_valid'}
+{'case': 'cross_boundary', 'passed': 1, 'cycle': '103', 'signal': 'selected_valid'}
+{'case': 'lost_mask', 'passed': 1, 'cycle': '111', 'signal': 'selected_mask'}
+{'case': 'pop_without_accept', 'passed': 1, 'cycle': '314', 'signal': 'push_ready'}
+{'case': 'broken_payload_compaction', 'passed': 1, 'cycle': '316', 'signal': 'selected_regs'}
+{'case': 'youngest_first', 'passed': 1, 'cycle': '316', 'signal': 'selected_index'}
+{'case': 'zero_is_dependency', 'passed': 1, 'cycle': '115', 'signal': 'selected_valid'}
+{'case': 'broken_cache_row', 'passed': 1, 'cycle': '571', 'signal': 'push_ready'}
+{'case': 'broken_cache_column', 'passed': 1, 'cycle': '536', 'signal': 'selected_valid'}
+{'case': 'wrong_refill_forwarding', 'passed': 1, 'cycle': '528', 'signal': 'selected_index'}

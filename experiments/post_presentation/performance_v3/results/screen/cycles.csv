@@ -1,0 +1,97 @@
+workload,args,warps,cores,buffer_slots,scan_depth,policy,ooo,line_buffer,cross_store,load_priority,cycles,instrs,bypasses,line_hits,fetch_requests,supplied_at_most_2,nonempty_warp_cycles,max_selected,log,kernel_sha256
+controlled_count8,-n4 -x4 -y1,1,1,4,5,original_i,0,0,0,0,11196,1140,0,0,1140,2360,2629,0,results/screen/controlled_count8-w1-b4/original_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,original_o,1,0,0,0,11173,1140,58,0,1140,2523,2523,1,results/screen/controlled_count8-w1-b4/original_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,line_i,0,1,0,0,8343,1140,0,1035,105,1520,6912,0,results/screen/controlled_count8-w1-b4/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,line_o,1,1,0,0,8031,1140,208,1035,105,2375,6552,1,results/screen/controlled_count8-w1-b4/line_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,store_o,1,0,1,0,11173,1140,58,0,1140,2523,2523,1,results/screen/controlled_count8-w1-b4/store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,line_store_o,1,1,1,0,8031,1140,304,1035,105,2440,6552,4,results/screen/controlled_count8-w1-b4/line_store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,line_load_i,0,1,0,1,8343,1140,0,1035,105,1520,6912,0,results/screen/controlled_count8-w1-b4/line_load_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,4,5,line_load_o,1,1,0,1,8031,1140,208,1035,105,2375,6552,1,results/screen/controlled_count8-w1-b4/line_load_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+mstress,-n32,1,1,4,5,original_i,0,0,0,0,17481,1881,0,0,1881,1986,2048,0,results/screen/mstress-w1-b4/original_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,original_o,1,0,0,0,17481,1881,4,0,1881,1998,2044,1,results/screen/mstress-w1-b4/original_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,line_i,0,1,0,0,9998,1881,0,1719,162,1441,8763,0,results/screen/mstress-w1-b4/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,line_o,1,1,0,0,10054,1881,191,1719,162,1482,8978,3,results/screen/mstress-w1-b4/line_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,store_o,1,0,1,0,17481,1881,4,0,1881,1998,2044,1,results/screen/mstress-w1-b4/store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,line_store_o,1,1,1,0,10054,1881,191,1719,162,1482,8978,3,results/screen/mstress-w1-b4/line_store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,line_load_i,0,1,0,1,9998,1881,0,1719,162,1441,8763,0,results/screen/mstress-w1-b4/line_load_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,4,5,line_load_o,1,1,0,1,10054,1881,191,1719,162,1482,8978,3,results/screen/mstress-w1-b4/line_load_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled_count0,-n4 -x4 -y1,1,1,4,5,original_i,0,0,0,0,6689,628,0,0,628,2428,3032,0,results/screen/controlled_count0-w1-b4/original_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,original_o,1,0,0,0,6689,628,0,0,628,2428,3032,0,results/screen/controlled_count0-w1-b4/original_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,line_i,0,1,0,0,5559,628,0,555,73,1322,4128,0,results/screen/controlled_count0-w1-b4/line_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,line_o,1,1,0,0,5559,628,0,555,73,1322,4128,0,results/screen/controlled_count0-w1-b4/line_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,store_o,1,0,1,0,6689,628,23,0,628,2481,3003,4,results/screen/controlled_count0-w1-b4/store_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,line_store_o,1,1,1,0,5559,628,96,555,73,1386,4128,4,results/screen/controlled_count0-w1-b4/line_store_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,line_load_i,0,1,0,1,5559,628,0,555,73,1322,4128,0,results/screen/controlled_count0-w1-b4/line_load_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,1,1,4,5,line_load_o,1,1,0,1,5559,628,0,555,73,1322,4128,0,results/screen/controlled_count0-w1-b4/line_load_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+sgemm,-n16,1,1,4,5,original_i,0,0,0,0,72672,7492,0,0,7492,10564,10608,0,results/screen/sgemm-w1-b4/original_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,original_o,1,0,0,0,72672,7492,0,0,7492,10564,10608,0,results/screen/sgemm-w1-b4/original_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,line_i,0,1,0,0,42625,7492,0,6851,641,9327,28556,0,results/screen/sgemm-w1-b4/line_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,line_o,1,1,0,0,42625,7492,0,6851,641,9327,28556,0,results/screen/sgemm-w1-b4/line_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,store_o,1,0,1,0,72672,7492,0,0,7492,10564,10608,0,results/screen/sgemm-w1-b4/store_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,line_store_o,1,1,1,0,42625,7492,0,6851,641,9327,28556,0,results/screen/sgemm-w1-b4/line_store_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,line_load_i,0,1,0,1,42625,7492,0,6851,641,9327,28556,0,results/screen/sgemm-w1-b4/line_load_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,1,1,4,5,line_load_o,1,1,0,1,42625,7492,0,6851,641,9327,28556,0,results/screen/sgemm-w1-b4/line_load_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+controlled_count8,-n4 -x4 -y1,4,1,4,5,original_i,0,0,0,0,3100,1152,0,0,1152,4871,8288,0,results/screen/controlled_count8-w4-b4/original_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,original_o,1,0,0,0,2974,1152,97,0,1152,6550,7602,1,results/screen/controlled_count8-w4-b4/original_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,line_i,0,1,0,0,2917,1152,0,1060,92,2118,9532,0,results/screen/controlled_count8-w4-b4/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,line_o,1,1,0,0,2684,1152,149,971,181,2480,8863,2,results/screen/controlled_count8-w4-b4/line_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,store_o,1,0,1,0,2988,1152,121,0,1152,6438,7696,3,results/screen/controlled_count8-w4-b4/store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,line_store_o,1,1,1,0,2697,1152,235,963,189,2637,9050,4,results/screen/controlled_count8-w4-b4/line_store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,line_load_i,0,1,0,1,2989,1152,0,955,197,2394,9299,0,results/screen/controlled_count8-w4-b4/line_load_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,4,5,line_load_o,1,1,0,1,2706,1152,150,917,235,2583,8774,2,results/screen/controlled_count8-w4-b4/line_load_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+mstress,-n8,4,1,4,5,original_i,0,0,0,0,4797,1956,0,0,1956,5030,5616,0,results/screen/mstress-w4-b4/original_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,original_o,1,0,0,0,4767,1956,77,0,1956,6479,7052,1,results/screen/mstress-w4-b4/original_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,line_i,0,1,0,0,3757,1956,0,1238,718,4373,11871,0,results/screen/mstress-w4-b4/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,line_o,1,1,0,0,3705,1956,128,1481,475,3559,12055,3,results/screen/mstress-w4-b4/line_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,store_o,1,0,1,0,4767,1956,77,0,1956,6479,7052,1,results/screen/mstress-w4-b4/store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,line_store_o,1,1,1,0,3705,1956,128,1481,475,3559,12055,3,results/screen/mstress-w4-b4/line_store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,line_load_i,0,1,0,1,3819,1956,0,1449,507,3409,12412,0,results/screen/mstress-w4-b4/line_load_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,4,5,line_load_o,1,1,0,1,3855,1956,85,1138,818,4929,11417,3,results/screen/mstress-w4-b4/line_load_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled_count0,-n4 -x4 -y1,4,1,4,5,original_i,0,0,0,0,1890,640,0,0,640,2343,3725,0,results/screen/controlled_count0-w4-b4/original_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,original_o,1,0,0,0,1890,640,0,0,640,2343,3725,0,results/screen/controlled_count0-w4-b4/original_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,line_i,0,1,0,0,1707,640,0,480,160,1718,4747,0,results/screen/controlled_count0-w4-b4/line_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,line_o,1,1,0,0,1707,640,0,480,160,1718,4747,0,results/screen/controlled_count0-w4-b4/line_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,store_o,1,0,1,0,1886,640,22,0,640,2484,3555,4,results/screen/controlled_count0-w4-b4/store_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,line_store_o,1,1,1,0,1698,640,93,464,176,1923,4739,4,results/screen/controlled_count0-w4-b4/line_store_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,line_load_i,0,1,0,1,1714,640,0,475,165,1674,4766,0,results/screen/controlled_count0-w4-b4/line_load_i.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+controlled_count0,-n4 -x4 -y1,4,1,4,5,line_load_o,1,1,0,1,1718,640,2,461,179,1661,4730,1,results/screen/controlled_count0-w4-b4/line_load_o.log,67fa5cf7ff580840de23ac09e8849c9504b3df509415d27fc3b8148d92b4c05c
+sgemm,-n16,4,1,4,5,original_i,0,0,0,0,18358,7504,0,0,7504,14180,15633,0,results/screen/sgemm-w4-b4/original_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,original_o,1,0,0,0,18358,7504,42,0,7504,13964,15251,1,results/screen/sgemm-w4-b4/original_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,line_i,0,1,0,0,14083,7504,0,4523,2981,19894,32279,0,results/screen/sgemm-w4-b4/line_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,line_o,1,1,0,0,14030,7504,64,4496,3008,19196,31185,4,results/screen/sgemm-w4-b4/line_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,store_o,1,0,1,0,18358,7504,42,0,7504,13964,15251,1,results/screen/sgemm-w4-b4/store_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,line_store_o,1,1,1,0,14030,7504,64,4496,3008,19196,31185,4,results/screen/sgemm-w4-b4/line_store_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,line_load_i,0,1,0,1,14065,7504,0,4848,2656,17927,32645,0,results/screen/sgemm-w4-b4/line_load_i.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+sgemm,-n16,4,1,4,5,line_load_o,1,1,0,1,14085,7504,51,4699,2805,18913,32404,4,results/screen/sgemm-w4-b4/line_load_o.log,2e176311ba445a1d18af0c141ce4e5340c9aa3264f497e60a48311508a449485
+controlled_count8,-n4 -x4 -y1,1,1,8,9,original_i,0,0,0,0,11173,1140,0,0,1140,2364,2637,0,results/screen/controlled_count8-w1-b8/original_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,original_o,1,0,0,0,11173,1140,58,0,1140,2523,2523,1,results/screen/controlled_count8-w1-b8/original_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,line_i,0,1,0,0,8343,1140,0,1035,105,1290,6912,0,results/screen/controlled_count8-w1-b8/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,line_o,1,1,0,0,8031,1140,208,1035,105,2141,6552,1,results/screen/controlled_count8-w1-b8/line_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,store_o,1,0,1,0,11173,1140,58,0,1140,2523,2523,1,results/screen/controlled_count8-w1-b8/store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,line_store_o,1,1,1,0,8031,1140,304,1035,105,2237,6552,8,results/screen/controlled_count8-w1-b8/line_store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,line_load_i,0,1,0,1,8343,1140,0,1035,105,1290,6912,0,results/screen/controlled_count8-w1-b8/line_load_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,1,1,8,9,line_load_o,1,1,0,1,8031,1140,208,1035,105,2141,6552,1,results/screen/controlled_count8-w1-b8/line_load_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+mstress,-n32,1,1,8,9,original_i,0,0,0,0,17481,1881,0,0,1881,1986,2048,0,results/screen/mstress-w1-b8/original_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,original_o,1,0,0,0,17481,1881,4,0,1881,1998,2044,1,results/screen/mstress-w1-b8/original_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,line_i,0,1,0,0,9975,1881,0,1719,162,870,8974,0,results/screen/mstress-w1-b8/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,line_o,1,1,0,0,10004,1881,191,1719,162,962,9002,8,results/screen/mstress-w1-b8/line_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,store_o,1,0,1,0,17481,1881,4,0,1881,1998,2044,1,results/screen/mstress-w1-b8/store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,line_store_o,1,1,1,0,10004,1881,191,1719,162,962,9002,8,results/screen/mstress-w1-b8/line_store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,line_load_i,0,1,0,1,9975,1881,0,1719,162,870,8974,0,results/screen/mstress-w1-b8/line_load_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n32,1,1,8,9,line_load_o,1,1,0,1,10004,1881,191,1719,162,962,9002,8,results/screen/mstress-w1-b8/line_load_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+controlled_count8,-n4 -x4 -y1,4,1,8,9,original_i,0,0,0,0,3085,1152,0,0,1152,4586,8535,0,results/screen/controlled_count8-w4-b8/original_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,original_o,1,0,0,0,2974,1152,97,0,1152,6550,7602,1,results/screen/controlled_count8-w4-b8/original_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,line_i,0,1,0,0,2892,1152,0,993,159,1885,9770,0,results/screen/controlled_count8-w4-b8/line_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,line_o,1,1,0,0,2872,1152,147,838,314,2478,8953,2,results/screen/controlled_count8-w4-b8/line_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,store_o,1,0,1,0,2988,1152,121,0,1152,6438,7696,3,results/screen/controlled_count8-w4-b8/store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,line_store_o,1,1,1,0,2816,1152,245,892,260,2416,9033,8,results/screen/controlled_count8-w4-b8/line_store_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,line_load_i,0,1,0,1,2888,1152,0,976,176,1886,9749,0,results/screen/controlled_count8-w4-b8/line_load_i.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+controlled_count8,-n4 -x4 -y1,4,1,8,9,line_load_o,1,1,0,1,2787,1152,146,898,254,2235,8900,1,results/screen/controlled_count8-w4-b8/line_load_o.log,292ee0cd3a61c69513638800677fc44e621569bec27c4004d9e51ead02edb395
+mstress,-n8,4,1,8,9,original_i,0,0,0,0,4766,1956,0,0,1956,7018,7934,0,results/screen/mstress-w4-b8/original_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,original_o,1,0,0,0,4765,1956,81,0,1956,6550,7152,3,results/screen/mstress-w4-b8/original_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,line_i,0,1,0,0,3668,1956,0,1251,705,2427,12512,0,results/screen/mstress-w4-b8/line_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,line_o,1,1,0,0,3697,1956,83,1115,841,4278,11575,8,results/screen/mstress-w4-b8/line_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,store_o,1,0,1,0,4765,1956,81,0,1956,6550,7152,3,results/screen/mstress-w4-b8/store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,line_store_o,1,1,1,0,3697,1956,83,1115,841,4278,11575,8,results/screen/mstress-w4-b8/line_store_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,line_load_i,0,1,0,1,3720,1956,0,1394,562,1874,12838,0,results/screen/mstress-w4-b8/line_load_i.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d
+mstress,-n8,4,1,8,9,line_load_o,1,1,0,1,3712,1956,111,1350,606,2445,12512,8,results/screen/mstress-w4-b8/line_load_o.log,de726e8dae0c5915cb11bdbf276858d25fc7b0c6c6bc6579cb82156893c70d1d

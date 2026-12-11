@@ -1,0 +1,52 @@
+
+/home/zhao2003/cs254a_project3/vortex_research_20261210/build/tests/regression/b0_probe/kernel.elf:	file format elf32-littleriscv
+
+Disassembly of section .init:
+
+80000000 <_start>:
+80000000: fffc0137     	lui	sp, 0xfffc0
+80000004: f14022f3     	csrr	t0, mhartid
+80000008: 00d29313     	slli	t1, t0, 0xd
+8000000c: 40610133     	sub	sp, sp, t1
+80000010: ce102df3     	csrr	s11, 0xce1
+80000014: 34002573     	csrr	a0, mscratch
+80000018: 000d80e7     	jalr	s11
+8000001c: 0000700b     	<unknown>
+80000020: 0000000b     	vx_tmc	zero
+
+Disassembly of section .text:
+
+80000024 <kernel_main>:
+80000024: 01052583     	lw	a1, 0x10(a0)
+80000028: 01852603     	lw	a2, 0x18(a0)
+8000002c: 02052683     	lw	a3, 0x20(a0)
+80000030: cd6023f3     	csrr	t2, 0xcd6
+80000034: cd902e73     	csrr	t3, 0xcd9
+80000038: cd302873     	csrr	a6, 0xcd3
+8000003c: cd7028f3     	csrr	a7, 0xcd7
+80000040: cda022f3     	csrr	t0, 0xcda
+80000044: cd402373     	csrr	t1, 0xcd4
+80000048: 00452783     	lw	a5, 0x4(a0)
+8000004c: 04078c63     	beqz	a5, 0x800000a4 <kernel_main+0x80>
+80000050: 00000713     	li	a4, 0x0
+80000054: 027e03b3     	mul	t2, t3, t2
+80000058: 00852e03     	lw	t3, 0x8(a0)
+8000005c: 01038833     	add	a6, t2, a6
+80000060: 031288b3     	mul	a7, t0, a7
+80000064: 006888b3     	add	a7, a7, t1
+80000068: 03c888b3     	mul	a7, a7, t3
+8000006c: 01180833     	add	a6, a6, a7
+80000070: 030787b3     	mul	a5, a5, a6
+80000074: 00279793     	slli	a5, a5, 0x2
+80000078: 00f58833     	add	a6, a1, a5
+8000007c: 00f608b3     	add	a7, a2, a5
+80000080: 00082283     	lw	t0, 0x0(a6)
+80000084: 0008a303     	lw	t1, 0x0(a7)
+80000088: 006283b3     	add	t2, t0, t1
+8000008c: 00f68e33     	add	t3, a3, a5
+80000090: 007e2023     	sw	t2, 0x0(t3)
+80000094: 00452803     	lw	a6, 0x4(a0)
+80000098: 00170713     	addi	a4, a4, 0x1
+8000009c: 00478793     	addi	a5, a5, 0x4
+800000a0: fd076ce3     	bltu	a4, a6, 0x80000078 <kernel_main+0x54>
+800000a4: 00008067     	ret

@@ -1,0 +1,111 @@
+{
+  "performance_runs": 144,
+  "identical_repeat_pairs": 72,
+  "matched_kernel_and_instruction_counts": true,
+  "strict_port_violations": 0,
+  "frontend_rtl_configurations": 12,
+  "frontend_reference_cycles": 144000,
+  "window_rtl_configurations": 6,
+  "window_reference_cycles": 108000,
+  "all_buffered_frontend_slacks_positive": true,
+  "all_expanded_window_slacks_positive": true,
+  "fcsr_integration_runs": 60,
+  "fcsr_outputs_checked": 10496,
+  "frontend_memory_integration_runs": 12,
+  "arbitrary_packet_order_helper_check": true,
+  "source_reconstruction_checked": true,
+  "area_model": "conditional separate-component budget only; no whole-core PPA",
+  "prior_v3_preserved": true,
+  "primary_performance_runs": 128,
+  "boundary_attribution_runs": 16
+}
+[
+  {
+    "workload": "mixfu",
+    "warps": 1,
+    "registered_feedback": 0,
+    "baseline_cycles": 1200480,
+    "optimized_inorder_cycles": 464543,
+    "expanded_cycles": 459356,
+    "total_inorder_reduction_pct": 61.303561908569904,
+    "total_expanded_reduction_pct": 61.73563907770225,
+    "ooo_marginal_reduction_pct": 1.1165812422100907
+  },
+  {
+    "workload": "mixfu",
+    "warps": 1,
+    "registered_feedback": 1,
+    "baseline_cycles": 1200480,
+    "optimized_inorder_cycles": 506294,
+    "expanded_cycles": 509820,
+    "total_inorder_reduction_pct": 57.82570305211249,
+    "total_expanded_reduction_pct": 57.53198720511795,
+    "ooo_marginal_reduction_pct": -0.6964332976491905
+  },
+  {
+    "workload": "mixfu",
+    "warps": 4,
+    "registered_feedback": 0,
+    "baseline_cycles": 301102,
+    "optimized_inorder_cycles": 240018,
+    "expanded_cycles": 239996,
+    "total_inorder_reduction_pct": 20.28681310652204,
+    "total_expanded_reduction_pct": 20.294119600666882,
+    "ooo_marginal_reduction_pct": 0.009165979218228593
+  },
+  {
+    "workload": "mixfu",
+    "warps": 4,
+    "registered_feedback": 1,
+    "baseline_cycles": 301102,
+    "optimized_inorder_cycles": 242133,
+    "expanded_cycles": 241666,
+    "total_inorder_reduction_pct": 19.58439332850662,
+    "total_expanded_reduction_pct": 19.739490272399387,
+    "ooo_marginal_reduction_pct": 0.19286920824505005
+  },
+  {
+    "workload": "conv3",
+    "warps": 1,
+    "registered_feedback": 0,
+    "baseline_cycles": 50896,
+    "optimized_inorder_cycles": 29944,
+    "expanded_cycles": 28030,
+    "total_inorder_reduction_pct": 41.16629990569003,
+    "total_expanded_reduction_pct": 44.926909776799754,
+    "ooo_marginal_reduction_pct": 6.391931605663903
+  },
+  {
+    "workload": "conv3",
+    "warps": 1,
+    "registered_feedback": 1,
+    "baseline_cycles": 50896,
+    "optimized_inorder_cycles": 30467,
+    "expanded_cycles": 28553,
+    "total_inorder_reduction_pct": 40.138714240804774,
+    "total_expanded_reduction_pct": 43.899324111914495,
+    "ooo_marginal_reduction_pct": 6.282206978041815
+  },
+  {
+    "workload": "conv3",
+    "warps": 4,
+    "registered_feedback": 0,
+    "baseline_cycles": 13019,
+    "optimized_inorder_cycles": 9771,
+    "expanded_cycles": 9153,
+    "total_inorder_reduction_pct": 24.94815269990015,
+    "total_expanded_reduction_pct": 29.695061064597894,
+    "ooo_marginal_reduction_pct": 6.324838808719679
+  },
+  {
+    "workload": "conv3",
+    "warps": 4,
+    "registered_feedback": 1,
+    "baseline_cycles": 13019,
+    "optimized_inorder_cycles": 10133,
+    "expanded_cycles": 9551,
+    "total_inorder_reduction_pct": 22.16760119824871,
+    "total_expanded_reduction_pct": 26.637990629080576,
+    "ooo_marginal_reduction_pct": 5.743609987170628
+  }
+]

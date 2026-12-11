@@ -1,0 +1,11 @@
+{
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "clock_ns": 2,
+  "io_delay_ns": 0.1,
+  "output_load_pf": 0.005,
+  "abc_driver": "BUF_X1",
+  "abc_load_ff": 5,
+  "abc_delay_target_ps": 2000,
+  "wire_parasitics": false,
+  "scope": "one frontend slice; two-entry fetch/decode staging, optional 64-byte line copy and early handoff; excludes scheduler/warp PCs, I-cache/MSHR and full decoder"
+}

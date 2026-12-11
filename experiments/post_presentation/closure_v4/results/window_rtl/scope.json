@@ -1,0 +1,6 @@
+{
+  "metadata_bits": 35,
+  "checks": "typed register RAW/WAR/WAW, FCSR RAW/WAR/WAW with ordinary FP sticky-OR exception, LSU issue order and boundaries",
+  "external": "scoreboard/FU readiness, full instruction storage, arbitration, FCSR tracker and frontend",
+  "mapping": "same constrained ABC settings as buffered frontend study"
+}

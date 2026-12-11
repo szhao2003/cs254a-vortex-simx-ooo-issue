@@ -1,0 +1,30 @@
+[
+  {
+    "warps": 1,
+    "shared": 0,
+    "cell_area_sum_um2": 144.17200000000003,
+    "reported_um2": 144.172,
+    "passed": true
+  },
+  {
+    "warps": 1,
+    "shared": 1,
+    "cell_area_sum_um2": 206.94799999999998,
+    "reported_um2": 206.948,
+    "passed": true
+  },
+  {
+    "warps": 4,
+    "shared": 0,
+    "cell_area_sum_um2": 580.9440000000002,
+    "reported_um2": 580.944,
+    "passed": true
+  },
+  {
+    "warps": 4,
+    "shared": 1,
+    "cell_area_sum_um2": 836.3040000000001,
+    "reported_um2": 836.304,
+    "passed": true
+  }
+]

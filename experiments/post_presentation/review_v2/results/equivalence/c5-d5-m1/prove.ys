@@ -1,0 +1,7 @@
+read_verilog -formal -sv direct.sv cached.sv miter.sv
+prep -top issue_window -flatten
+memory_map
+opt
+dffunmap
+chformal -lower
+sat -seq 2 -tempinduct -maxsteps 8 -set-assumes -prove-asserts -verify -timeout 60

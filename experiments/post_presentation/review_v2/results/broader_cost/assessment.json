@@ -1,0 +1,7 @@
+{
+  "configuration": "RV32, 4 cores, 32 warps/core, 4 lanes, release UUID width",
+  "elaboration_returncode": 0,
+  "width_output": "WIDTH ibuffer=116 scoreboard=111 register_ids=64 special_ids=2\n- /mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/review_v2/results/broader_cost/width_probe.sv:4: Verilog $finish\n- S i m u l a t i o n   R e p o r t: Verilator 5.028 2024-08-21\n- Verilator: $finish at 1ps; walltime 0.001 s; speed 591.279 ps/s\n- Verilator: cpu 0.002 s on 1 threads; alloced 248 MB\n",
+  "read_slang_available": false,
+  "decision": "No integrated GPU area is claimed. Keep actual metadata-window costs, an explicit replication model, and conditional shared-area thresholds. The current broader upstream flow needs a missing SystemVerilog frontend and architectural integration/calibration; source-defined payload widths alone do not establish its area."
+}

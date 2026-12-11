@@ -1,0 +1,22 @@
+[
+  [
+    "sgemv",
+    "-m64 -n64",
+    "vectorized matrix-vector multiply"
+  ],
+  [
+    "stencil3d",
+    "-n8",
+    "27-neighbor three-dimensional stencil"
+  ],
+  [
+    "sort",
+    "fixed total 256 elements",
+    "integer ordering workload"
+  ],
+  [
+    "chase",
+    "-b65536 -i256 -w0",
+    "dependent pointer loads"
+  ]
+]

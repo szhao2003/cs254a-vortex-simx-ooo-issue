@@ -1,0 +1,10 @@
+{
+  "release_logs_verified": 660,
+  "configuration_policy_rows": 330,
+  "rtl_reference_cycles": 2444710,
+  "detected_new_mutations": 22,
+  "mutation_controls": 2,
+  "initial_applications_reproduced": 12,
+  "initial_controlled_configurations_reproduced": 21,
+  "notes": "Independent RTL model checks are not full SimX/RTL equivalence. Two deterministic repetitions are not a statistical performance study."
+}

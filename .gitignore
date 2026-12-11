@@ -12,3 +12,5 @@
 /rtl-before-cost/
 __pycache__/
 *.pyc
+# Private review correspondence; retained locally with the review package.
+/experiments/post_presentation/closure_v4/REVIEW_REQUEST.txt

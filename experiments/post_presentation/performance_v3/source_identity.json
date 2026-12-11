@@ -1,0 +1,5 @@
+{
+  "upstream": "da55a516a48b49013724f697d3c12a48932b449f",
+  "linux_checkout": "/home/zhao2003/cs254a_project3/vortex_perf_20261210",
+  "initial_core_sha256": "7ce03865902ab903db6268dc7da5bba71dfb6abad29ac00e01a3d6cfc3247938"
+}

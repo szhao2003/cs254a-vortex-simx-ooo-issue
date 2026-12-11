@@ -1,0 +1,171 @@
+workload,cores,warps,input,issue_width,fetch_width,depth,cycles,instrs,source
+memory_probe,1,4,2048,1,1,1,27539,11456,round1 applications
+memory_probe,1,4,2048,1,1,2,27395,11456,round1 applications
+memory_probe,1,4,2048,1,1,3,27395,11456,round1 applications
+memory_probe,1,4,2048,1,1,4,27395,11456,round1 applications
+memory_probe,1,4,2048,1,1,5,27395,11456,round1 applications
+multikernel,1,4,256,1,1,1,44595,15968,round1 applications
+multikernel,1,4,256,1,1,2,44510,15968,round1 applications
+multikernel,1,4,256,1,1,3,44510,15968,round1 applications
+multikernel,1,4,256,1,1,4,44510,15968,round1 applications
+multikernel,1,4,256,1,1,5,44510,15968,round1 applications
+regression_sgemm,1,4,16,1,1,1,18358,7504,round1 applications
+regression_sgemm,1,4,16,1,1,2,18358,7504,round1 applications
+regression_sgemm,1,4,16,1,1,3,18358,7504,round1 applications
+regression_sgemm,1,4,16,1,1,4,18358,7504,round1 applications
+regression_sgemm,1,4,16,1,1,5,18358,7504,round1 applications
+memory_probe,4,4,2048,1,1,1,14036,11472,round1 applications
+memory_probe,4,4,2048,1,1,2,13933,11472,round1 applications
+memory_probe,4,4,2048,1,1,3,13933,11472,round1 applications
+memory_probe,4,4,2048,1,1,4,13933,11472,round1 applications
+memory_probe,4,4,2048,1,1,5,13933,11472,round1 applications
+multikernel,4,4,256,1,1,1,19779,20864,round1 applications
+multikernel,4,4,256,1,1,2,19741,20864,round1 applications
+multikernel,4,4,256,1,1,3,19741,20864,round1 applications
+multikernel,4,4,256,1,1,4,19741,20864,round1 applications
+multikernel,4,4,256,1,1,5,19741,20864,round1 applications
+regression_sgemm,4,4,16,1,1,1,4899,7552,round1 applications
+regression_sgemm,4,4,16,1,1,2,4891,7552,round1 applications
+regression_sgemm,4,4,16,1,1,3,4889,7552,round1 applications
+regression_sgemm,4,4,16,1,1,4,4889,7552,round1 applications
+regression_sgemm,4,4,16,1,1,5,4890,7552,round1 applications
+opencl_sgemm,1,32,32,2,2,1,209696,300640,round1 applications
+opencl_sgemm,1,32,32,2,2,2,209863,300640,round1 applications
+opencl_sgemm,1,32,32,2,2,3,209785,300640,round1 applications
+opencl_sgemm,1,32,32,2,2,4,209687,300640,round1 applications
+opencl_sgemm,1,32,32,2,2,5,209904,300640,round1 applications
+opencl_sgemm2,1,32,16,2,2,1,18656,23008,round1 applications
+opencl_sgemm2,1,32,16,2,2,2,18318,23008,round1 applications
+opencl_sgemm2,1,32,16,2,2,3,18750,23008,round1 applications
+opencl_sgemm2,1,32,16,2,2,4,18816,23008,round1 applications
+opencl_sgemm2,1,32,16,2,2,5,18816,23008,round1 applications
+opencl_sgemm3,1,32,16,2,2,1,26270,34208,round1 applications
+opencl_sgemm3,1,32,16,2,2,2,25981,34208,round1 applications
+opencl_sgemm3,1,32,16,2,2,3,26220,34208,round1 applications
+opencl_sgemm3,1,32,16,2,2,4,26130,34208,round1 applications
+opencl_sgemm3,1,32,16,2,2,5,26130,34208,round1 applications
+opencl_sgemm,4,32,32,2,2,1,75594,311680,round1 applications
+opencl_sgemm,4,32,32,2,2,2,76136,311680,round1 applications
+opencl_sgemm,4,32,32,2,2,3,80061,311680,round1 applications
+opencl_sgemm,4,32,32,2,2,4,78219,311680,round1 applications
+opencl_sgemm,4,32,32,2,2,5,72760,311680,round1 applications
+opencl_sgemm2,4,32,16,2,2,1,13271,26688,round1 applications
+opencl_sgemm2,4,32,16,2,2,2,13079,26688,round1 applications
+opencl_sgemm2,4,32,16,2,2,3,13199,26688,round1 applications
+opencl_sgemm2,4,32,16,2,2,4,12593,26688,round1 applications
+opencl_sgemm2,4,32,16,2,2,5,12593,26688,round1 applications
+opencl_sgemm3,4,32,16,2,2,1,15772,37888,round1 applications
+opencl_sgemm3,4,32,16,2,2,2,16259,37888,round1 applications
+opencl_sgemm3,4,32,16,2,2,3,15739,37888,round1 applications
+opencl_sgemm3,4,32,16,2,2,4,15761,37888,round1 applications
+opencl_sgemm3,4,32,16,2,2,5,15674,37888,round1 applications
+opencl_sgemm2,1,4,16,1,1,1,55923,19788,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,16,1,1,5,55923,19788,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,16,1,1,2,55923,19788,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,32,1,1,1,365268,128972,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,32,1,1,5,365268,128972,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,32,1,1,2,365268,128972,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,16,1,1,1,36225,20248,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,16,1,1,5,36643,20248,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,16,1,1,2,36472,20248,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,32,1,1,1,230550,129432,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,32,1,1,5,229904,129432,round1 SGEMM2 factorial
+opencl_sgemm2,1,8,32,1,1,2,230290,129432,round1 SGEMM2 factorial
+opencl_sgemm2,1,32,32,2,2,1,114031,132192,round1 SGEMM2 factorial
+opencl_sgemm2,1,32,32,2,2,5,110299,132192,round1 SGEMM2 factorial
+opencl_sgemm2,1,32,32,2,2,2,112123,132192,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,16,1,1,1,17697,21168,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,16,1,1,5,17697,21168,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,16,1,1,2,17697,21168,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,32,1,1,1,96381,130352,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,32,1,1,5,96381,130352,round1 SGEMM2 factorial
+opencl_sgemm2,4,4,32,1,1,2,96381,130352,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,16,1,1,1,13587,23008,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,16,1,1,5,14231,23008,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,16,1,1,2,14128,23008,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,32,1,1,1,72417,132192,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,32,1,1,5,68099,132192,round1 SGEMM2 factorial
+opencl_sgemm2,4,8,32,1,1,2,69816,132192,round1 SGEMM2 factorial
+opencl_sgemm2,4,32,32,2,2,1,53950,143232,round1 SGEMM2 factorial
+opencl_sgemm2,4,32,32,2,2,5,52155,143232,round1 SGEMM2 factorial
+opencl_sgemm2,4,32,32,2,2,2,52773,143232,round1 SGEMM2 factorial
+opencl_sgemm2,1,4,16,1,1,3,55923,19788,round2 measured
+opencl_sgemm2,1,4,16,1,1,4,55923,19788,round2 measured
+opencl_sgemm2,1,4,32,1,1,3,365268,128972,round2 measured
+opencl_sgemm2,1,4,32,1,1,4,365268,128972,round2 measured
+opencl_sgemm2,1,8,16,1,1,3,36576,20248,round2 measured
+opencl_sgemm2,1,8,16,1,1,4,36643,20248,round2 measured
+opencl_sgemm2,1,8,32,1,1,3,228974,129432,round2 measured
+opencl_sgemm2,1,8,32,1,1,4,229904,129432,round2 measured
+opencl_sgemm2,1,32,32,2,2,3,111882,132192,round2 measured
+opencl_sgemm2,1,32,32,2,2,4,110299,132192,round2 measured
+opencl_sgemm2,4,4,16,1,1,3,17697,21168,round2 measured
+opencl_sgemm2,4,4,16,1,1,4,17697,21168,round2 measured
+opencl_sgemm2,4,4,32,1,1,3,96381,130352,round2 measured
+opencl_sgemm2,4,4,32,1,1,4,96381,130352,round2 measured
+opencl_sgemm2,4,8,16,1,1,3,14231,23008,round2 measured
+opencl_sgemm2,4,8,16,1,1,4,14231,23008,round2 measured
+opencl_sgemm2,4,8,32,1,1,3,68511,132192,round2 measured
+opencl_sgemm2,4,8,32,1,1,4,68099,132192,round2 measured
+opencl_sgemm2,4,32,32,2,2,3,53153,143232,round2 measured
+opencl_sgemm2,4,32,32,2,2,4,53021,143232,round2 measured
+native_sgemv,1,4,-m64 -n64,1,1,1,12851,4688,round2 measured
+native_sgemv,1,4,-m64 -n64,1,1,2,12851,4688,round2 measured
+native_sgemv,1,4,-m64 -n64,1,1,3,12851,4688,round2 measured
+native_sgemv,1,4,-m64 -n64,1,1,4,12851,4688,round2 measured
+native_sgemv,1,4,-m64 -n64,1,1,5,12851,4688,round2 measured
+native_stencil3d,1,4,-n8,1,1,1,65206,27792,round2 measured
+native_stencil3d,1,4,-n8,1,1,2,65204,27792,round2 measured
+native_stencil3d,1,4,-n8,1,1,3,65204,27792,round2 measured
+native_stencil3d,1,4,-n8,1,1,4,65204,27792,round2 measured
+native_stencil3d,1,4,-n8,1,1,5,65204,27792,round2 measured
+native_sort,1,4,256 total elements,1,1,1,446973,181776,round2 measured
+native_sort,1,4,256 total elements,1,1,2,446973,181776,round2 measured
+native_sort,1,4,256 total elements,1,1,3,446980,181776,round2 measured
+native_sort,1,4,256 total elements,1,1,4,446976,181776,round2 measured
+native_sort,1,4,256 total elements,1,1,5,446976,181776,round2 measured
+native_chase,1,4,-b65536 -i256 -w0,1,1,1,12969,341,round2 measured
+native_chase,1,4,-b65536 -i256 -w0,1,1,2,12960,341,round2 measured
+native_chase,1,4,-b65536 -i256 -w0,1,1,3,12960,341,round2 measured
+native_chase,1,4,-b65536 -i256 -w0,1,1,4,12960,341,round2 measured
+native_chase,1,4,-b65536 -i256 -w0,1,1,5,12960,341,round2 measured
+native_sgemv,4,4,-m64 -n64,1,1,1,3683,4736,round2 measured
+native_sgemv,4,4,-m64 -n64,1,1,2,3683,4736,round2 measured
+native_sgemv,4,4,-m64 -n64,1,1,3,3683,4736,round2 measured
+native_sgemv,4,4,-m64 -n64,1,1,4,3683,4736,round2 measured
+native_sgemv,4,4,-m64 -n64,1,1,5,3683,4736,round2 measured
+native_stencil3d,4,4,-n8,1,1,1,16842,27840,round2 measured
+native_stencil3d,4,4,-n8,1,1,2,16842,27840,round2 measured
+native_stencil3d,4,4,-n8,1,1,3,16842,27840,round2 measured
+native_stencil3d,4,4,-n8,1,1,4,16842,27840,round2 measured
+native_stencil3d,4,4,-n8,1,1,5,16842,27840,round2 measured
+native_sort,4,4,256 total elements,1,1,1,112152,181824,round2 measured
+native_sort,4,4,256 total elements,1,1,2,112152,181824,round2 measured
+native_sort,4,4,256 total elements,1,1,3,112157,181824,round2 measured
+native_sort,4,4,256 total elements,1,1,4,112168,181824,round2 measured
+native_sort,4,4,256 total elements,1,1,5,112168,181824,round2 measured
+native_chase,4,4,-b65536 -i256 -w0,1,1,1,13489,341,round2 measured
+native_chase,4,4,-b65536 -i256 -w0,1,1,2,13480,341,round2 measured
+native_chase,4,4,-b65536 -i256 -w0,1,1,3,13480,341,round2 measured
+native_chase,4,4,-b65536 -i256 -w0,1,1,4,13480,341,round2 measured
+native_chase,4,4,-b65536 -i256 -w0,1,1,5,13480,341,round2 measured
+opencl_sgemm2,1,32,16,1,1,1,31011,23008,round2 fixed-width measured
+opencl_sgemm2,1,32,16,1,1,2,30719,23008,round2 fixed-width measured
+opencl_sgemm2,1,32,16,1,1,3,30598,23008,round2 fixed-width measured
+opencl_sgemm2,1,32,16,1,1,4,31005,23008,round2 fixed-width measured
+opencl_sgemm2,1,32,16,1,1,5,31005,23008,round2 fixed-width measured
+opencl_sgemm2,1,32,32,1,1,1,165134,132192,round2 fixed-width measured
+opencl_sgemm2,1,32,32,1,1,2,165765,132192,round2 fixed-width measured
+opencl_sgemm2,1,32,32,1,1,3,165451,132192,round2 fixed-width measured
+opencl_sgemm2,1,32,32,1,1,4,166085,132192,round2 fixed-width measured
+opencl_sgemm2,1,32,32,1,1,5,166085,132192,round2 fixed-width measured
+opencl_sgemm2,4,32,16,1,1,1,15699,26688,round2 fixed-width measured
+opencl_sgemm2,4,32,16,1,1,2,15798,26688,round2 fixed-width measured
+opencl_sgemm2,4,32,16,1,1,3,15932,26688,round2 fixed-width measured
+opencl_sgemm2,4,32,16,1,1,4,15786,26688,round2 fixed-width measured
+opencl_sgemm2,4,32,16,1,1,5,15786,26688,round2 fixed-width measured
+opencl_sgemm2,4,32,32,1,1,1,66492,143232,round2 fixed-width measured
+opencl_sgemm2,4,32,32,1,1,2,65360,143232,round2 fixed-width measured
+opencl_sgemm2,4,32,32,1,1,3,67156,143232,round2 fixed-width measured
+opencl_sgemm2,4,32,32,1,1,4,65924,143232,round2 fixed-width measured
+opencl_sgemm2,4,32,32,1,1,5,65924,143232,round2 fixed-width measured

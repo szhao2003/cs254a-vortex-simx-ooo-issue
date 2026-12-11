@@ -1,0 +1,8 @@
+{
+  "scope": "capacity5 depth5 OoO; reset on first edge; arbitrary subsequent inputs; valid queue and dependency invariants",
+  "status": "proved_inductively",
+  "timeout_seconds": 120,
+  "direct_source_sha256": "663cd812b0f496be77fef4f7e11a8c6dbcddab874c01847e49c77dc97fe3919e",
+  "cached_source_sha256": "e59e0b3b283086b2e67434b151a0a2c62eb9054e01bf1f65a7d97901e747f6cf",
+  "returncode": 0
+}

@@ -1,0 +1,9 @@
+{
+  "library_sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "clock_ns": 2,
+  "io_delay_ns": 0.1,
+  "load_pf": 0.005,
+  "wire_parasitics": false,
+  "initial_rtl_sha256": "ecf1a2c883b938acf1324e9e171c4ec848724e1eef70f48f93ce8daf00504665",
+  "notes": "Matched capacity within every pair; five entries model four buffered instructions plus staging head. No full GPU claim."
+}

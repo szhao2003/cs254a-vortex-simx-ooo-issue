@@ -1,0 +1,7 @@
+{
+  "runs": 128,
+  "identical_repeats": true,
+  "issue_width": 1,
+  "fetch_width": 1,
+  "all_outputs_checked": true
+}

@@ -1,0 +1,34 @@
+make: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/conv3'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/stub'
+CONFIGS="-DVX_CFG_NUM_CORES=1 -DVX_CFG_NUM_WARPS=4 -DVX_CFG_NUM_THREADS=4 -DVX_CFG_ISSUE_WIDTH=1 -DVX_CFG_FETCH_WIDTH=1 -DVX_CFG_IBUF_SIZE=8 -DVX_CFG_L1_LINK_LATENCY=0"     make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime
+make[1]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+DESTDIR=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime make -C /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx /home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/libsimx.so
+make[2]: Entering directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[2]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sim/simx'
+make[1]: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime/simx'
+LD_LIBRARY_PATH=/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/sw/runtime: VORTEX_DRIVER=simx ./conv3 -n16
+open device connection
+data type: float
+matrix size: 16x16
+allocate device memory
+dev_argI=0x30000
+dev_argW=0x30540
+dev_argO=0x30580
+upload source buffer
+upload weight buffer
+load kernel module
+start device
+download destination buffer
+wait for completion
+Elapsed time: 27 ms
+verify result
+cleanup
+PERF: instrs=5072, cycles=9726, IPC=0.521
+WINDOW_STATS core=cluster0-socket0-core0 mode=o4 issued=5072 bypassed=67 blocked_no_candidate=14167 blocked_dependency=4262 blocked_fu=273 blocked_ready=81 operand_rejects=0 bypass_operand_rejects=0
+RESEARCH_STATS core=cluster0-socket0-core0 depth=9 head_first=0 cross_fp=0 occupancy_0=0 blocked_occupancy_0=0 selected_0=5005 occupancy_1=5524 blocked_occupancy_1=3229 selected_1=67 occupancy_2=2737 blocked_occupancy_2=2008 selected_2=0 occupancy_3=1785 blocked_occupancy_3=1286 selected_3=0 occupancy_4=1150 blocked_occupancy_4=787 selected_4=0 occupancy_5=14873 blocked_occupancy_5=11473 selected_5=0 boundary=12128 non_alu=7344 scoreboard=6423 queued=3562 fu=324 offered=81 lost=14
+PROTO_STATS core=cluster0-socket0-core0 line_buffer=1 cross_store=0 load_priority=0 buffer_slots=8 scan_depth=9 line_hits=3211 fetch_requests=1861 load_bypass=0 load_bypasses=0 fp_issue=0 fp_bypasses=0 early_pc=1 early_handoffs=4172 occupancy_0=0 selected_0=5005 occupancy_1=5524 selected_1=67 occupancy_2=2737 selected_2=0 occupancy_3=1785 selected_3=0 occupancy_4=1150 selected_4=0 occupancy_5=2000 selected_5=0 occupancy_6=2844 selected_6=0 occupancy_7=1973 selected_7=0 occupancy_8=3553 selected_8=0 occupancy_9=4503 selected_9=0 occupancy_10=0 selected_10=0 occupancy_11=0 selected_11=0 occupancy_12=0 selected_12=0 occupancy_13=0 selected_13=0 occupancy_14=0 selected_14=0 occupancy_15=0 selected_15=0 occupancy_16=0 selected_16=0 occupancy_17=0 selected_17=0
+PASSED!
+make: Leaving directory '/home/zhao2003/cs254a_project3/vortex_perf_20261210/build/tests/regression/conv3'

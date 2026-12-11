@@ -1,0 +1,12 @@
+case,passed,cycle,signal
+control,1,,
+missing_raw,1,3,selected_valid
+missing_war,1,7,selected_valid
+missing_waw,1,99,selected_valid
+cross_boundary,1,103,selected_valid
+lost_mask,1,111,selected_mask
+pop_without_accept,1,314,push_ready
+broken_compaction,1,316,selected_regs
+youngest_first,1,316,selected_index
+zero_is_dependency,1,115,selected_valid
+scan_too_far,1,340,selected_valid

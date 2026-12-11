@@ -1,0 +1,72 @@
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b0/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b0/trace.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b0/b0_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b0/b0_release.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b1/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b1/trace.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b1/b1_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/b1/b1_release.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/o4/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/o4/trace.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/o4/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/o4/o4_release.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/retry/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/retry/trace.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/retry/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/retry/o4_release.log:PERF: instrs=168, cycles=619, IPC=0.271
+PASS: #33 rejected at 478, issued once at 479, operands at 481. All three runs issued the same 168 UUIDs.
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/hazards/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/hazards/trace.log:PERF: instrs=220, cycles=742, IPC=0.296
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/hazards/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/hazards/o4_release.log:PERF: instrs=220, cycles=742, IPC=0.296
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/boundaries/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/boundaries/trace.log:PERF: instrs=940, cycles=2959, IPC=0.318
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/boundaries/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-s2/boundaries/o4_release.log:PERF: instrs=940, cycles=2959, IPC=0.318
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b0/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b0/trace.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b0/b0_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b0/b0_release.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b1/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b1/trace.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b1/b1_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/b1/b1_release.log:PERF: instrs=168, cycles=622, IPC=0.270
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/o4/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/o4/trace.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/o4/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/o4/o4_release.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/retry/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/retry/trace.log:PERF: instrs=168, cycles=619, IPC=0.271
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/retry/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/retry/o4_release.log:PERF: instrs=168, cycles=619, IPC=0.271
+PASS: #33 rejected at 478, issued once at 479, operands at 481. All three runs issued the same 168 UUIDs.
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/hazards/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/hazards/trace.log:PERF: instrs=220, cycles=736, IPC=0.299
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/hazards/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/hazards/o4_release.log:PERF: instrs=220, cycles=736, IPC=0.299
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/boundaries/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/boundaries/trace.log:PERF: instrs=940, cycles=2959, IPC=0.318
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/boundaries/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/correctness-fp5/boundaries/o4_release.log:PERF: instrs=940, cycles=2959, IPC=0.318
+PASS: 32 bypasses preserved a partial lane mask through commit; 32 decoded XORs waited for an older store to issue.
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/baseline/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/baseline/trace.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/baseline/b1_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/baseline/b1_release.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/s2/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/s2/trace.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/s2/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/s2/o4_release.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp2/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp2/trace.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp2/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp2/o4_release.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp5/trace.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp5/trace.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp5/o4_release.log:PASSED!
+/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/results/fp-probe/fp5/o4_release.log:PERF: instrs=1088, cycles=3372, IPC=0.323
+{'policy': 'baseline', 'war_checks': 32, 'independent_checks': 32, 'successful_fp_crossings': 0, 'unique_issues': 1088}
+{'policy': 's2', 'war_checks': 32, 'independent_checks': 32, 'successful_fp_crossings': 0, 'unique_issues': 1088}
+{'policy': 'fp2', 'war_checks': 32, 'independent_checks': 32, 'successful_fp_crossings': 32, 'unique_issues': 1088}
+{'policy': 'fp5', 'war_checks': 32, 'independent_checks': 32, 'successful_fp_crossings': 32, 'unique_issues': 1088}

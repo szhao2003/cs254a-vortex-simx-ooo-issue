@@ -1,0 +1,47 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _7022_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _7118_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _7022_/CK (DFF_X1)
+   0.0836    0.0836 v _7022_/Q (DFF_X1)
+   0.1405    0.2241 ^ _6854_/ZN (NOR4_X1)
+   0.0380    0.2621 v _6855_/ZN (NAND4_X1)
+   0.1305    0.3926 ^ _6856_/ZN (NOR4_X1)
+   0.0270    0.4195 v _5023_/ZN (NOR2_X1)
+   0.0535    0.4731 ^ _5024_/ZN (NAND3_X1)
+   0.0389    0.5120 v _5025_/ZN (INV_X1)
+   0.0866    0.5986 ^ _5309_/ZN (AOI21_X1)
+   0.0728    0.6714 v _5310_/ZN (OAI21_X1)
+   0.0730    0.7443 ^ _5873_/ZN (AOI211_X1)
+   0.0748    0.8191 ^ _5874_/Z (BUF_X1)
+   0.0150    0.8342 v _5878_/ZN (NOR2_X1)
+   0.1203    0.9545 ^ _5879_/ZN (NOR2_X1)
+   0.0877    1.0422 ^ _5924_/Z (BUF_X1)
+   0.0624    1.1045 v _5927_/Z (MUX2_X1)
+   0.0000    1.1046 v _7118_/D (DFF_X1)
+             1.1046   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _7118_/CK (DFF_X1)
+  -0.0407    1.9593   library setup time
+             1.9593   data required time
+-------------------------------------------------------------
+             1.9593   data required time
+            -1.1046   data arrival time
+-------------------------------------------------------------
+             0.8548   slack (MET)
+
+

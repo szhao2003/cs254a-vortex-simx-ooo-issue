@@ -1,0 +1,44 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _2185_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _2133_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _2185_/CK (DFF_X1)
+   0.1506    0.1506 ^ _2185_/Q (DFF_X1)
+   0.0526    0.2032 ^ _1773_/ZN (XNOR2_X1)
+   0.0349    0.2380 v _1775_/ZN (OAI221_X1)
+   0.0852    0.3232 ^ _1776_/ZN (NOR4_X1)
+   0.0332    0.3565 v _1785_/ZN (OAI33_X1)
+   0.0449    0.4014 v _1789_/ZN (AND4_X1)
+   0.6807    1.0821 ^ _1794_/ZN (AOI221_X1)
+   0.0499    1.1320 v _1796_/ZN (NOR2_X1)
+   0.0791    1.2111 ^ _1897_/ZN (XNOR2_X1)
+   0.3290    1.5400 v _1899_/ZN (NAND4_X1)
+   0.6020    2.1421 ^ _1900_/ZN (AOI21_X1)
+   0.0593    2.2014 v _1902_/Z (MUX2_X1)
+   0.0000    2.2014 v _2133_/D (DFF_X1)
+             2.2014   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _2133_/CK (DFF_X1)
+  -0.0426    1.9574   library setup time
+             1.9574   data required time
+-------------------------------------------------------------
+             1.9574   data required time
+            -2.2014   data arrival time
+-------------------------------------------------------------
+            -0.2439   slack (VIOLATED)
+
+

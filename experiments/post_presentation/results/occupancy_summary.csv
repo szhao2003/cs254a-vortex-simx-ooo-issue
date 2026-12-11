@@ -1,0 +1,13 @@
+workload,cores,nonempty_warp_cycles,delivered_at_most_2_pct,blocked_at_most_2_pct,accepted_bypasses,adjacent_bypass_pct,fifth_position_bypasses,offered_bypasses,unaccepted_offers
+memory_probe,1,49608,96.41,95.87,791,100.0,0,909,118
+multikernel,1,41064,97.08,95.56,64,100.0,0,67,3
+regression_sgemm,1,15251,91.56,86.44,42,100.0,0,51,9
+memory_probe,4,26851,93.67,90.32,683,100.0,0,683,0
+multikernel,4,58704,81.62,72.97,129,100.0,0,145,16
+regression_sgemm,4,19571,84.03,78.24,97,92.78,4,133,36
+opencl_sgemm,1,5264869,62.81,61.8,2096,64.55,2,8961,6865
+opencl_sgemm2,1,390222,60.8,61.5,474,66.46,0,1234,760
+opencl_sgemm3,1,511079,60.33,60.74,365,63.56,0,1235,870
+opencl_sgemm,4,6953818,47.89,38.29,2491,65.4,52,7521,5030
+opencl_sgemm2,4,258525,56.83,52.13,308,83.44,0,786,478
+opencl_sgemm3,4,330320,59.2,51.37,162,67.28,5,526,364

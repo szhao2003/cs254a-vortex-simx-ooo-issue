@@ -1,0 +1,7 @@
+
+-- Running command `help read_slang' --
+No such command or cell type: read_slang
+
+End of script. Logfile hash: f037b674c7, CPU: user 0.00s system 0.01s, MEM: 14.75 MB peak
+Yosys 0.57+157 (git sha1 b9dc57841, g++ 11.4.0-1ubuntu1~22.04.2 -fPIC -O3)
+Time spent: 100% 1x help (0 sec)

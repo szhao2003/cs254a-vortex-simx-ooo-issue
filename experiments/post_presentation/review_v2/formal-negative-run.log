@@ -1,0 +1,1 @@
+{'fault': 'cached column compaction', 'detected': True, 'returncode': 1, 'criterion': 'functional SAT counterexample, not a compilation or setup failure'}

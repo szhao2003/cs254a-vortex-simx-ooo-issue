@@ -1,0 +1,2 @@
+{'capacity': 5, 'depth': 5, 'mode': 0, 'area_um2': 1293.292, 'slack_ns': 0.5632, 'storage_area_um2': 691.866, 'combinational_area_um2': 601.426, 'cells': 494, 'flops': 153, 'rtl_sha256': '45fc722ae3a431b86580200687b453f3993a5e9991c30cc8176cfeb8b61160ee'}
+{'capacity': 5, 'depth': 5, 'mode': 1, 'area_um2': 2242.912, 'slack_ns': -0.3635, 'storage_area_um2': 691.866, 'combinational_area_um2': 1551.046, 'cells': 1222, 'flops': 153, 'rtl_sha256': '45fc722ae3a431b86580200687b453f3993a5e9991c30cc8176cfeb8b61160ee'}

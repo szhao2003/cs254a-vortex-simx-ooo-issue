@@ -1,0 +1,6 @@
+{'capacity': 5, 'design': 'inorder', 'metadata_bits': 35, 'area_um2': 1533.49, 'sequential_area_um2': 804.916, 'combinational_area_um2': 728.574, 'slack_ns': 1.3115, 'flops': 178, 'cell_area_sum_um2': 1533.4900000000002}
+{'capacity': 5, 'design': 'integer', 'metadata_bits': 35, 'area_um2': 2278.29, 'sequential_area_um2': 850.1360000000001, 'combinational_area_um2': 1428.154, 'slack_ns': 0.995, 'flops': 188, 'cell_area_sum_um2': 2278.29}
+{'capacity': 5, 'design': 'expanded', 'metadata_bits': 35, 'area_um2': 2346.12, 'sequential_area_um2': 850.1360000000001, 'combinational_area_um2': 1495.984, 'slack_ns': 1.0052, 'flops': 188, 'cell_area_sum_um2': 2346.12}
+{'capacity': 9, 'design': 'inorder', 'metadata_bits': 35, 'area_um2': 2743.524, 'sequential_area_um2': 1442.518, 'combinational_area_um2': 1301.006, 'slack_ns': 1.2427, 'flops': 319, 'cell_area_sum_um2': 2743.524}
+{'capacity': 9, 'design': 'integer', 'metadata_bits': 35, 'area_um2': 4314.786, 'sequential_area_um2': 1605.3100000000002, 'combinational_area_um2': 2709.476, 'slack_ns': 0.8548, 'flops': 355, 'cell_area_sum_um2': 4314.786}
+{'capacity': 9, 'design': 'expanded', 'metadata_bits': 35, 'area_um2': 4470.662, 'sequential_area_um2': 1605.3100000000002, 'combinational_area_um2': 2865.352, 'slack_ns': 0.8535, 'flops': 355, 'cell_area_sum_um2': 4470.662}

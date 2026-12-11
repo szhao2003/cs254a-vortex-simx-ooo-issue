@@ -1,0 +1,6 @@
+{
+  "traces": 6,
+  "all_cycle_counts_match": true,
+  "all_gto_grants_checked": true,
+  "observations_not_root_cause_proof": true
+}

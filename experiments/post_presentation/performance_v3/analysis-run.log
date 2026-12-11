@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/mnt/d/A Course UCLA/CS 254A/Project/Checkpoint_Repository/experiments/post_presentation/performance_v3/analyze.py", line 51, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'

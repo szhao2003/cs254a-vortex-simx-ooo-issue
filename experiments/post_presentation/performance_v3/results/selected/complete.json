@@ -1,0 +1,8 @@
+{
+  "rows": 192,
+  "repeats": 2,
+  "all_repeats_identical": true,
+  "all_application_outputs_checked": true,
+  "fcsr_counter_limit": 16,
+  "serial_control_tracks_readers": true
+}

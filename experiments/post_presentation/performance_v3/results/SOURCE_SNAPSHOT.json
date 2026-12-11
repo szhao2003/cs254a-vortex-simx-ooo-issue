@@ -1,0 +1,36 @@
+{
+  "base": "da55a516a48b49013724f697d3c12a48932b449f",
+  "patch_sha256": "77ef7f1836fe8c33e19fef78514c5e3468f08717322876765748756581d91f2f",
+  "patch_bytes": 43570,
+  "clean_patch_application_checked": true,
+  "applied_sources_match_running_checkout": true,
+  "files": {
+    "sim/common/simobject.h": "4ec9495d47a344a2c97f3d0c87d64f126840257e0607d3875fa76a1b9fa42208",
+    "sim/common/simobject_functional.h": "489c4e8f3b8e1773acc72db1fcc331e871c3c61ae88e56c89bdf4ca2c779a70d",
+    "sim/simx/core.cpp": "39c6264ec1a6901fb591c8f858a0088c8be9e08853d5dc3f049f291cd6a96cf9",
+    "sim/simx/core.h": "fe84df3f683ab769b6698b66712e32aa7588b0d14f1ce3569f93701784f51e42",
+    "sim/simx/instr_trace.h": "2de67ff779020c88a4c29015971d631b52ff95c528ab9f313f1dcfd2e23a5746",
+    "sim/simx/scheduler.cpp": "ea51a247d846b400f0a8d391687470bd7e97280e109f53cbb70f2d36cf571c1c",
+    "sim/simx/scheduler.h": "a12cc93938ecb783afa347e18fa13174f798ce424fbbcc6cfb6f7ab7b5fc7fba",
+    "sim/simx/scoreboard.cpp": "38a1c04e4b82260b7c79c878b45fa2fcd01f78b3f35bba2c93bb83c631446e5f",
+    "sim/simx/scoreboard.h": "e3758112e72d693e5487dcd0f63ef38107288404558ccab8a9c8dab1ea6eccdc",
+    "sim/simx/socket.cpp": "2c9fcc9f17563021b6a0a565eba7db54c0466b79a0661a86ce4360942f3a094c",
+    "sim/simx/types.h": "02ea4cbec870bf3d7ec13f88e1a6b3a1704c748bb369ebc155a411529015fb2b",
+    "sw/common/ringqueue.h": "81da0474c942686244209f4662c7064504a1aba84454636c3d84b08cfc50b31b"
+  },
+  "status": [
+    "M  sim/common/simobject.h",
+    "M  sim/common/simobject_functional.h",
+    "MM sim/simx/core.cpp",
+    " M sim/simx/core.h",
+    " M sim/simx/instr_trace.h",
+    " M sim/simx/scheduler.cpp",
+    " M sim/simx/scheduler.h",
+    " M sim/simx/scoreboard.cpp",
+    " M sim/simx/scoreboard.h",
+    " M sim/simx/socket.cpp",
+    "MM sim/simx/types.h",
+    "M  sw/common/ringqueue.h"
+  ],
+  "scope": "source reconstruction checked; not a new clean build"
+}

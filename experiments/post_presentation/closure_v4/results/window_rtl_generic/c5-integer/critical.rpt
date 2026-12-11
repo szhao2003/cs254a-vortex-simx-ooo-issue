@@ -1,0 +1,190 @@
+Startpoint: _4007_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3998_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4007_/CK (DFF_X1)
+   0.0913    0.0913 v _4007_/Q (DFF_X1)
+   0.1295    0.2208 v _2822_/ZN (OR4_X1)
+   0.1180    0.3388 ^ _2825_/ZN (AOI211_X1)
+   0.0372    0.3759 v _2862_/ZN (NAND4_X1)
+   0.0548    0.4307 v _2863_/ZN (AND3_X1)
+   0.0412    0.4719 ^ _2867_/ZN (OAI211_X1)
+   0.0354    0.5074 ^ _3171_/ZN (AND2_X1)
+   0.0534    0.5608 ^ _3172_/Z (BUF_X1)
+   0.1050    0.6658 v _3258_/ZN (NAND4_X1)
+   0.1433    0.8091 ^ _3262_/ZN (AOI21_X1)
+   0.0879    0.8970 ^ _3307_/Z (BUF_X1)
+   0.0624    0.9594 v _3310_/Z (MUX2_X1)
+   0.0000    0.9594 v _3998_/D (DFF_X1)
+             0.9594   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _3998_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -0.9594   data arrival time
+-------------------------------------------------------------
+             1.0000   slack (MET)
+
+
+Startpoint: _4007_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3999_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4007_/CK (DFF_X1)
+   0.0913    0.0913 v _4007_/Q (DFF_X1)
+   0.1295    0.2208 v _2822_/ZN (OR4_X1)
+   0.1180    0.3388 ^ _2825_/ZN (AOI211_X1)
+   0.0372    0.3759 v _2862_/ZN (NAND4_X1)
+   0.0548    0.4307 v _2863_/ZN (AND3_X1)
+   0.0412    0.4719 ^ _2867_/ZN (OAI211_X1)
+   0.0354    0.5074 ^ _3171_/ZN (AND2_X1)
+   0.0534    0.5608 ^ _3172_/Z (BUF_X1)
+   0.1050    0.6658 v _3258_/ZN (NAND4_X1)
+   0.1433    0.8091 ^ _3262_/ZN (AOI21_X1)
+   0.0879    0.8970 ^ _3307_/Z (BUF_X1)
+   0.0624    0.9594 v _3312_/Z (MUX2_X1)
+   0.0000    0.9594 v _3999_/D (DFF_X1)
+             0.9594   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _3999_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -0.9594   data arrival time
+-------------------------------------------------------------
+             1.0000   slack (MET)
+
+
+Startpoint: _4007_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _4000_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4007_/CK (DFF_X1)
+   0.0913    0.0913 v _4007_/Q (DFF_X1)
+   0.1295    0.2208 v _2822_/ZN (OR4_X1)
+   0.1180    0.3388 ^ _2825_/ZN (AOI211_X1)
+   0.0372    0.3759 v _2862_/ZN (NAND4_X1)
+   0.0548    0.4307 v _2863_/ZN (AND3_X1)
+   0.0412    0.4719 ^ _2867_/ZN (OAI211_X1)
+   0.0354    0.5074 ^ _3171_/ZN (AND2_X1)
+   0.0534    0.5608 ^ _3172_/Z (BUF_X1)
+   0.1050    0.6658 v _3258_/ZN (NAND4_X1)
+   0.1433    0.8091 ^ _3262_/ZN (AOI21_X1)
+   0.0879    0.8970 ^ _3307_/Z (BUF_X1)
+   0.0624    0.9594 v _3314_/Z (MUX2_X1)
+   0.0000    0.9594 v _4000_/D (DFF_X1)
+             0.9594   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _4000_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -0.9594   data arrival time
+-------------------------------------------------------------
+             1.0000   slack (MET)
+
+
+Startpoint: _4007_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3977_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4007_/CK (DFF_X1)
+   0.0913    0.0913 v _4007_/Q (DFF_X1)
+   0.1295    0.2208 v _2822_/ZN (OR4_X1)
+   0.1180    0.3388 ^ _2825_/ZN (AOI211_X1)
+   0.0372    0.3759 v _2862_/ZN (NAND4_X1)
+   0.0548    0.4307 v _2863_/ZN (AND3_X1)
+   0.0412    0.4719 ^ _2867_/ZN (OAI211_X1)
+   0.0354    0.5074 ^ _3171_/ZN (AND2_X1)
+   0.0534    0.5608 ^ _3172_/Z (BUF_X1)
+   0.1050    0.6658 v _3258_/ZN (NAND4_X1)
+   0.1433    0.8091 ^ _3262_/ZN (AOI21_X1)
+   0.0879    0.8970 ^ _3263_/Z (BUF_X1)
+   0.0624    0.9594 v _3264_/Z (MUX2_X1)
+   0.0000    0.9594 v _3977_/D (DFF_X1)
+             0.9594   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _3977_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -0.9594   data arrival time
+-------------------------------------------------------------
+             1.0000   slack (MET)
+
+
+Startpoint: _4007_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _3978_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _4007_/CK (DFF_X1)
+   0.0913    0.0913 v _4007_/Q (DFF_X1)
+   0.1295    0.2208 v _2822_/ZN (OR4_X1)
+   0.1180    0.3388 ^ _2825_/ZN (AOI211_X1)
+   0.0372    0.3759 v _2862_/ZN (NAND4_X1)
+   0.0548    0.4307 v _2863_/ZN (AND3_X1)
+   0.0412    0.4719 ^ _2867_/ZN (OAI211_X1)
+   0.0354    0.5074 ^ _3171_/ZN (AND2_X1)
+   0.0534    0.5608 ^ _3172_/Z (BUF_X1)
+   0.1050    0.6658 v _3258_/ZN (NAND4_X1)
+   0.1433    0.8091 ^ _3262_/ZN (AOI21_X1)
+   0.0879    0.8970 ^ _3263_/Z (BUF_X1)
+   0.0624    0.9594 v _3266_/Z (MUX2_X1)
+   0.0000    0.9594 v _3978_/D (DFF_X1)
+             0.9594   data arrival time
+
+   2.0000    2.0000   clock clk (rise edge)
+   0.0000    2.0000   clock network delay (ideal)
+   0.0000    2.0000   clock reconvergence pessimism
+             2.0000 ^ _3978_/CK (DFF_X1)
+  -0.0406    1.9594   library setup time
+             1.9594   data required time
+-------------------------------------------------------------
+             1.9594   data required time
+            -0.9594   data arrival time
+-------------------------------------------------------------
+             1.0000   slack (MET)
+
+
