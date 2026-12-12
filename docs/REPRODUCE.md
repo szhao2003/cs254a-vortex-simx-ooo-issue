@@ -124,7 +124,7 @@ This copies the unchanged proof contract into a fresh folder. Its reset/reachabl
 
 ## 7. Independently check fresh output
 
-`verify_fresh.py` uses Python's standard library. It checks unique run manifests and execution-source hashes, coverage, fresh simulation logs and counters, repeated results, kernel hashes, RTL reference logs, mapped-cell area sums, synthesis/STA logs, and the limited proof. Published values are expected references; they never substitute for execution evidence. The verifier rejects archived-result directories and incomplete output. Successful checks write `verification-<suite>.json` below the selected output directory.
+`verify_fresh.py` uses Python's standard library. It checks unique run manifests and execution-source hashes, coverage, fresh simulation logs and counters, repeated results, kernel hashes, RTL reference logs, mapped-cell area sums, synthesis/STA logs, and the limited proof. Published values are expected references; they never substitute for execution evidence. The verifier rejects archived-result directories and incomplete output. Successful checks write `verification-<suite>.json` below the selected output directory. Frontend/memory cases must cover each expected configuration exactly once. FCSR output counts and counters, and RTL reference counts/counters, are checked against their raw logs and expected tables.
 
 After executing **all** commands above, including the optional proof, run:
 
@@ -139,3 +139,11 @@ For partial reproduction, select the corresponding suite instead. `analyze.py` i
 Published measurements remain under `experiments/post_presentation/closure_v4/results/`; fresh checks are under your `VORTEX_OUTPUT`. `RESULTS.md`, `AUDIT_NOTES.md`, and `AUDIT.json` describe the measurement scope. Historical preparation/export scripts and absolute paths in old logs document the original campaign; they are not the current reproduction entry points. The earlier rounds remain available for provenance.
 
 Nothing here claims full GPU RTL integration, whole-core area/power, physical clock closure, or a fresh OS installation test. The final report is submitted separately; this repository is its code/data artifact.
+
+To exercise the verifier against deliberately corrupted **temporary copies** of a completed output, with the pinned RTL environment sourced:
+
+```bash
+python3 "$ARTIFACT/scripts/test_fresh_verifier.py" --output "$VORTEX_OUTPUT"
+```
+
+This checks rejection of duplicate frontend cases, altered FCSR output counts, and altered RTL reference check counts. It also checks the unmodified copies before and after corruption; original output is left untouched. It is a verifier regression check, not another performance campaign.

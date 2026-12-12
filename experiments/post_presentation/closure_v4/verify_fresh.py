@@ -99,7 +99,19 @@ class Verifier:
         canonical=HERE/('frontend_slice.sv' if name=='frontend_rtl' else 'issue_window_expanded.sv' if name=='window_rtl' else 'fcsr_tracker.sv')
         require(rtl.read_bytes()==canonical.read_bytes(),'Synthesized RTL differs from artifact')
         require(abs(float(r['cell_area_sum_um2'])-area)<.01,'Cell-area sum mismatch')
-        if name!='fcsr_rtl':require('PASSED' in (model/'check.log').read_text(),'Missing fresh RTL reference success')
+        if name!='fcsr_rtl':
+          fields=('warps','design') if name=='frontend_rtl' else ('capacity','design')
+          check_key=tuple(r[k] for k in fields)
+          fresh_checks=read(d/'checks.csv');old_checks=read(archive/'checks.csv')
+          fresh_map={tuple(c[k] for k in fields):c for c in fresh_checks}
+          old_map={tuple(c[k] for k in fields):c for c in old_checks}
+          require(len(fresh_map)==len(fresh_checks) and set(fresh_map)==set(old_map),'Wrong/duplicate RTL reference coverage')
+          checked=fresh_map[check_key];require(checked==old_map[check_key],'RTL reference counters differ from recorded result')
+          lines=re.findall(r'^PASSED (.*)$',(model/'check.log').read_text(),re.M)
+          require(len(lines)==1,'Missing or duplicate fresh RTL reference success')
+          counters={k:int(v) for k,v in re.findall(r'(\w+)=(\d+)',lines[0])}
+          require(set(counters)==set(checked)-set(fields),'RTL reference counter fields differ')
+          for field,value in counters.items():require(value==int(checked[field]),'RTL reference CSV/log mismatch: '+field)
       else:
         for seed in (11,29,47,83,101):require('PASS: reference comparison' in (model/f"check-{r['mode']}-{seed}.log").read_text(),'Missing legacy reference success')
     require(seen==set(expected),'Cost coverage mismatch')
@@ -111,12 +123,25 @@ class Verifier:
       old={tuple(r[k] for k in ('threads','warps','gto','policy')):r for r in read(HERE/'results'/name/'checks.csv')};seen=set()
       for r in rows:
         key=tuple(r[k] for k in ('threads','warps','gto','policy'));require(key in old and key not in seen,'Wrong validation coverage');seen.add(key)
-        require(r['status']=='passed' and 'PASSED!' in self.log(r,d),'Failed FCSR case')
+        text=self.log(r,d);require(r['status']=='passed' and 'PASSED!' in text,'Failed FCSR case')
+        outputs=re.findall(r'^number of points: (\d+)\s*$',text,re.M)
+        require(len(outputs)==1 and int(outputs[0])==int(r['outputs']),'FCSR CSV/log output count mismatch')
+        perf=parser.parse(text)
+        for field in ('cycles','instrs'):require(perf[field]==int(r[field]),'FCSR CSV/log mismatch: '+field)
+        lines=re.findall(r'^FCSR_STATS (.*)$',text,re.M);require(len(lines)==1,'Missing or duplicate FCSR counters')
+        counters={k:int(v) for k,v in re.findall(r'(\w+)=(\d+)',lines[0])}
+        expected_fields={'overlap','track_readers','blocked_checks','shared_reservations','peak_flag_writers'}
+        require(set(counters)==expected_fields,'FCSR counter fields differ')
+        for field,value in counters.items():require(value==int(r[field]),'FCSR CSV/log mismatch: '+field)
         for k,v in old[key].items():
           if k!='log':require(r[k]==v,'Fresh FCSR differs: '+k)
       total+=len(rows)
     d=self.manifest('frontend_checks');rows=json.loads((d/'checks.json').read_text());require(len(rows)==12,'Incomplete frontend/memory coverage')
-    for r in rows:require(r['status']=='passed' and 'PASSED' in self.log(r,d),'Failed frontend/memory check')
+    expected={(r['workload'],r['ooo']) for r in json.loads((HERE/'results/frontend_checks/checks.json').read_text())};seen=set()
+    for r in rows:
+      key=(r['workload'],r['ooo']);require(key in expected and key not in seen,'Wrong/duplicate frontend/memory case');seen.add(key)
+      require(r['status']=='passed' and 'PASSED' in self.log(r,d),'Failed frontend/memory check')
+    require(seen==expected,'Frontend/memory coverage mismatch')
     d=self.manifest('validation');require('PASSED' in (d/'packet_check.log').read_text(),'Missing actual packet-helper check')
     self.checked.append(dict(suite='validation',fcsr_runs=total,frontend_memory_runs=12))
  def formal(self):
