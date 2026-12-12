@@ -2,6 +2,11 @@
 import os
 import re
 import shutil
+import hashlib
+import json
+import sys
+import uuid
+from datetime import datetime, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -30,6 +35,17 @@ def output_dir(name):
     if directory.exists() and any(directory.iterdir()):
         raise RuntimeError(f'Refusing to reuse results in {directory}; choose a new VORTEX_OUTPUT directory.')
     directory.mkdir(parents=True, exist_ok=True)
+    runners = ('repro_config.py','run_performance.py','boundary_controls_runner.py','run_validation.py',
+        'check_flags.py','check_frontend.py','mixed_flags_runner.py','run_smoke.py','run_frontend_rtl.py',
+        'run_window_rtl.py','rtl_cost.py','run_fcsr_cost.py','run_legacy_formal.py',
+        'check_mixed_flags.py','run_boundary_controls.py')
+    inputs = [HERE/p for p in runners]+list(HERE.glob('*.sv'))+list(HERE.glob('*.h'))+list(HERE.glob('*.cpp'))
+    inputs += [HERE.parent/p for p in ('run_capacity_rtl.py','run_cached_rtl.py','bounded_reference.py','issue_window_bounded.sv','issue_window_cached.sv')]
+    runner = Path(sys.argv[0]).resolve()
+    manifest = dict(run_id=str(uuid.uuid4()),started_utc=datetime.now(timezone.utc).isoformat(),
+        output_directory=str(directory),runner=str(runner),runner_sha256=hashlib.sha256(runner.read_bytes()).hexdigest() if runner.is_file() else None,
+        source_sha256={str(p.relative_to(REPOSITORY)):hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs})
+    (directory/'RUN.json').write_text(json.dumps(manifest,indent=2)+'\n')
     return directory
 
 def log_path(path):

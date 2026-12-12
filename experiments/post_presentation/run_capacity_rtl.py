@@ -10,16 +10,10 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-LIB = Path(os.environ.get('LIBERTY', '/home/zhao2003/cs254a_project3/rtl_tools/NangateOpenCellLibrary_typical.lib'))
-YOSYS = os.environ.get('YOSYS', '/home/zhao2003/tools/yosys/bin/yosys')
-VERILATOR = os.environ.get('VERILATOR', '/home/zhao2003/tools/verilator/bin/verilator')
-STA = os.environ.get('STA', '/home/zhao2003/cs254a_project3/rtl_tools/usr/bin/sta')
-env = os.environ.copy()
-if Path('/home/zhao2003/cs254a_project3/rtl_tools/usr/share/tcltk/tcl8.6').exists():
-    env.setdefault('TCL_LIBRARY', '/home/zhao2003/cs254a_project3/rtl_tools/usr/share/tcltk/tcl8.6')
-env['LD_LIBRARY_PATH'] = '/home/zhao2003/cs254a_project3/rtl_tools/usr/lib/x86_64-linux-gnu:' + env.get('LD_LIBRARY_PATH', '')
-RESULT = HERE / 'results/rtl_capacity'
-RESULT.mkdir(parents=True, exist_ok=True)
+from closure_v4.repro_config import liberty, tool, tool_env, output_dir
+LIB=liberty();YOSYS=tool('YOSYS','yosys');VERILATOR=tool('VERILATOR','verilator');STA=tool('STA','sta')
+env=tool_env()
+RESULT=output_dir('legacy_capacity')
 source = (HERE / 'issue_window_bounded.sv').read_text()
 reference = (HERE / 'bounded_reference.py').read_text()
 areas = {}

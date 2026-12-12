@@ -34,3 +34,7 @@ New local RTL comparisons retain Nangate45 typical, 2 ns, 0.1 ns I/O delay, 5 fF
 Frontend costs are per slice, FCSR controller costs per represented core's warp count, and metadata windows per warp. [conditional_area_budget.csv](results/conditional_area_budget.csv) uses an explicitly assumed composition of nonoverlapping components with replicated per-warp windows. It uses **area differences against functionally matched local baselines**, not the sum of unrelated absolute module areas.
 
 The table is a conditional budget, not measured whole-core PPA. The baseline core area is unknown. Unmeasured integration/packet/transport increments are explicit assumptions (0/1000/5000 µm² illustrate sensitivity; they are not measured estimates). The zero-unknown row is an optimistic necessary threshold, not proof of area efficiency. Physical sharing, routing, timing and power remain unmeasured. See the audit notes before citing a combined result.
+
+## Pinned installation and independent output verification
+
+[REPRODUCE.md](../../../docs/REPRODUCE.md) now includes a checksum-pinned installation of the measured RTL tools, matplotlib, the earlier Direct/Bounded/Cached cost commands, and the limited induction-proof replay. Use `verify_fresh.py --output "$VORTEX_OUTPUT" --suite <smoke|performance|validation|rtl|legacy|formal|all>` after executing the corresponding runners. It checks fresh evidence against published expectations; `analyze.py` only analyzes the archive. Earlier default-ABC costs and final timing-aware costs remain separate flows.
